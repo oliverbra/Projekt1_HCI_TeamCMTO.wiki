@@ -79,3 +79,6 @@ von der Ohe, W. (2018). Bienensterben - eine differenzierte Betrachtung.
 Tscharntke, T. (2020). Landwirtschaft: Mit Vielfalt zur Ernte. In Chemnitz, C.
 u.a. (2020)2. Insektenatlas 2020/Daten und Fakten über Nütz- und Schädlinge
 in der Landwirtschaft (S. 12-13).
+
+
+HALLO
