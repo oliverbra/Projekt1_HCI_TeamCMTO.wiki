@@ -48,20 +48,20 @@ Schatten und einer Verbesserung des generellen Wohlbefindens der Anwohner
 (vgl. Menke, 2013:9).
 
 ## Fußnoten
-<sup>1</sup>: Entnommen aus: Chemnitz, 2020:15.
+<sup>1</sup> Entnommen aus: Chemnitz, 2020:15.
 
-<sup>2</sup>: Vgl. https://de.statista.com/infografik/17074/anteil-ruecklaeufiger-insektenarten/
+<sup>2</sup> Vgl. https://de.statista.com/infografik/17074/anteil-ruecklaeufiger-insektenarten/
 [Stand: 03.11.20].
 
-<sup>3</sup>: Vgl. https://baden-wuerttemberg.nabu.de/news/2020/Mai/28199.html [Stand:
+<sup>3</sup> Vgl. https://baden-wuerttemberg.nabu.de/news/2020/Mai/28199.html [Stand:
 03.11.20].
 
-<sup>4</sup>: Vgl. https://www.nabu.de/tiere-und-pflanzen/insekten-und-spinnen/20997.html
+<sup>4</sup> Vgl. https://www.nabu.de/tiere-und-pflanzen/insekten-und-spinnen/20997.html
 [Stand: 03.11.20].
 
-<sup>5</sup>: Entnommen aus: Tscharntke, 2020:13.
+<sup>5</sup> Entnommen aus: Tscharntke, 2020:13.
 
-<sup>6</sup>: Entnommen aus: von der Decken, 2020:25.
+<sup>6</sup> Entnommen aus: von der Decken, 2020:25.
 
 ## Literaturverzeichnis
 Chemnitz, C. (2020). Insektensterben Global: Eine Krise ohne Zahl. In Chemnitz,
