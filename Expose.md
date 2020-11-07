@@ -9,7 +9,7 @@ werden diese Nährpflanzen oft als Unkraut bezeichnet und dementsprechend
 vernichtet<sup>3</sup>. Allein in NRW ist die Menge der Fluginsekten seit 1989 bereits um
 80% zurückgegangen<sup>4</sup>.
 
-[![Gründe für Insektensterben](img\gruende.png)]
+![Gründe für Insektensterben](img\gruende2.png)
 
 Problematisch ist der Rückgang der Insekten vor allem für Pflanzen die auf
 Bestäuber angewiesen sind oder durch Insekten von Parasiten freigehalten werden.
@@ -18,9 +18,7 @@ Gurken, Äpfel und Pflaumen (vgl. Abb. 2)<sup>5</sup>. Insekten wie der Marienk�
 fungieren als natürliche Schädlingsbekämpfer, sind aber von Pestiziden ebenso
 betroffen wie die eigentlichen Schädlinge (vgl. Abb. 3)<sup>6</sup>.
 
-![Auf Bestäuber angewiesene Nutzpflanzen](img\food.png) ![Einfluss des Marienkäfers auf Blattläuse](img\coccinella.png)
-
-![Auf Bestäuber angewiesene Nutzpflanzen](img\food.png)
+![Auf Bestäuber angewiesene Nutzpflanzen](img\food2.png) ![Einfluss des Marienkäfers auf Blattläuse](img\coccinella2.png)
 
 ## Ziel
 Ziel dieses Projekts ist die Konzeption einer digitalen Lösung, mit der über
