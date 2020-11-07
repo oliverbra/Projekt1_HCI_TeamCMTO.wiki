@@ -67,12 +67,15 @@ Schatten und einer Verbesserung des generellen Wohlbefindens der Anwohner
 Chemnitz, C. (2020). Insektensterben Global: Eine Krise ohne Zahl. In Chemnitz,
 C. u.a. (2020)2. Insektenatlas 2020/Daten und Fakten über Nütz- und
 Schädlinge in der Landwirtschaft (S. 14-15).
+
 von der Decken, H. (2020). Nütz- und Schädlinge: Fressen und Gefressen werden.
 In Chemnitz, C. u.a. (2020)2. Insektenatlas 2020/Daten und Fakten über
 Nütz- und Schädlinge in der Landwirtschaft (S. 24-25).
-Menke, P. u.a. (2013). Bäume und Pflanzen lassen Städte atmen/Schwerpunkt
-- Feinstaub.
+
+Menke, P. u.a. (2013). Bäume und Pflanzen lassen Städte atmen/SchwerpunktFeinstaub.
+
 von der Ohe, W. (2018). Bienensterben - eine differenzierte Betrachtung.
+
 Tscharntke, T. (2020). Landwirtschaft: Mit Vielfalt zur Ernte. In Chemnitz, C.
 u.a. (2020)2. Insektenatlas 2020/Daten und Fakten über Nütz- und Schädlinge
 in der Landwirtschaft (S. 12-13).
