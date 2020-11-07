@@ -18,7 +18,7 @@ Gurken, Äpfel und Pflaumen (vgl. Abb. 2)<sup>5</sup>. Insekten wie der Marienk�
 fungieren als natürliche Schädlingsbekämpfer, sind aber von Pestiziden ebenso
 betroffen wie die eigentlichen Schädlinge (vgl. Abb. 3)<sup>6</sup>.
 
-![Auf Bestäuber angewiesene Nutzpflanzen] (img\food.png) ![Einfluss des Marienkäfers auf Blattläuse] (img\coccinella.png)
+![Auf Bestäuber angewiesene Nutzpflanzen](img\food.png) ![Einfluss des Marienkäfers auf Blattläuse](img\coccinella.png)
 
 ## Ziel
 Ziel dieses Projekts ist die Konzeption einer digitalen Lösung, mit der über
@@ -48,6 +48,20 @@ Schatten und einer Verbesserung des generellen Wohlbefindens der Anwohner
 (vgl. Menke, 2013:9).
 
 ## Fußnoten
+<sup>1</sup>: Entnommen aus: Chemnitz, 2020:15.
+
+<sup>2</sup>: Vgl. https://de.statista.com/infografik/17074/anteil-ruecklaeufiger-insektenarten/
+[Stand: 03.11.20].
+
+<sup>3</sup>: Vgl. https://baden-wuerttemberg.nabu.de/news/2020/Mai/28199.html [Stand:
+03.11.20].
+
+<sup>4</sup>: Vgl. https://www.nabu.de/tiere-und-pflanzen/insekten-und-spinnen/20997.html
+[Stand: 03.11.20].
+
+<sup>5</sup>: Entnommen aus: Tscharntke, 2020:13.
+
+<sup>6</sup>: Entnommen aus: von der Decken, 2020:25.
 
 ## Literaturverzeichnis
 Chemnitz, C. (2020). Insektensterben Global: Eine Krise ohne Zahl. In Chemnitz,
