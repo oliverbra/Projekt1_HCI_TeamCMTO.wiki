@@ -9,7 +9,7 @@ werden diese Nährpflanzen oft als Unkraut bezeichnet und dementsprechend
 vernichtet<sup>3</sup>. Allein in NRW ist die Menge der Fluginsekten seit 1989 bereits um
 80% zurückgegangen<sup>4</sup>.
 
-![Gründe für Insektensterben](img\gruende2.png)
+![Gründe für Insektensterben](img\gruende2.png) ![P1](img/P1.png)
 
 Problematisch ist der Rückgang der Insekten vor allem für Pflanzen die auf
 Bestäuber angewiesen sind oder durch Insekten von Parasiten freigehalten werden.
