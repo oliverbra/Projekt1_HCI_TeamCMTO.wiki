@@ -2,4 +2,4 @@
 
 [NABU](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/NABU---Leitfaden)
 
-[Bauamt|(https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Bauamt---Leitfaden)
+[Bauamt](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Bauamt---Leitfaden)
