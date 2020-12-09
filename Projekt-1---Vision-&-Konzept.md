@@ -3,3 +3,9 @@
 [Ziel](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ziel)
 
 [Experteninterviews](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Leitfaden-f%C3%BCr-die-Experteninterviews)
+
+[How might we?]
+
+[Long Term Goal]
+
+[Sprint Questions]
