@@ -6,6 +6,6 @@
 
 [How might we?](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/How-might-we%3F)
 
-[Long Term Goal]
+[Long Term Goal](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Long-Term-Goal)
 
 [Sprint Questions]
