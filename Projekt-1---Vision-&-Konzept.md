@@ -8,4 +8,4 @@
 
 [Long Term Goal](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Long-Term-Goal)
 
-[Sprint Questions]
+[Sprint Questions](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Sprint-Questions)
