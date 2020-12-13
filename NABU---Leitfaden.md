@@ -28,9 +28,9 @@
 
 ## Digitalisierung
 
-* Welche Chancen sehen sie in der Digitalisierung  (z.B. Verbreitung von Informationen /    Bildung eines Umweltbewusstseins)?
+* Welche Chancen sehen sie in der Digitalisierung  (z.B. Verbreitung von Informationen / Bildung eines Umweltbewusstseins)?
 
-* Welche Funktionen müsste ein System beinhalten, um das Thema Artenvielfalt für den   Bürger attraktiv zu gestalten?
+* Welche Funktionen müsste ein System beinhalten, um das Thema Artenvielfalt für den Bürger attraktiv zu gestalten?
 
 ## Ausblick
 
