@@ -1,0 +1,1 @@
+_Bild der Stakeholderanalyse_
