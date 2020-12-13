@@ -1,0 +1,1 @@
+_Bild von konvergentes / divergentes Denken_
