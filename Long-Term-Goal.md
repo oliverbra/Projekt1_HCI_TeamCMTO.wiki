@@ -1,1 +1,1 @@
-Unser Long Term Goal
+Ziel dieses Projekts ist die Gestaltung der UX einer digitalen Lösung mit der eine Community über Insekten- und Pflanzenarten, deren Bedürfnisse und deren Nutzen speziell für den urbanen Raum aufgeklärt wird und voneinander lernt.
