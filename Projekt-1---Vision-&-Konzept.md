@@ -2,6 +2,8 @@
 
 [Ziel](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ziel)
 
+[Stakeholderanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Stakeholderanalyse)
+
 [Experteninterviews](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Leitfaden-f%C3%BCr-die-Experteninterviews)
 
 [How might we?](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/How-might-we%3F)
