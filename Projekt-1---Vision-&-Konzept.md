@@ -4,7 +4,7 @@
 
 [Stakeholderanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Stakeholderanalyse)
 
-[Experteninterviews](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Leitfaden-f%C3%BCr-die-Experteninterviews)
+[Experteninterviews](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Leitfaden-&-Ergebnis-der-Experteninterviews)
 
 [How might we?](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/How-might-we%3F)
 
