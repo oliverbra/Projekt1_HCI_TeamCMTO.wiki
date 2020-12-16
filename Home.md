@@ -6,4 +6,4 @@ Welcome to the Projekt Team (Bio)Divercity wiki!
 Projekt 1 |Projekt 2 |Projekt 3
 
 
-_Hier kommt noch die Prozessdokumentation!_
+Hier gehts zu unserem Miro-Board: https://miro.com/app/board/o9J_lcetnBo=/
