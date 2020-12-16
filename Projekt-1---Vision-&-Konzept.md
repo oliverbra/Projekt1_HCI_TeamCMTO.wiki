@@ -1,5 +1,6 @@
 _In Bearbeitung_
 
+Die Erstfassung des Exposes:
 [Expose](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Expose)
 
 [Ziel & Long Term Goal](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ziel)
