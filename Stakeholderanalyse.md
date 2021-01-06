@@ -1,1 +1,1 @@
-_Bild der Stakeholderanalyse_
+![Stakholder-Analyse](img/stakeholder.jpg) 
