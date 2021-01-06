@@ -19,6 +19,8 @@ Die Erstfassung des Exposes:
 
 [Mapping](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Mapping)
 
+[Lightning Demo](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Lighting-Demos)
+
 ## Business Innovation
 
 [Anforderungsanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anforderungen)
