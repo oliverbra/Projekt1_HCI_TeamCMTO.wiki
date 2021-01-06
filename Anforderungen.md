@@ -1,1 +1,1 @@
-_Bild von Anforderungen aus BI_
+![Business Innovation Anforderungsanalyse](img/anforderungen.jpg) 
