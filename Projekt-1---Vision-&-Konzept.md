@@ -3,6 +3,8 @@ _In Bearbeitung_
 Die Erstfassung des Exposes:
 [Expose](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Expose)
 
+[Domänenanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Domain-Analysis)
+
 [Ziel & Long Term Goal](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ziel)
 
 [Stakeholderanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Stakeholderanalyse)
