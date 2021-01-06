@@ -23,6 +23,6 @@ Die Erstfassung des Exposes:
 
 [Anforderungsanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anforderungen)
 
-
+[Geschäftsmodell](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Gesch%C3%A4ftsmodell)
 
 [Projektverlauf](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projektverlauf)
