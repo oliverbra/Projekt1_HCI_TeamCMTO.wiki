@@ -1,1 +1,1 @@
-![Mindmap zur Domänenanalyse](img/daomainmap.jpg) 
+![Mindmap zur Domänenanalyse](img/domainmap.jpg) 
