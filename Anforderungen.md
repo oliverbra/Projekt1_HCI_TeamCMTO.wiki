@@ -1,0 +1,1 @@
+![Business Innovation Anforderungsanalyse](img/anforderungen.jpg) 

@@ -1,0 +1,1 @@
+![Stakholder-Analyse](img/stakeholder.jpg) 
