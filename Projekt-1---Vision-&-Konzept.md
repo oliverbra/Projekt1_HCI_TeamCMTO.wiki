@@ -10,6 +10,7 @@ Die Erstfassung des Exposes:
 [Stakeholderanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Stakeholderanalyse)
 
 ## Design Sprint
+Hier gehts zu unserem Miro-Board: https://miro.com/app/board/o9J_lcetnBo=/
 
 [Experteninterviews](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Leitfaden-&-Ergebnis-der-Experteninterviews)
 
