@@ -7,4 +7,6 @@ Können wir User dazu motivieren gemeinsam über da Thema Artenvielfalt zu disku
 
 Könnern wir die User dazu bringen gemeinsam an einem Ziel zu arbeiten ?
 
-Könnern wir unsere User dazu bringen ihre Erde nicht im Baurmarkt zu kaufen, sondern diese Alternativ zu beschaffen?
+Könnern wir unsere User dazu bringen ihre Erde nicht im Baumarkt zu kaufen, sondern diese Alternativ zu beschaffen?
+
+Können wir User dazu motivieren sich gegenseitig bei der naturbewussten Gestaltung eines Gartens zu unterstützen?
