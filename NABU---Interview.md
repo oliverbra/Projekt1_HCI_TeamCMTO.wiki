@@ -16,7 +16,7 @@ Bergische Land: 50% Wälder & 50% landwirtschafliche Nutzfläche
 Gut für Insekten:
 * Totholz
 * Heckenstrukturen
-* Fallobst/Eigenanbau Gemüse
+* Fallobst/Eigenanbau Gemüse 
 
 * penetrantes Mähen in "Ziergärten" ist schlecht, weil keine Blühten entstehen können.
 * In den Gärtnen fehlen heimische Arten
