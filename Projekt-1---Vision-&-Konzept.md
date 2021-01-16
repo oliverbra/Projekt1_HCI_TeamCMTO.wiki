@@ -16,6 +16,9 @@ Hier gehts zu unserem Miro-Board: https://miro.com/app/board/o9J_lcetnBo=/
 
 [Day 2](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-2)
 
+[Day 3](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-3)
+
+
 ## Business Innovation
 
 [Anforderungsanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anforderungen)
