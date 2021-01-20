@@ -1,1 +1,0 @@
-_Hier kommen Sketches / Crazy Eights / 3 Concepts_
