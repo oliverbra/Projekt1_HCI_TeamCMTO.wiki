@@ -1,1 +1,1 @@
-![Map](mapping.jpg)
+![Map](img/mapping.jpg)
