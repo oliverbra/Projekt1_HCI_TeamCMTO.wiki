@@ -1,8 +1,8 @@
 ## Ideas
-![Ideas](img/ideasoliver.jpg) 
+![Ideas](img/ideasoli.jpg) 
 
 ## Crazy Eights
-![Crazy Eights](img/eightsoliver.jpg) 
+![Crazy Eights](img/eightsoli.jpg) 
 
 ## 3 Step Concept
-![3 Step Concept](img/conceptoliver.jpg) 
+![3 Step Concept](img/conceptoli.jpg) 
