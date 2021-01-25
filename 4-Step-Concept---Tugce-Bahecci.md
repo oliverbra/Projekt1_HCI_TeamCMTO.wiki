@@ -1,8 +1,8 @@
 ## Ideas
-![Ideas](img/ideastugce.png) 
+![Ideas](img/ideastugce.jpg) 
 
 ## Crazy Eights
-![Crazy Eights](img/eightstugce.png) 
+![Crazy Eights](img/eightstugce.jpg) 
 
 ## 3 Step Concept
-![3 Step Concept](img/concepttugce.png) 
+![3 Step Concept](img/concepttugce.jpg) 
