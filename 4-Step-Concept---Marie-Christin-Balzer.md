@@ -1,8 +1,8 @@
 ## Ideas
-![Ideas](img/ideasmarie.png) 
+![Ideas](img/ideasmarie.jpg) 
 
 ## Crazy Eights
-![Crazy Eights](img/eightsmarie.png) 
+![Crazy Eights](img/eightsmarie.jpg) 
 
 ## 3 Step Concept
-![3 Step Concept](img/conceptmarie.png) 
+![3 Step Concept](img/conceptmarie.jpg) 
