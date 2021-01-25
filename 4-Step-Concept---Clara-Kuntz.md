@@ -5,4 +5,4 @@
 ![Crazy Eights](img/eightsclara.jpeg) 
 
 ## 3 Step Concept
-![3 Step Concept](img/conceptclara.jpg) 
+![3 Step Concept](img/conceptclara.jpeg) 
