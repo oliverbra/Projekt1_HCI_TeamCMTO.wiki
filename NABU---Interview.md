@@ -100,7 +100,7 @@ Ergbenis: Insekten bevorzugen eigenen Garten im Frühjahr
 
 * Wenig Wissen führt bereits zu sichtbaren Erfolgen, aber Geduld ist notwendig
 * Dulden von "unordentlichen" Ecken --> Unkraut, Giftpflanzen
-* Magerer Boden ist wichtig; kein Torf oder Erde aus dem Baumarkt (alles Scheiße)
+* Magerer Boden ist wichtig; kein Torf oder Erde aus dem Baumarkt
 * Bezug z.B. aus Maulwurfshügeln auf Wiesen
 * Heimisches Saatgut ist wichtig; kleine Töpfe locken zwar nicht viele Insekten, sind aber ein Anfang
 * Äußerst wichtig: kein Einsatz von Gift im Garten
