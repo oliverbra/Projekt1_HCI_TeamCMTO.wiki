@@ -6,4 +6,4 @@
 
 [Mapping](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Mapping)
 
-[4 Step Concept](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/4-Step-Concept)
+[3 Step Concept](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/4-Step-Concept)
