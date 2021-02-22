@@ -1,1 +1,1 @@
-_Inhalt folgt_
+[Vorbereitung Test](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Test-Vorbereitung)
