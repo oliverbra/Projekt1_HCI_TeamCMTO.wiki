@@ -8,4 +8,3 @@
 
 [3 Step Concept](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/4-Step-Concept)
 
-[Weiter zu Day 2](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-2)
