@@ -146,13 +146,13 @@ die Sketches unabhängig von jedem Teammitglied betrachtet und Anmerkungen bei
 Fragen oder Unklarheiten angebracht, um treffende und erstrebenswerte Funktionen zu
 ermitteln
 
-Die Sketches von Clara und Oliver stellten ein ähnliches Konzept dar. Darin wurde eine Grünfläche durch
+Die Sketches von [Clara](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/4-Step-Concept---Clara-Kuntz) und [Oliver](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/4-Step-Concept---Oliver-Braun) stellten ein ähnliches Konzept dar. Darin wurde eine Grünfläche durch
 Bilder präsentiert und weitere Informationen durch eine Beschreibung ergänzt. Die
 Insekten- und Umweltfreundlichkeit der Grünfläche wird durch eine Punktzahl dargestellt. 
 In Claras Konzept wird diese Punktzahl von Mentoren bestimmt; in Olivers Konzept
 durch die gesamte Community. Claras Konzept beschreibt auch, dass Nutzende zum
 Mentor werden können, sobald sie eine bestimmte Punktzahl erreicht haben. Der Aufstieg
-vom Standardnutzenden zum Mentor wurde auch in Maries Konzept vorgestellt.
+vom Standardnutzenden zum Mentor wurde auch in [Maries Konzept](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/4-Step-Concept---Marie-Christin-Balzer) vorgestellt.
 In der Auseinandersetzung mit den Konzepten wurden nur Funktionen dieser drei
 Konzepte als weiterführend bezeichnet. Fragen, die zu diesen Konzepten angemerkt
 wurden, befassten sich damit, wie eine Grünfläche am besten durch Bilder dargestellt
