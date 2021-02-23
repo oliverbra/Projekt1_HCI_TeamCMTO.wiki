@@ -183,7 +183,7 @@ kann.
 ### * Till Text here *
 
 ## Prototyperstellung
-Bei der Erstellung des Prototyp haben wir uns an dem zuvor angefertigten [_Story-Board_](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Story-Board) orientiert. Dafür haben wir zunächst die wichtigsten Schritte des Story-Boards ausgewählt, die für das Ziel des Prototyp am relevantesten waren, um den Zeitplan auch einhalten zu können. Folgende Schritte wurden aus dem Story-Board übernommen:
+Bei der Erstellung des Prototyp haben wir uns an dem zuvor angefertigten [_Story-Board_](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/User-Story-Board) orientiert. Dafür haben wir zunächst die wichtigsten Schritte des Story-Boards ausgewählt, die für das Ziel des Prototyp am relevantesten waren, um den Zeitplan auch einhalten zu können. Folgende Schritte wurden aus dem Story-Board übernommen:
 * Schritt 4: Startseite mit Überblick zu den eigenen Grow Spaces, dem aktuellen Levelfortschritt und Button zur Betrachtung eines anderen zufälligen Grow Spaces 
 * Schritt 3: Darstellung des eigenen Grow Space
 * Schritt 5: Bewertung andere Grow Spaces über die Zufalls-Funktion
