@@ -2,7 +2,7 @@
 
 ## Sprint Questions
 Die Recherche zur Domäne und, die aus dem Experteninterview gewonnenen, Informationen
-ermöglichten es uns _Sprint Questions_ zu unserem geplanten System zu formulieren. Ziel
+ermöglichten es uns [_Sprint Questions_](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Sprint-Questions) zu unserem geplanten System zu formulieren. Ziel
 der _Sprint Questions_ ist die Formulierung eines _Long Term Goals_ des Projekts. Die von
 uns formulierten Fragen umfassen fünf Aspekte, die für eine nachhaltige und insektenfreundliche
 Gestaltung urbaner Grünflächen wichtig sind. Diese Aspekte betreffen die Ästhetik
@@ -69,7 +69,7 @@ Methode zur Motivation wurde aber nicht in den Long Term Goal eingebracht um and
 Motivationsmethoden von Beginn an auszuschließen.
 
 ## Mapping
-Nach der Formulierung des _Long Term Goals_ wird durch das _Mapping_ aufgezeichnet wie
+Nach der Formulierung des _Long Term Goals_ wird durch das [_Mapping_](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Mapping) aufgezeichnet wie
 verschiedene Nutzergruppen das System zur Erreichung eines Ziels nutzen. Dieser
 Prozess wird im _Mapping_ in drei Phasen, Discover, Learn und Using, dargestellt.
 Nachdem die Phasen dargestellt wurden, werden relevante _How might we_ Frage in die
@@ -122,7 +122,7 @@ werden. Die Schwächen zeigen dagegen Potenziale für Verbesserungen auf. Wir ne
 an, dass dadurch bereits Aspekte eines umweltfreundlichen Grünraums vermittelt werden.
 
 ## 3 Step Concept
-Durch das _3 Step Concept_ soll eine Vielzahl an Ideen für das weitere Vorgehen gewonnen
+Durch das [_3 Step Concept_](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/3-Step-Concept) soll eine Vielzahl an Ideen für das weitere Vorgehen gewonnen
 werden.  
 Auf das gesamte _Mapping_ bezogen wurden zuerst bestehende Systeme als mögliche
 Inspirationsquellen betrachtet. Ziel dieser Recherche war es einen Überblick zu erhalten
