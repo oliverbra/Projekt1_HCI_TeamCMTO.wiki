@@ -1,9 +1,9 @@
-![Till](img/usftill.png) 
+![Till](img/usftill.jpg) 
 
-![Clara](img/usfclara.png) 
+![Clara](img/usfclara.jpg) 
 
-![Oli](img/usfoli.png) 
+![Oli](img/usfoli.jpg) 
 
-![Marie](img/usfmarie.png) 
+![Marie](img/usfmarie.jpg) 
 
-![Tugce](img/usftugce.png) 
+![Tugce](img/usftugce.jpg) 
