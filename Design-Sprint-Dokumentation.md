@@ -181,7 +181,7 @@ enthalten sein müssen und wie ein _User Story Flow_ zu dessen Nutzung gestaltet
 kann.
 
 ### * Till Text here *
-Fokus für den Prototypen
+##Fokus für den Prototypen
 
 Um herauszufinden ob das von uns erdachte Konzept funktionieren würde, musste dieses getestet werden. Da in einem Design Sprint die Zeit hierfür begrenzt ist, können nicht alle Funktionalitäten getestet werden, der Aufwand dafür wäre zu groß. Damit aber trotzdem getestet werden kann, ob die Grundidee eines Konzept von Nutzern angenommen wird, sollte der Fokus auf die Kernfunktionalitäten gesetzt werden. Die HWM Fragen diesen beim Mapping als Anhaltspunkt, für die besonders relevanten Phasen für Nutzende und den Prototypen. Diese können im Mapping als Anhaltspunkte dienen, welche Phase besonders relevant für Nutzer und daher für den Prototypen sind. Anschließend wird eine Funktion in einer Phase ausgewählt, anhand derer wir testen können, ob die Grundidee des Konzept von Nutzern angenommen wird.
    
@@ -189,7 +189,7 @@ Während des Mappings ist uns eine hohe Dichte an HMW Fragen bei der Phase des U
 
 Da das Präsentieren des eigenen Gartens auch die Bewertung von anderen Nutzern beinhaltet, haben wir uns dafür entschieden diese ebenfalls in den Protypen mit einzubinden. Die Präsentation des eigenen Gartens und die Bewertung anderer Gärten sind in unserem Konzept Kernfunktionalitäten, deren Akzeptanz durch die Nutzer gewährleistet sein muss. Da die Präsentation eines Gartens im Fokus für den Prototypen stand und ein Überblick über die Bewertung gegeben werden sollte, wurde ein Klickdummy zur Vermittlung des Prototyps ausgewählt, um Nutzern dies Visuell zu vermitteln. 
 
-User Story Flow
+##User Story Flow
 
 Damit wir als Team einen gewissen Grad an Einheitlichkeit in unseren User Story Flows hatten, haben wir uns eine Ausgangssituation und ein Ziel gesetzt. Die Nutzer sollten auf ihrem Startbildschirm b.z.w ihrem Übersichtsfenster für ihre GrowSpaces starten. Am Ende der User Story haben die Nutzer genug Punkte erreicht, um eine Stufe(Level) aufzusteigen.  Aus dem Team sollte nun jeder seches Screens erstellen, welchen den Weg eines zwischen der Ausgangssituation und dem Ziel darstellen. Dabei war nicht definiert, wie dieser Weg genau aufgebaut werden sollte. Jedes Teammitglied konnte daher einen eigenen Weg/Story schreiben oder planen, den die Nutzer im Prototyp gehen würden. Der Vorteil davon war, dass jeder seine eigene Variante machen konnte.Somit wurden mehr Optionen und Ideen gesammelt und später auch kombiniert wurden. So sollte die Präsentation des eigenen Gartens/ Balkons erfolgen, die Bewertung eines fremden Gartens und der die Tester einen Stufenaufstieg erleben. Dadurch sollte sichergestellt werden, wie die Motivation der Nutzer durch fremde Gärten beeinflusst würde, wie sie die Bewertung wahrnehmen und ob ein Gamification Ansatz funktionieren würde. 
 
