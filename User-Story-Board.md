@@ -1,1 +1,1 @@
-![User Story Board](img/userstoryboard.png) 
+![User Story Board](img/userstoryboard.jpg) 
