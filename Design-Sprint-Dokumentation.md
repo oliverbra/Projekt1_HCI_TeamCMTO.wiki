@@ -219,7 +219,7 @@ nächsten Schritt des _Design Sprints_ erarbeitet welche Funktionen in einem _mi
 enthalten sein müssen und wie ein _User Story Flow_ zu dessen Nutzung gestaltet werden
 kann.
 
-### * Till Text here *
+
 ## Fokus für den Prototypen
 
 Um herauszufinden ob das von uns erdachte Konzept funktionieren würde, musste dieses getestet werden. Da in einem Design Sprint die Zeit hierfür begrenzt ist, können nicht alle Funktionalitäten getestet werden, der Aufwand dafür wäre zu groß. Damit aber trotzdem getestet werden kann, ob die Grundidee eines Konzept von Nutzern angenommen wird, sollte der Fokus auf die Kernfunktionalitäten gesetzt werden. Die HWM Fragen diesen beim Mapping als Anhaltspunkt, für die besonders relevanten Phasen für Nutzende und den Prototypen. Diese können im Mapping als Anhaltspunkte dienen, welche Phase besonders relevant für Nutzer und daher für den Prototypen sind. Anschließend wird eine Funktion in einer Phase ausgewählt, anhand derer wir testen können, ob die Grundidee des Konzept von Nutzern angenommen wird.
