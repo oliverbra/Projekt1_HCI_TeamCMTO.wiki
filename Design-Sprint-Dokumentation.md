@@ -5,6 +5,7 @@ Hier haben wir uns gefragt "Wie könnten wir...". Wir haben 5 Haupt-HMW-Fragen f
 * Wie können wir unsere Nutzer miteinander verbinden?
 * Wie können wir unseren Nutzern helfen, Tiere/Insekten zu identifizieren?
 * Wie können wir unsere Nutzer repräsentieren?
+***
 Mit diesen Fragen begannen wir, unser Projekt zu gestalten. 
  
  
