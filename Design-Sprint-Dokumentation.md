@@ -1,4 +1,5 @@
-## How Might We (HMW)
+# Day 1
+## How Might We...?
 Hier haben wir uns gefragt "Wie könnten wir...". Wir haben 5 Haupt-HMW-Fragen für GrowUp:
 * Wie können wir Menschen helfen, Fähigkeiten zu entwickeln?
 * Wie können wir unsere Nutzer motivieren?
@@ -219,7 +220,7 @@ nächsten Schritt des _Design Sprints_ erarbeitet welche Funktionen in einem _mi
 enthalten sein müssen und wie ein _User Story Flow_ zu dessen Nutzung gestaltet werden
 kann.
 
-
+# Day 2
 ## Fokus für den Prototypen
 
 Um herauszufinden ob das von uns erdachte Konzept funktionieren würde, musste dieses getestet werden. Da in einem Design Sprint die Zeit hierfür begrenzt ist, können nicht alle Funktionalitäten getestet werden, der Aufwand dafür wäre zu groß. Damit aber trotzdem getestet werden kann, ob die Grundidee eines Konzept von Nutzern angenommen wird, sollte der Fokus auf die Kernfunktionalitäten gesetzt werden. Die HWM Fragen diesen beim Mapping als Anhaltspunkt, für die besonders relevanten Phasen für Nutzende und den Prototypen. Diese können im Mapping als Anhaltspunkte dienen, welche Phase besonders relevant für Nutzer und daher für den Prototypen sind. Anschließend wird eine Funktion in einer Phase ausgewählt, anhand derer wir testen können, ob die Grundidee des Konzept von Nutzern angenommen wird.
@@ -280,6 +281,7 @@ Der Levelaufstieg ist der letzte Schritt in unserem User Story Board und schlie�
 
 Die Grundsätzliche Idee des User Story Boards ist im Prototypen bestehen geblieben. Es wurden jedoch Änderungen vorgenommen, die sich während der Implementierung des Prototypen ergeben haben.
 
+# Day 3
 ## Prototyperstellung
 Bei der Erstellung des Prototyp haben wir uns an dem zuvor angefertigten [_Story-Board_](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/User-Story-Board) orientiert. Dafür haben wir zunächst die wichtigsten Schritte des Story-Boards ausgewählt, die für das Ziel des Prototyp am relevantesten waren, um den Zeitplan auch einhalten zu können. Folgende Schritte wurden aus dem Story-Board übernommen:
 * Schritt 4: Startseite mit Überblick zu den eigenen Grow Spaces, dem aktuellen Levelfortschritt und Button zur Betrachtung eines anderen zufälligen Grow Spaces 
@@ -309,7 +311,7 @@ Der fertige [_Prototyp_](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki
 
 Bei allen Screens sind zusätzlich kleine Notizen an den Buttons oder Features positioniert, um den gezielten User Flow zu unterstützen und die Testperson darauf hinzuweisen, was genau passieren wird wenn dieser Button geklickt wird. 
 
-
+# Day 4
 ## Vorbereitung Test
 Wir haben uns im Vorfeld dazu entschieden, die Think Aloud Technik für das Testing zu verwenden. Hierbei wird die Testperson dazu angehalten, ihre Gedanken laut auszusprechen. Wichtig ist hier, dass im Vorfeld deutlich kommuniziert wird, dass es kein falsch oder richtig gibt und jeder laute Gedanke seinen Teil zur weiteren Entwicklung des Systems beiträgt. Die Testpersonen wurden so gewählt, dass sie ein möglichst breites Feld an Wissensständen, Vorerfahrung und Interesse abgedeckt wurde. Dazu wurden drei Testpersonen angefragt, die unterschiedliche Erfahrungen im Bereich der Gärtnerei mitbrachten. Um den Test durchzuführen, wurde die Videoplattform Zoom verwendet und der erstellte Prototyp den Testpersonen zugeschickt. Um dem Test Szenario ein Grundgerüst zu geben, haben wir in einem gemeinsamen Brainstorming Fragen und Beobachtungskriterien festgelegt. Diesen wurden hsuptsächlich dafür erstellt, um den Probanden behilflich sein zu können, falls diese mit dem lauten Denken Probleme haben sollten oder das Testing anders ins stocken gerät. Die Leitfragen wurden wie folgt festgelegt:
 
