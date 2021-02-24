@@ -1,18 +1,22 @@
 # Day 1
 ## How Might We...?
 Hier haben wir uns gefragt "Wie könnten wir...". Wir haben 5 Haupt-HMW-Fragen für GrowUp:
-* Wie können wir Menschen helfen, Fähigkeiten zu entwickeln?
+* Wie können wir Personen helfen Skills zu entwickeln?
+
 * Wie können wir unsere Nutzer motivieren?
-* Wie können wir unsere Nutzer miteinander verbinden?
-* Wie können wir unseren Nutzern helfen, Tiere/Insekten zu identifizieren?
-* Wie können wir unsere Nutzer repräsentieren?
+
+* Wie können wir die Nutzer miteinander connecten?
+
+* Wie können wir die Nutzer repräsentieren?
+
+* Wie können wir Nutzern dabei helfen Tiere (Insekten) zu identifizieren?
 
 Mit diesen Fragen begannen wir, unser Projekt zu gestalten. 
  
  
 ## Experten-Interviews
 ### Vorbereitungen
-Zuerst recherchierten wir die Experten, die wir interviewen können. Wir suchten nach Politikern, Umweltschützern und Landwirten in unserer Region. Dazu kontaktieren wird auch den NABU(Naturschutzbund Deutschland) und kleine Vereine. Dann bereiteten wird sowohl allgemeine, als auch spezifische Fragen für jeden potenziellen Experten vor.
+Zuerst recherchierten wir die Experten, die wir interviewen können. Wir suchten nach Politikern, Umweltschützern und Landwirten in unserer Region. Dazu kontaktieren wird auch den NABU(Naturschutzbund Deutschland) und kleine Vereine. Dann bereiteten wird sowohl allgemeine, als auch spezifische Fragen für jeden potenziellen Experten vor. Der Leitfaden des Interview kann [hier](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/NABU---Leitfaden) eingesehen werden. 
 
 Zu den allgemeinen Fragen gehörten 
 * Warum passiert so wenig gegen das globale Massensterben von Arten?
