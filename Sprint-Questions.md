@@ -1,5 +1,3 @@
-_Kurze Beschreibung muss noch ergänzt werden._
-
 
 Können wir User motivieren Totholz, Unkraut sowie andere "unschöne" Ecken im Garten zu haben?
 
