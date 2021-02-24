@@ -1,4 +1,13 @@
-### * Tugce Text here *
+## HMW
+
+Here we asked ourselves “How might we...”. We have 5 main HMW questions for GrowUp;
+How might we help people to develop skills?
+How might we motivate our users?
+How might we connect our users to one another?
+How might we help our users identify animals/insects?
+How might we represent our users?
+With these questions we started to shape our project. 
+
 
 ## Sprint Questions
 Die Recherche zur Domäne und, die aus dem Experteninterview gewonnenen, Informationen
