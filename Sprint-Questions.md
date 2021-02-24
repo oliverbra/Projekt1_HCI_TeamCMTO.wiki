@@ -9,4 +9,4 @@ Könnern wir unsere User dazu bringen ihre Erde nicht im Baumarkt zu kaufen, son
 
 Können wir User dazu motivieren sich gegenseitig bei der naturbewussten Gestaltung eines Gartens zu unterstützen?
 
-`<iframe width="768" height="432" src="https://miro.com/app/embed/o9J_lcetnBo=/?pres=1&frameId=3074457352442607420" frameBorder="0" scrolling="no" allowFullScreen></iframe>`
+<iframe width="768" height="432" src="https://miro.com/app/embed/o9J_lcetnBo=/?pres=1&frameId=3074457352442607420" frameBorder="0" scrolling="no" allowFullScreen></iframe>
