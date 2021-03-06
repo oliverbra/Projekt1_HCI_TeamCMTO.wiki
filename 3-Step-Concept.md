@@ -15,6 +15,8 @@ Fokusbereich des Mappings generiert. Insgesamt wurden so 40 Ideen gewonnen.
 Für ein finales Konzept, welches als erster Prototyp umgesetzt werden soll, wurde jeweils
 eine Idee als Concept Sketch weiter ausgearbeitet. 
 
+Hier findet ihr die Ideen, Crazy 8's und 3-Step-Concepts der einzelnen Team-Mitglieder:
+
 [Clara Kuntz](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/4-Step-Concept---Clara-Kuntz) | [Marie-Christin Balzer](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/4-Step-Concept---Marie-Christin-Balzer) | [Tugce Bahecci](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/4-Step-Concept---Tugce-Bahecci)
  | [Till Koch](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/4-Step-Concept---Till-Koch) | [Oliver Braun](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/4-Step-Concept---Oliver-Braun)
 
