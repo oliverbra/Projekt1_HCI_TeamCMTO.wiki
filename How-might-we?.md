@@ -1,11 +1,13 @@
-Dies sind die höchst priorisierten HMW-Questions:
+## How Might We...?
+Hier haben wir uns gefragt "Wie könnten wir...". Wir haben 5 priorisierte Haupt-HMW-Fragen für GrowUp:
+* Wie können wir Personen helfen Skills zu entwickeln?
 
-_Wie können wir Personen helfen Skills zu entwickeln?_
+* Wie können wir unsere Nutzer motivieren?
 
-_Wie können wir unsere User motivieren?_
+* Wie können wir die Nutzer miteinander connecten?
 
-_Wie können wir die User miteinander connecten?_
+* Wie können wir die Nutzer repräsentieren?
 
-_Wie können wir Nutzer repräsentieren?_
+* Wie können wir Nutzern dabei helfen Tiere (Insekten) zu identifizieren?
 
-_Wie können wir Nutzern dabei helfen Tiere (Insekten) zu identifizieren?_
+Mit diesen Fragen begannen wir, unser Projekt zu gestalten. 
