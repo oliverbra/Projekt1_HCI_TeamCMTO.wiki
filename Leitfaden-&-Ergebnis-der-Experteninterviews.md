@@ -2,7 +2,7 @@ Das Experteninterview haben wir mit Michael Gerhard, Mitglied des Vorstand NABU 
 
 [Vorbereitung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Vorbereitung)
 
-[Leitfaden NABU](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/NABU---Leitfaden)
+[Leitfaden für das NABU-Interview](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/NABU---Leitfaden)
 
 [Mitschriften](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/NABU---Interview)
 
