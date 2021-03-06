@@ -2,7 +2,7 @@
 
 [How might we?](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/How-might-we%3F)
 
-[Sprint Questions](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Sprint-Questions)
+[Sprint Questions & Long Term Goal](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Sprint-Questions)
 
 [Mapping](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Mapping)
 
