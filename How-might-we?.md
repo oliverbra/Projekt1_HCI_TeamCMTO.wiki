@@ -1,4 +1,3 @@
-## How Might We...?
 Hier haben wir uns gefragt "Wie könnten wir...". Wir haben 5 priorisierte Haupt-HMW-Fragen für GrowUp:
 * Wie können wir Personen helfen Skills zu entwickeln?
 
