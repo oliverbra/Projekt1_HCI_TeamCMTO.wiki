@@ -15,4 +15,4 @@ Bei allen Screens sind zusätzlich kleine Notizen an den Buttons oder Features p
 
 Unter dem Link dieses Bildes ist eine Bildschirmaufnahme unseres Prototyps verlinkt: 
 
-[![Prototyp V1](http://img.https://youtu.be/nzYwG_nHkWs.jpg)](https://youtu.be/nzYwG_nHkWs "PrototypV1")
+[![Prototyp V1](https://i9.ytimg.com/vi_webp/nzYwG_nHkWs/mqdefault.webp?time=1615191600000&sqp=CLC8l4IG&rs=AOn4CLCwfA2xLgpb7Y39XsCMDir3Ewx-7A)](https://youtu.be/nzYwG_nHkWs "PrototypV1")
