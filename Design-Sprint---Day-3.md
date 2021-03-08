@@ -15,5 +15,4 @@ Bei allen Screens sind zusätzlich kleine Notizen an den Buttons oder Features p
 
 Unter dem Link dieses Bildes ist eine Bildschirmaufnahme unseres Prototyps verlinkt: 
 
-[![Unser Prototyp](img/scrprototyp.jpg)](https://th-koeln.sciebo.de/s/BWTvNhaRKEECVc6)
-[![A B C](http://img.youtube.com/vi/JPXREWCtN3w/0.jpg)](http://www.youtube.com/watch?v=JPXREWCtN3w "Test")
+[![Prototyp V1](http://img.https://youtu.be/nzYwG_nHkWs.jpg)](https://youtu.be/nzYwG_nHkWs "PrototypV1")
