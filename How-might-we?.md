@@ -1,7 +1,7 @@
 Hier haben wir uns gefragt "Wie könnten wir...". Wir haben 5 priorisierte Haupt-HMW-Fragen für GrowUp:
 * Wie können wir Personen helfen Skills zu entwickeln?
 
-* Wie können wir unsere Nutzer motivieren?
+* Können wir User dazu motivieren sich gegenseitig bei der naturbewussten Gestaltung eines Gartens zu unterstützen?
 
 * Wie können wir die Nutzer miteinander connecten?
 
