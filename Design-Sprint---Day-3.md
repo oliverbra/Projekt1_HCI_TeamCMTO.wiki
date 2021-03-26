@@ -16,3 +16,6 @@ Bei allen Screens sind zusätzlich kleine Notizen an den Buttons oder Features p
 Unter dem Link dieses Bildes ist eine Bildschirmaufnahme unseres Prototyps verlinkt: 
 
 [![Prototyp V1](https://i9.ytimg.com/vi_webp/nzYwG_nHkWs/mqdefault.webp?time=1615191600000&sqp=CLC8l4IG&rs=AOn4CLCwfA2xLgpb7Y39XsCMDir3Ewx-7A)](https://youtu.be/nzYwG_nHkWs "PrototypV1")
+
+Und hier kannst du dich durchklicken:
+https://xd.adobe.com/view/9897b3ce-6af2-4a31-a97c-05cc7541990d-cdc4/screen/e6927882-c3cb-49e1-a137-55a5ee6e6a5e/?fullscreen
