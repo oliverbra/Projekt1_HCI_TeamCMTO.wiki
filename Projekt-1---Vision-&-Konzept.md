@@ -50,8 +50,6 @@ Durch das Modul _Business Innovation_ haben wir die Möglichkeit genutzt, unser 
 
 ***
 
-_Müssen noch richtig angegeben werden_
-
 <sup>1</sup> Vgl. Suhling, F.: Libellen ziehen in die Stadt, 2020, URL: https://magazin.tu-braunschweig.de/pi-post/libellen-ziehen-in-die-stadt/ [Letzter Aufruf: 30.03.21]
 
 <sup>2</sup> Vgl. NABU: Ist das Unkraut oder kann das weg?, 2020, URL: https://baden-wuerttemberg.nabu.de/news/2020/Mai/28199.html [Letzter Aufruf: 30.03.21]
