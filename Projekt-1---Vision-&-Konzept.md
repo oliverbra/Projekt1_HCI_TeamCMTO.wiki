@@ -52,7 +52,7 @@ Durch das Modul _Business Innovation_ haben wir die Möglichkeit genutzt, unser 
 
 _Müssen noch richtig angegeben werden_
 
-(1) https://magazin.tu-braunschweig.de/pi-post/libellen-ziehen-in-die-stadt/
+(1) Libellen ziehen in die Stadt, URL: https://magazin.tu-braunschweig.de/pi-post/libellen-ziehen-in-die-stadt/ [Zueltzt aufgerufen am 30.03,21]
 
 (2) https://baden-wuerttemberg.nabu.de/news/2020/Mai/28199.html
 
