@@ -37,6 +37,8 @@ Hier gehts zu unserem Miro-Board: https://miro.com/app/board/o9J_lcetnBo=/
 
 ## Business Innovation
 
+Durch das Modul _Business Innovation_ haben wir die Möglichkeit genutzt, unser Projekt aus einer unternehmerischen Perspektive zu betrachten. Die Artefakte, die in diesem Modul entstanden sind, finder ihr hier:
+
 [Anforderungsanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anforderungen)
 
 [Geschäftsmodell](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Gesch%C3%A4ftsmodell)
