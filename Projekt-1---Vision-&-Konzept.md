@@ -52,8 +52,8 @@ Durch das Modul _Business Innovation_ haben wir die Möglichkeit genutzt, unser 
 
 _Müssen noch richtig angegeben werden_
 
-(1) Libellen ziehen in die Stadt, URL: https://magazin.tu-braunschweig.de/pi-post/libellen-ziehen-in-die-stadt/ [Zueltzt aufgerufen am 30.03,21]
+(1) Suhling, F.: Libellen ziehen in die Stadt, 2020, URL: https://magazin.tu-braunschweig.de/pi-post/libellen-ziehen-in-die-stadt/ [Zuletzt aufgerufen am 30.03,21]
 
-(2) https://baden-wuerttemberg.nabu.de/news/2020/Mai/28199.html
+(2) NABU: Ist das Unkraut oder kann das weg?, 2020, URL: https://baden-wuerttemberg.nabu.de/news/2020/Mai/28199.html [Zuletzt aufgerufen am: 30.03.21]
 
-(3) Tipps fürs naturnahe Gärtnern: https://www.naturgarten.org/fileadmin/Daten%20alte%20Website/fotos/regionalgruppen/Tipps_naturnahes_Gaertnern_20200429.pdf
+(3) Niehling, C.: Tipps fürs naturnahe Gärtnern, 2020, URL: https://www.naturgarten.org/fileadmin/Daten%20alte%20Website/fotos/regionalgruppen/Tipps_naturnahes_Gaertnern_20200429.pdf [Zuletzt aufgerufen am: 30.03.21]
