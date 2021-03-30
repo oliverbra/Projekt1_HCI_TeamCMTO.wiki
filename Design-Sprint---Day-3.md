@@ -13,9 +13,7 @@ Der fertige _Prototyp_ ist ein Click Dummy, der mittels dem Design-Tools Adobe X
 Bei allen Screens sind zusätzlich kleine Notizen an den Buttons oder Features positioniert, um den gezielten User Flow zu unterstützen und die Testperson darauf hinzuweisen, was genau passieren wird wenn dieser Button geklickt wird. 
 
 
-Unter dem Link dieses Bildes ist eine Bildschirmaufnahme unseres Prototyps verlinkt: 
-
-[![Prototyp V1](https://i9.ytimg.com/vi_webp/nzYwG_nHkWs/mqdefault.webp?time=1615191600000&sqp=CLC8l4IG&rs=AOn4CLCwfA2xLgpb7Y39XsCMDir3Ewx-7A)](https://youtu.be/nzYwG_nHkWs "PrototypV1")
-
 Und hier kannst du dich durchklicken:
-https://xd.adobe.com/view/9897b3ce-6af2-4a31-a97c-05cc7541990d-cdc4/screen/e6927882-c3cb-49e1-a137-55a5ee6e6a5e/?fullscreen
+V1: https://xd.adobe.com/view/9897b3ce-6af2-4a31-a97c-05cc7541990d-cdc4/screen/e6927882-c3cb-49e1-a137-55a5ee6e6a5e/?fullscreen
+
+V2: https://xd.adobe.com/view/f0aaacbb-ee66-44e6-8097-299c0ee8c1f0-a5f9/?fullscreen
