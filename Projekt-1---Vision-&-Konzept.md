@@ -1,7 +1,5 @@
 
-_In Bearbeitung_
-
-Die Erstfassung des Exposes:
+In der Erstfassung des Exposes könnt ihr euch ein ersten Bild zu unserer Ausgangslage des Projekts 1 machen: 
 [Expose](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Expose)
 
 [Domänenanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Domain-Analysis)
