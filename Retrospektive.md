@@ -31,9 +31,9 @@ erarbeitet werden sollten und welche durch im _Design Sprint_ erarbeitet werden.
 
 ## Projektarbeit
 Im folgenden Abschnitt gehen wir auf die Aspekte ein, die uns im Bereich der Projektarbeit
-aufgefallen sind. Aufgefallen ist uns, dass es kein komplettes Briefing zu Beginn des Semesters
+aufgefallen sind. Dazu zählt, dass es kein komplettes Briefing zu Beginn des Semesters
 gab und man somit gleich mit der Suche nach einer Projektidee begonnen hat. Dadurch sind
-für uns wichtige Informationen unter anderen bezüglich der Dokumentation verloren
+für uns wichtige Informationen unter anderem bezüglich der Dokumentation verloren
 gegangen. Dennoch wurde uns dadurch viel Freiraum für die Gestaltung des Projektes
 gegeben und somit hatten wir die Möglichkeit, unsere eigenen Interessen mit einzubringen.
 Dadurch das wir uns kein festes Ziel zu Beginn gesetzt haben und dem Freiraum, der sich 
@@ -41,7 +41,7 @@ dadurch für uns ergeben hat, konnten wir das Projekt ganz individuell nach unse
 Vorstellungen gestalten. 
 Dadurch hat sich unter anderem die ursprüngliche Idee weiterentwickelt und wir konnten
 diese durch neu gewonnene Eindrücke nach den Interviews und User Testings anpassen und
-verbessern. Weiter ist uns positiv aufgefallen, dass unser Project Owner sehr zuverlässig war
+verbessern. Zudem möchten wir positiv hervorheben, dass unser Project Owner sehr zuverlässig war
 und wir uns auf eine gute Kommunikation stützen konnten. Des Weiteren hatten wir
 regelmäßige Termine, in denen wir unseren Stand präsentieren und etwaige Fragen klären
 konnten.
