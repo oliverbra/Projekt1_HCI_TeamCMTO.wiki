@@ -23,7 +23,7 @@
 * [Design Sprint - Day 4](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-4)
   * [Testverlauf & Ergebnisse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-4)
 
-* [Retrospektive](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Retrospektive)
+* [Retrospektive der projektbegleitenden Module](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Retrospektive)
 
 ***
 
