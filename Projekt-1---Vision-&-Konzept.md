@@ -29,9 +29,9 @@ Das Modul _Design Sprint_ hat uns insbesondere bei der Entwicklung eines Konzept
 [Day 1](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-1) | [Day 2](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-2) | [Day 3](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-3)
  | [Day 4](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-4)
 
-[Retrospektive der projektbegleitene Module](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Retrospektive)
+[Retrospektive der projektbegleitenden Module](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Retrospektive)
 
-[Die gesamte Dokumentation für den Design Sprint](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint-Dokumentation)
+[Dokumentation für den _Design Sprint_](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint-Dokumentation)
 
 Hier gehts zu unserem Miro-Board: https://miro.com/app/board/o9J_lcetnBo=/
 
