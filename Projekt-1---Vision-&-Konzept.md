@@ -2,15 +2,30 @@
 In der Erstfassung des Exposes könnt ihr euch ein ersten Bild zu unserer Ausgangslage des Projekts 1 machen: 
 [Expose](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Expose)
 
-[Domänenanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Domain-Analysis)
+Zu Beginn des Projektes haben wir eine Phase des Verstehens und Fokussierens durchlaufen. Diese wurde insbesondere durch die Durchführung eines Experteninterviews und Recherche bereichert:
+_Muss noch ergänzt werden Fokusphase_
 
-[Ziel & Long Term Goal](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ziel)
+Auf Basis der Fokusphase haben wir dann das Nutzungsproblem formuliert:
 
-[Stakeholderanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Stakeholderanalyse)
+### Nutzungsproblem
+Die intensive Landwirtschaft und der vermehrte Einsatz von Pestiziden sowie chemischen Düngern vertreiben Insekten aus ihren Lebensräumen und vernichten für deren Überleben relevante Wildpflanzen (1). Aufgrund dessen wandern Insekten, trotz der Urbanisierung, wieder vermehrt in den städtischen Raum, da dort mehr naturnahe Landschaftselemente, wie Heckenstrukturen, Wasserläufe oder Bäume, vorhanden sind, die den Insekten einen vielfältigeren Lebensraum bieten können (1). Die Randbereiche der Städte dienen als Erholungsorte für die Menschen und werden demnach umweltverträglicher und naturbelassener gestaltet (1). Allerdings ist das Wissen und das Bewusstsein über die Relevanz der Insekten und vor allem über deren Bedürfnisse und lebensnotwendigen Wildpflanzen im urbanen Raum meist nicht ausreichend vorhanden. Dadurch werden beispielsweise wichtige Nährpflanzen als Unkraut bezeichnet und vernichtet oder Rasen so oft gemäht, dass Pflanzen keine Chance haben zu blühen (2). Weitere Unwissenheit und Ignoranz besteht bei der Auswirkung künstlichen Lichtes auf die Insektenpopulation und bei der Verwendung der passenden und umweltschonenden Gartenutensilien, wie die Wahl der richtigen Erde oder Wildpflanzen-Samen. Es gibt zahlreiche Möglichkeiten, wie selbstständiges Kompostieren, standortgerechte Pflanzenarten oder das Anbieten von Nisthilfen, wodurch der eigene Garten oder Balkon insektenfreundlich, aber auch ästhetisch für die Menschen gestaltet werden kann (3).
+
+### [Domänenanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Domain-Analysis)
+
+### [Stakeholderanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Stakeholderanalyse)
+
+
+Nach der Fokusphase und einer intensiven Domänenanalyse sowie Stakeholderanalyse haben wir uns ein Ziel für das Projekt gesetzt. Dieses haben wir dann in dem Modul _Design Sprint_ in Form eines _Long Term Goal_ nochmals zusammengefasst:
+
+### Ziel
+Ziel dieses Projekts ist die **Konzeption einer digitalen** **Lösung** mit der über **Insekten- und Pflanzenarten**, deren Bedürfnisse und deren Nutzen speziell für den **urbanen Raum** aufgeklärt wird. Durch die **Bereitstellung von Informationen und Hilfestellungen** in einer **Community** und das **gegenseitige Lernen** in dieser soll das Bewusstsein in der Bevölkerung für diesen Kontext ausgebildet werden. Dadurch soll der Mensch wieder Verantwortung für die Natur in seiner Umgebung übernehmen. Dieses Bewusstsein soll die verantwortungsvolle Einbindung in die Gestaltung der Natur ermöglichen, indem die Bepflanzung im urbanen Raum unterstützt und die Erholung der Insektenpopulation gefördert wird. Der Fokus der Community liegt auf **Skill Sharing** und **Discovery**. Dadurch wird der gesellschaftliche Zusammenhalt gestärkt und die allgemeine Lebensqualität in der Stadt erhöht.
+
+### Long Term Goal
+Ziel dieses Projekts ist die Gestaltung der UX einer digitalen Lösung mit der eine Community über Insekten- und Pflanzenarten, deren Bedürfnisse und deren Nutzen speziell für den urbanen Raum aufgeklärt wird und voneinander lernt.
+
 
 ## Design Sprint
-Hier gehts zu unserem Miro-Board: https://miro.com/app/board/o9J_lcetnBo=/
-
+Das Modul _Design Sprint_ hat uns insbesondere bei der Entwicklung eines Konzeptes unterstützt. Der _Design Sprint_ wurde auf vier Tage unterteilt, welche ihr hier findet:
 
 [Day 1](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-1) | [Day 2](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-2) | [Day 3](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-3)
  | [Day 4](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-4)
@@ -19,6 +34,7 @@ Hier gehts zu unserem Miro-Board: https://miro.com/app/board/o9J_lcetnBo=/
 
 [Die gesamte Dokumentation](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint-Dokumentation)
 
+Hier gehts zu unserem Miro-Board: https://miro.com/app/board/o9J_lcetnBo=/
 
 ## Business Innovation
 
@@ -29,3 +45,14 @@ Hier gehts zu unserem Miro-Board: https://miro.com/app/board/o9J_lcetnBo=/
 [Experimente - Fragen & Hypothesen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Experimente---Fragen-&-Hypothesen)
 
 [Projektverlauf](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projektverlauf)
+
+
+***
+
+_Müssen noch richtig angegeben werden_
+
+(1) https://magazin.tu-braunschweig.de/pi-post/libellen-ziehen-in-die-stadt/
+
+(2) https://baden-wuerttemberg.nabu.de/news/2020/Mai/28199.html
+
+(3) Tipps fürs naturnahe Gärtnern: https://www.naturgarten.org/fileadmin/Daten%20alte%20Website/fotos/regionalgruppen/Tipps_naturnahes_Gaertnern_20200429.pdf
