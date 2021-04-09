@@ -2,6 +2,20 @@
 
 [Analyse der Anwendungsdomäne](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Analyse-der-Anwendungsdom%C3%A4ne)
 
+[Zielhierarchie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Zielhierarchie)
+
+[Erfordernisse und Nutzungsanforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Erfordernisse-und-Nutzungsanforderungen)
+
+[Conceptual Design](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Conceptual-Design)
+
+[Kritische Einordnung der Ergebnisse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Kritische-Einordnung-der-Ergebnisse)
+
+[Systemarchitektur](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Systemarchitektur)
+
+[Proof of Concept](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Proof-of-Concept)
+
+[Realisierung und Implementierung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Realisierung-und-Implementierung)
+
 ### [Design Sprint - Day 1](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-1) 
   * [Interview](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Leitfaden-&-Ergebnis-der-Experteninterviews)
   * [HMWQ](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/How-might-we%3F)
