@@ -19,17 +19,18 @@ Nach der Fokusphase und einer intensiven Analyse der Anwendungsdomäne sowie Sta
 ### Ziel
 Ziel dieses Projekts ist die **Konzeption einer digitalen** **Lösung** mit der über **Insekten- und Pflanzenarten**, deren Bedürfnisse und deren Nutzen speziell für den **urbanen Raum** aufgeklärt wird. Durch die **Bereitstellung von Informationen und Hilfestellungen** in einer **Community** und das **gegenseitige Lernen** in dieser soll das Bewusstsein in der Bevölkerung für diesen Kontext ausgebildet werden. Dadurch soll der Mensch wieder Verantwortung für die Natur in seiner Umgebung übernehmen. Dieses Bewusstsein soll die verantwortungsvolle Einbindung in die Gestaltung der Natur ermöglichen, indem die Bepflanzung im urbanen Raum unterstützt und die Erholung der Insektenpopulation gefördert wird. Der Fokus der Community liegt auf **Skill Sharing** und **Discovery**. Dadurch wird der gesellschaftliche Zusammenhalt gestärkt und die allgemeine Lebensqualität in der Stadt erhöht.
 
-### [Zielhierarchie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Zielhierarchie)
-Die Zielhierarchie haben wir auf strategischer, taktischer und operativer Ebene definiert.
 
-Das Ziel haben wir dann in dem Modul _Design Sprint_ in Form eines _Long Term Goal_ nochmals zusammengefasst:
+Die Zielhierarchie haben wir auf strategischer, taktischer und operativer Ebene definiert:
+### [Zielhierarchie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Zielhierarchie)
+
+
+## Design Sprint
+Das Modul _Design Sprint_ hat uns insbesondere bei der Entwicklung des Konzeptes unterstützt. 
 
 ### Long Term Goal
 Ziel dieses Projekts ist die Gestaltung der UX einer digitalen Lösung mit der eine Community über Insekten- und Pflanzenarten, deren Bedürfnisse und deren Nutzen speziell für den urbanen Raum aufgeklärt wird und voneinander lernt.
 
-
-## Design Sprint
-Das Modul _Design Sprint_ hat uns insbesondere bei der Entwicklung eines Konzeptes unterstützt. Der _Design Sprint_ wurde auf vier Tage unterteilt, welche ihr hier findet:
+Der _Design Sprint_ wurde auf vier Tage unterteilt, welche ihr hier findet:
 
 [Day 1](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-1) | [Day 2](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-2) | [Day 3](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-3)
  | [Day 4](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-4)
