@@ -1,6 +1,5 @@
 
-In der Erstfassung des Exposes könnt ihr euch ein ersten Bild zu unserer Ausgangslage des Projekts 1 machen: 
-[Expose](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Expose)
+In unserem [Expose](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Expose) könnt ihr euch ein ersten Bild zu unserer Ausgangslage des Projekts 1 machen.
 
 Zu Beginn des Projektes haben wir eine Phase des Verstehens und Fokussierens durchlaufen. Diese wurde insbesondere durch die Durchführung eines Experteninterviews und Recherche bereichert:
 _Muss noch ergänzt werden Fokusphase_
@@ -15,6 +14,9 @@ Die intensive Landwirtschaft und der vermehrte Einsatz von Pestiziden sowie chem
 
 
 Nach der Fokusphase und einer intensiven Analyse der Anwendungsdomäne sowie Stakeholderanalyse haben wir uns eine Vision und ein Ziel für das Projekt gesetzt. 
+
+### Vision
+> ...
 
 ### Ziel
 > Ziel dieses Projekts ist die **Konzeption einer digitalen** **Lösung** mit der über **Insekten- und Pflanzenarten**, deren Bedürfnisse und deren Nutzen speziell für den **urbanen Raum** aufgeklärt wird. Durch die **Bereitstellung von Informationen und Hilfestellungen** in einer **Community** und das **gegenseitige Lernen** in dieser soll das Bewusstsein in der Bevölkerung für diesen Kontext ausgebildet werden. Dadurch soll der Mensch wieder Verantwortung für die Natur in seiner Umgebung übernehmen. Dieses Bewusstsein soll die verantwortungsvolle Einbindung in die Gestaltung der Natur ermöglichen, indem die Bepflanzung im urbanen Raum unterstützt und die Erholung der Insektenpopulation gefördert wird. Der Fokus der Community liegt auf **Skill Sharing** und **Discovery**. Dadurch wird der gesellschaftliche Zusammenhalt gestärkt und die allgemeine Lebensqualität in der Stadt erhöht.
@@ -39,12 +41,8 @@ Das Modul _Design Sprint_ hat uns insbesondere bei der Entwicklung des Konzeptes
 ### Long Term Goal
 > Ziel dieses Projekts ist die Gestaltung der UX einer digitalen Lösung mit der eine Community über Insekten- und Pflanzenarten, deren Bedürfnisse und deren Nutzen speziell für den urbanen Raum aufgeklärt wird und voneinander lernt.
 
-Der _Design Sprint_ wurde auf vier Tage unterteilt, welche ihr hier findet:
-
-[Day 1](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-1) | [Day 2](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-2) | [Day 3](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-3)
+Der _Design Sprint_ wurde auf vier Tage unterteilt: [Day 1](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-1) | [Day 2](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-2) | [Day 3](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-3)
  | [Day 4](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-4)
-
-[Retrospektive der projektbegleitenden Module](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Retrospektive)
 
 [Dokumentation für den _Design Sprint_](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint-Dokumentation)
 
@@ -52,16 +50,9 @@ Hier gehts zu unserem Miro-Board: https://miro.com/app/board/o9J_lcetnBo=/
 
 ## Business Innovation
 
-Durch das Modul _Business Innovation_ haben wir die Möglichkeit genutzt, unser Projekt aus einer unternehmerischen Perspektive zu betrachten. Die Artefakte, die in diesem Modul entstanden sind, finder ihr hier:
+Durch das Modul _Business Innovation_ haben wir die Möglichkeit genutzt, unser Projekt aus einer unternehmerischen Perspektive zu betrachten. Das sind die Artefakte, die in diesem Modul entstanden sind: [Anforderungsanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anforderungen) | [Geschäftsmodell](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Gesch%C3%A4ftsmodell) | [Experimente - Fragen & Hypothesen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Experimente---Fragen-&-Hypothesen) | [Projektverlauf](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projektverlauf)
 
-[Anforderungsanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anforderungen)
-
-[Geschäftsmodell](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Gesch%C3%A4ftsmodell)
-
-[Experimente - Fragen & Hypothesen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Experimente---Fragen-&-Hypothesen)
-
-[Projektverlauf](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projektverlauf)
-
+### [Retrospektive der projektbegleitenden Module](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Retrospektive)
 
 ***
 
