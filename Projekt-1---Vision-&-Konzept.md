@@ -19,10 +19,19 @@ Nach der Fokusphase und einer intensiven Analyse der Anwendungsdomäne sowie Sta
 ### Ziel
 > Ziel dieses Projekts ist die **Konzeption einer digitalen** **Lösung** mit der über **Insekten- und Pflanzenarten**, deren Bedürfnisse und deren Nutzen speziell für den **urbanen Raum** aufgeklärt wird. Durch die **Bereitstellung von Informationen und Hilfestellungen** in einer **Community** und das **gegenseitige Lernen** in dieser soll das Bewusstsein in der Bevölkerung für diesen Kontext ausgebildet werden. Dadurch soll der Mensch wieder Verantwortung für die Natur in seiner Umgebung übernehmen. Dieses Bewusstsein soll die verantwortungsvolle Einbindung in die Gestaltung der Natur ermöglichen, indem die Bepflanzung im urbanen Raum unterstützt und die Erholung der Insektenpopulation gefördert wird. Der Fokus der Community liegt auf **Skill Sharing** und **Discovery**. Dadurch wird der gesellschaftliche Zusammenhalt gestärkt und die allgemeine Lebensqualität in der Stadt erhöht.
 
-
-Die Zielhierarchie haben wir auf strategischer, taktischer und operativer Ebene definiert:
 ### [Zielhierarchie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Zielhierarchie)
 
+### [Erfordernisse und Nutzungsanforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Erfordernisse-und-Nutzungsanforderungen)
+
+### [Conceptual Design](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Conceptual-Design)
+
+### [Kritische Einordnung der Ergebnisse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Kritische-Einordnung-der-Ergebnisse)
+
+### [Systemarchitektur](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Systemarchitektur)
+
+### [Proof of Concept](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Proof-of-Concept)
+
+### [Realisierung und Implementierung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Realisierung-und-Implementierung)
 
 ## Design Sprint
 Das Modul _Design Sprint_ hat uns insbesondere bei der Entwicklung des Konzeptes unterstützt. 
