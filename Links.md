@@ -1,1 +1,0 @@
-[Miro Board](https://miro.com/welcomeonboard/Gg94TxztH0BEJPcKA4KX2bmoOT19FEhBeqaEWbfJFqC6LBRm5b3UulSB5rD7A03C)
