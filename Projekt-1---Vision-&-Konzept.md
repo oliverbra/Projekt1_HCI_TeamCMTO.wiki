@@ -4,6 +4,7 @@ In der Erstfassung des Exposes könnt ihr euch ein ersten Bild zu unserer Ausgan
 
 Zu Beginn des Projektes haben wir eine Phase des Verstehens und Fokussierens durchlaufen. Diese wurde insbesondere durch die Durchführung eines Experteninterviews und Recherche bereichert:
 _Muss noch ergänzt werden Fokusphase_
+
 Auf Basis der Fokusphase haben wir dann das Nutzungsproblem formuliert:
 
 ### Nutzungsproblem
