@@ -24,7 +24,7 @@
 
 ### [Design Sprint - Day 4](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-4)
 
-### [Business Innovation]([link text](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-1---Vision-&-Konzept#businessinnovation)) 
+### [Business Innovation](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-1---Vision-&-Konzept#businessinnovation)) 
 
 [Retrospektive der projektbegleitenden Module](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Retrospektive)
 
