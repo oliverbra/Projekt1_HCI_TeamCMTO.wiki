@@ -1,8 +1,8 @@
-![Das Domänenmodell](img\domänenmodell.jpg)
+![Das Domänenmodell](img/domänenmodell.jpg)
 
 ### Existierende Prozesse innerhalb der Domäne
 
-![Flussdiagramme](img\flussdiagramm.jpg) 
+![Flussdiagramme](img/flussdiagramm.jpg) 
 
 ### Paradigmen
 
