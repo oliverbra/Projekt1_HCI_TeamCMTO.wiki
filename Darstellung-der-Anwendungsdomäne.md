@@ -11,7 +11,7 @@ Zwei der ausschlaggebendsten Probleme, die der Mensch, in Bezug auf den Schwund 
 Die Insekten sind ein wichtiger Bestandteil der Nahrungskette und bilden die wesentliche Nahrungsgrundlage für unter anderem Vögel, Reptilien und Säugetiere. Insekten selbst sind für ihre Ernährung vorrangig auf andere Insekten und Pflanzen angewiesen. Diese spezifischen Pflanzen werden von den Menschen allerdings oft als Unkraut angesehen und dementsprechend entsorgt<sup>3</sup>. Hierbei kommt es auf das Vorhandensein diverser, aber auch vor allem auch heimischer Pflanzenarten an, die oft und lange blühen<sup>4</sup>. Heimische Pflanzen bieten den Vorteil, dass sie zum Einen optimal an die Boden- und Wetterbedingungen des Standorts angepasst sind und zum Anderen bis zu 32% mehr Insektenarten aufweisen als bei anderen Pflanzen<sup>8</sup>.
 Eine der relevantesten Funktionen der Insekten und der intensivste Zusammenhang zu den Menschen ist die Bestäubung von Pflanzen<sup>5</sup>. Erst durch diese können sich Pflanzen vermehren und auf natürliche Weise die Umwelt mit Grün, aber auch Obst und Gemüse, bereichern. Dadurch sind durch das Insektensterben nicht nur die Insekten selbst, sondern auch die Pflanzenvielfalt und somit auch eine bedeutsame Voraussetzung für Ökosystemleistungen, Nahrungsgrundlage sowie die Luft- und Lebensqualität der Menschen bedroht<sup>6</sup>.
 
-## Existierende Prozesse innerhalb der Domäne
+# Existierende Prozesse innerhalb der Domäne
 
 _Folgende Flussdiagramme stellen Prozesse innerhalb der Domäne detaillierter dar und sind durch eine Nummerierung im Dömänenmodell referenziert._
 
@@ -32,7 +32,7 @@ Wie in Lebensraum - Urbanisierung schon angesprochen steigt mit der wachsenden W
 ### (5) Wissensvermittlung
 Um eine Wissensvermittlung überhaupt zu ermöglichen, eignen sich Menschen Wissen an (Experten), welches sie gegebenenfalls weitergeben wollen. Besteht Interesse an dem zu vermittelnden Wissen, so setzen sich Interessenten mit den Experten in Kontakt oder nehmen einen Kontaktaufbau an. Daraufhin bringen die Experten ihr Wissen in eine vermittelbare Form, sei es mündlich, textlich oder in anderen Varianten. Interessenten können dadurch auf das Expertenwissen zugreifen und eine Wissensvermittlung findet erfolgreich statt. Nun können auch die Interessenten die Form der Experten einnehmen und das gelernte Wissen ebenfalls weitergeben. Besteht vor der Weitergabe allerdings kein Interesse an den spezifischen Wissen so findet keine Wissensvermittlung statt.
 
-## Paradigmen zur Wissensvermittlung
+# Paradigmen zur Wissensvermittlung
 
 Durch die Corona-Pandemie musste sich insbesondere der Bereich der Wissensvermittlung an das digitale Umfeld anpassen. Durch diese Entwicklung entstanden ebenso Paradigmen, die eine neue Machtverteilung in der Lehre fordern<sup>10</sup>. Diese neue Machtverteilung soll die hierarchische Beziehung zwischen Lehrenden und Lernenden durch vermehrte "Teilhabe, Partizipation, Ko-Kreation, horizontalem Wissensaustausch und produktiver Beteiligung"<sup>10</sup>  auflösen. Dadurch soll eine "informierte[], aktive[]  und verantwortliche[] Mitgestaltung der Welt" durch digitale Medien ermöglicht werden.<sup>10</sup>
 
@@ -44,7 +44,7 @@ Besonders im Kontext des Gärtnerns ist das Lernen von- und untereinander ein wi
 
 Hervorzuheben ist dabei, dass das Wissen der Gärtner*innen auf zahlreichen und wissenswerten Kenntnissen und Fähigkeiten, zum Beispiel der Wahl geeigneter Pflanzenarten für heimische Insekten, basieren.<sup>14</sup> Somit gehört die Wissensvermittlung und Aufnahme zu den regulären Praktiken von Gärtner*innen. Darin sehen wir eine Lösung zur Bekämpfung der vorherrschenden Unwissenheit in Bezug auf Pflanzen und Insekten, sowie deren Bedürfnisse und Nutzen.
 
-## Metaphern zur Wissensvermittlung 
+# Metaphern zur Wissensvermittlung 
 Auf der Suche nach Metaphern wurden wir auf ein Projekt der TU Darmstadt aufmerksam. In diesem Projekt wurden Metaphern zu Bildung und Didaktik offen und partizipativ in Form eines Wikibooks erstellt.<sup>15</sup> Innerhalb des Wikibooks finden sich mehrere Metaphern zur Darstellung von Lehr- und Lernprozessen.<sup>16</sup> Unter anderem wird das Lehren und Lernen mit einem Besuch einer Bäckerei oder dem Bauen eines Hauses verglichen. Passend zu unserer Domäne gibt es ebenfalls einen Vergleich mit dem Anlegen und der Pflege eines wilden Gartens.<sup>17</sup>
 
 Innerhalb der Metapher werden die Lehrenden als Gärtner*innen verglichen und die Lernenden mit Pflanzen. Die Pflege der Pflanzen symbolisiert das Lehren, während das Wachstum den Zuwachs an Wissen widergespiegelt. In der Metapher wird beschrieben, dass die Pflanzen im Garten frei wachsen und sich entfalten können sollen, dadurch wird verdeutlicht, dass die Individualität der Lernenden im Vordergrund steht und nicht durch Lehrprozesse eingeschränkt werden sollen. Dennoch ist das Zurückschneiden der Pflanzen wichtig um ihnen mehr Kraft und Raum zur weiteren Entwicklung zugeben. Dies soll nicht als Einschränkung, sondern als Förderung von Talenten und Interessen verstanden werden.<sup>17</sup>
@@ -53,7 +53,7 @@ Diese Methaper zur Wissensvermittlung hat uns bei der Konzeption des System unte
 
 > Referenz zu Conceptual Design Levelgestaltung
 
-## Konzepte und Beziehungen als UML-Klassendiagramm
+# Konzepte und Beziehungen als UML-Klassendiagramm
 
 Das UML-Klassendiagramm stellt die Konzepte, die in der Bewusstseinsbildung und der Wissensvermittlung zu dem insektenfreundlichen Umgang und der insektenfreundlichen Gestaltung von Erholungsgebieten vertreten sind, und die Beziehungen innerhalb dieser grafisch dar und ermöglicht dadurch eine strukturierte Übersicht.
 
