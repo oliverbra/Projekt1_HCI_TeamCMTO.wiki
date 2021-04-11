@@ -15,6 +15,8 @@ Eine der relevantesten Funktionen der Insekten und der intensivste Zusammenhang 
 
 _Folgende Flussdiagramme stellen Prozesse innerhalb der Domäne detaillierter dar und sind durch eine Nummerierung im Dömänenmodell referenziert._
 
+![Flussdiagramme](img/flussdiagramm.jpg) 
+
 ### (1) Nahrungskette
 Die Nahrungskette ist ein eng verwobenes Konstrukt verschiedener Organismen und basiert auf den Wechselbeziehungen von Produzenten und Konsumenten. Dabei dienen die Produzenten als Nahrungsgrundlage für die Konsumenten, wodurch die Konsumenten auf die Existenz der Produzenten angewiesen sind. Im Falle der Insekten dienen vorwiegend Pflanzen, aber auch andere Insekten als Nahrungsgrundlage. Im Gegenzug verteilen die Insekten die Pollen der Pflanzen und vermehren somit die jeweilige Pflanzenart. Dadurch entsteht ein Kreislauf einer Nahrungskette in welcher Produzenten und Konsumenten aufeinander angewiesen sind. Erst durch den stetigen Bestand dieser Nahrungskette kann diese Wechselbeziehung stattfinden und die Artenvielfalt bestehen bleiben. Wird die Nahrungskette unterbrochen, weil die Produzenten nicht mehr zur Verfügung stehen oder kein Zugang mehr besteht, so verhungern die Konsumenten und die Artenvielfalt schrumpft.
 
@@ -24,19 +26,11 @@ Für den Bestand von Insekten und Pflanzen ist die Bestäubung eine wesentliche 
 ### (3) Lebensraum - Urbanisierung
 Die Zahl der Menschen nimmt kontinuierlich zu. Alleine von 2010 auf 2020 hat sich die Weltbevölkerung um fast eine Milliarde vergrößert.<sup>9</sup> Das bedeutet neben dem erhöhten Nahrungs- und Wasserbedürfnis, auch eine steigende Nachfrage nach Wohn- und Lebensräumen. Sind diese nicht ausreichend vorhanden, werden mehr Flächen für urbane Räume und Industrie erschlossen und somit die Urbanisierung vorangetrieben. Dadurch wird zwar der Lebensraum der Menschen erweitert, doch der Lebensraum der Tiere verkleinert oder ihnen gar komplett genommen.
 
-
-
-
-(4) Lebensraum - Landwirtschaft
-
+### (4) Lebensraum - Landwirtschaft
 Wie in Lebensraum - Urbanisierung schon angesprochen steigt mit der wachsenden Weltbevölkerung der Bedarf an Lebensmitteln und Rohstoffen. Diese werden auf ländlichen Flächen außerhalb des städtischen Raums erzeugt. Kann der aktuelle Bedarf der Menschen mit den bestehenden Agrarflächen gedeckt werden, so wird der noch bestehende Lebensraum der Tiere nicht weiter eingenommen oder beeinträchtigt. Ist dies aber nicht der Fall, wird die Landwirtschaft stets intensiviert und neue Flächen für den landwirtschaftlichen Gebrauch erschlossen, sowie die Nutzung von Pestiziden und Düngern erhöht. Dadurch schrumpft der Lebensraum der Tiere und sie müssen auf andere Strukturen zurückgreifen.
 
-
-
-(5) Wissensvermittlung
-
+### (5) Wissensvermittlung
 Um eine Wissensvermittlung überhaupt zu ermöglichen, eignen sich Menschen Wissen an (Experten), welches sie gegebenenfalls weitergeben wollen. Besteht Interesse an dem zu vermittelnden Wissen, so setzen sich Interessenten mit den Experten in Kontakt oder nehmen einen Kontaktaufbau an. Daraufhin bringen die Experten ihr Wissen in eine vermittelbare Form, sei es mündlich, textlich oder in anderen Varianten. Interessenten können dadurch auf das Expertenwissen zugreifen und eine Wissensvermittlung findet erfolgreich statt. Nun können auch die Interessenten die Form der Experten einnehmen und das gelernte Wissen ebenfalls weitergeben. Besteht vor der Weitergabe allerdings kein Interesse an den spezifischen Wissen so findet keine Wissensvermittlung statt.
-![Flussdiagramme](img/flussdiagramm.jpg) 
 
 ## Paradigmen
 
