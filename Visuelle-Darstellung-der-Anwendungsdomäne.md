@@ -49,8 +49,68 @@ Auf der Suche nach Metaphern wurden wir auf ein Projekt der TU Darmstadt aufmerk
 
 Innerhalb der Metapher werden die Lehrenden als Gärtner*innen verglichen und die Lernenden mit Pflanzen. Die Pflege der Pflanzen symbolisiert das Lehren, während das Wachstum den Zuwachs an Wissen widergespiegelt. In der Metapher wird beschrieben, dass die Pflanzen im Garten frei wachsen und sich entfalten können sollen, dadurch wird verdeutlicht, dass die Individualität der Lernenden im Vordergrund steht und nicht durch Lehrprozesse eingeschränkt werden sollen. Dennoch ist das Zurückschneiden der Pflanzen wichtig um ihnen mehr Kraft und Raum zur weiteren Entwicklung zugeben. Dies soll nicht als Einschränkung, sondern als Förderung von Talenten und Interessen verstanden werden.<sup>17</sup>
 
-## Konzepte als UML-Klassendiagramm
+Diese Methaper zur Wissensvermittlung hat uns bei der Konzeption des System unterstützte und gab Inspiration für die Levelgestaltung.
 
+> Referenz zu Conceptual Design Levelgestaltung
+
+## Konzepte und Beziehungen als UML-Klassendiagramm
+
+Das UML-Klassendiagramm stellt die Konzepte, die in der Bewusstseinsbildung und der Wissensvermittlung zu dem insektenfreundlichen Umgang und der insektenfreundlichen Gestaltung von Erholungsgebieten vertreten sind, und die Beziehungen innerhalb dieser grafisch dar und ermöglicht dadurch eine strukturierte Übersicht.
+
+### Assoziation _Mensch_:_Begrünte Fläche_
+
+Die Klasse _Mensch_ steht in direkter n:m Beziehung zu dem zugehörigen, zu bearbeitenden Erholungsgebiet bzw. der Klasse _Begrünte Fläche._
+
+### Klasse _Begrünte Fläche_
+
+Eine begrünte Fläche kann unterschiedlicher Art sein. Arten sind beispielsweise Balkon oder Garten; auch ein einzelner Topf kann ein Objekt dieser Klasse sein. Des Weiteren unterscheiden sich begrünte Flächen in Betracht auf Größe und Funktion.
+
+### Generalisierung _Begrünte Fläche_:_Region_
+Die Klasse _Begrünte Fläche_ ist eine spezielle Klasse der Klasse _Region_, da sie die gleichen Attribute und Funktionen der Region besitzt und erweitert. Genauso wie die Klasse _Region_ ist die _begrünte Fläche_ einem Ort zugeordnet und kann Werte zu der Erd- sowie Geländebeschaffenheit aufweisen. Neben den Funktionen ausbauen() und verkleinern(), kann die Klasse _begrünte Fläche_ austrocknen und somit die Beschaffenheiten beeinflussen. 
+
+### Komposition _Region_:_Klima_
+
+Die Klasse _Region_ steht mit der Klasse _Klima_ in einer Komposition zueinander, weil eine _Region_ in jedem Fall ein zugehöriges _Klima_ hat, welches Einfluss auf deren Beschaffenheiten hat.
+
+### Klasse _Klima_
+
+Die Klasse _Klima_ zeichnet sich durch die Attribute Wind, Niederschlag und Temperatur aus. Diese Eigenschaften variieren je nach Wetterlage durch die Funktionen regen(), sonne(), schnee() und sturm().
+
+### Komposition _Region_:_Insektenart_
+
+Bei der Klasse _Region_ besteht ebenfalls eine Komposition zu der Klasse _Insektenart_, da eine _Insektenart_ immer in mindestens einer _Region_ vertreten und an die Bedingungen der Region und des zugehörigen Klimas angepasst ist.
+
+### Klasse _Insektenart_
+
+Die Klasse _Insektenart_ lässt sich durch eine Bezeichnung, dem Erscheinungsbild und der Gefährlichkeit identifizieren und hat spezifische Nutzen und Bedürfnisse. Zudem hat eine _Insektenart_ eine variierende Populationsgröße, die sich durch die Funktionen vermehren() und sterben() anpasst.
+
+### Assoziation _Insektenart_:_Pflanzenart_
+
+Die Klassen _Insektenart_ und _Pflanzenart_ stehen in einer engen Abhängigkeit zueinander und sind aufgrund dessen differenziert zu betrachten. Eine _Insektenart_ benötigt mindestens eine _Pflanzenart_, die ihr als Nahrungs- und Lebensgrundlage dient. Auch eine _Pflanzenart_ ist von mehreren _Insektenarten_ abhängig, da diese sich durch pollenAbgeben() vermehren kann und diese Pollen von Insekten transportiert werden. Dies wird durch bestäuben() realisiert.
+
+### Klasse _Pflanzenart_
+
+Eine _Pflanzenart_ zeichnet sich durch einen Namen, eine Gattung, dem Erscheinungsbild und  Gefährlichkeit aus. Sie kann von spezifischen Krankheiten betroffen sein.
+
+### Komposition _Pflanzenart_:_Region_
+
+Die benötigte Wasserzufuhr und die benötigten Wetterbedingungen sind wiederum von der Klasse _Region_, in der die _Pflanzenart_ lebt, abhängig.
+
+### Aggregation (_Insektenart_, _Pflanzenart_, _Region_):`Wissen`
+
+Die Klassen _Insektenart_, _Pflanzenart_ und _Region_ können von der Klasse Wissen beschrieben werden, müssen dies aber nicht zwingend und sind stehen daher durch eine Aggregation zu der Klasse Wissen in einer Beziehung.
+
+### Assoziation _Wissen_:_Mensch_
+
+Das spezifische _Wissen_ können mehreren Menschen besitzen.
+
+### Generalisierung _Mensch_:_Experte_
+
+Aufgrund der Rollenverteilung in dem Paradigma der Wissensvermittlung (s. o.) gibt es zum einen die Klasse _Mensch_, als Konsument des Wissens, durch wissenAufnehmen(), und zum anderen die Klasse _Experte_, als Produzent des Wissens, durch wissenTeilen(). Die Klasse _Mensch_ kann dabei zunächst lediglich Wissen aufnehmen. Ist dieses Wissen aufgenommen werden sie der Klasse _Experte_ zugeordnet, welche die Klasse _Mensch_ durch die Funktion wissenTeilen() erweitert. Da die Klasse _Experte_ eine spezialisierte Klasse der Klasse _Mensch_ ist, kann diese ebenfalls wissenAufnehmen() und impliziert die weiteren Attribute, Funktionen und Beziehungen der Klasse Mensch. Eine Voraussetzung der Klasse _Experte_ ist ein Wissensstand > null.
+
+Besonders die Attribute der Klassen dieses UML-Klassendiagramm sind relevant für das Verständnis des UML-Klassendiagramme aus der Implementierungs-Sicht.
+
+> Zu UML Klassendiagramm Verlinkung ergänzen
 
 ***
 
