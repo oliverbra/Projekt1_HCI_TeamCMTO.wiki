@@ -1,4 +1,5 @@
 # Priorisiungsmatrix
+![Priorisierungsmatrix](img/priorisierungsmatrix2.jpg) 
 
 # Kommunikationstabelle
 
