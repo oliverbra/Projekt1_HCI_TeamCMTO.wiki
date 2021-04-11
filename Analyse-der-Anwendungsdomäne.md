@@ -1,4 +1,4 @@
-### [Domänenmodell](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Domain-Analysis)
+### [Domänenmodell](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Domanenmodell)
 
 ### [Stakeholderanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Stakeholderanalyse)
 
