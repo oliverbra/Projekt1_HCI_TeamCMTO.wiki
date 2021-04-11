@@ -1,3 +1,4 @@
+> Für eine detaillierte Ansicht einer Abbildung: Rechtsklick _Bild in neuem Tab öffnen_
 
 In unserem [Expose](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Expose) könnt ihr euch ein ersten Bild zu unserer Ausgangslage des Projekts 1 machen.
 
