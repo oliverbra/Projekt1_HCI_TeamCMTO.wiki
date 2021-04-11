@@ -98,7 +98,7 @@ Eine _Pflanzenart_ zeichnet sich durch einen Namen, eine Gattung, dem Erscheinun
 
 Die benötigte Wasserzufuhr und die benötigten Wetterbedingungen sind wiederum von der Klasse _Region_, in der die _Pflanzenart_ lebt, abhängig.
 
-### Aggregation (_Insektenart_, _Pflanzenart_, _Region_):`Wissen`
+### Aggregation (_Insektenart_, _Pflanzenart_, _Region_):Wissen
 
 Die Klassen _Insektenart_, _Pflanzenart_ und _Region_ können von der Klasse Wissen beschrieben werden, müssen dies aber nicht zwingend und sind stehen daher durch eine Aggregation zu der Klasse Wissen in einer Beziehung.
 
