@@ -32,7 +32,17 @@ Wie in Lebensraum - Urbanisierung schon angesprochen steigt mit der wachsenden W
 ### (5) Wissensvermittlung
 Um eine Wissensvermittlung überhaupt zu ermöglichen, eignen sich Menschen Wissen an (Experten), welches sie gegebenenfalls weitergeben wollen. Besteht Interesse an dem zu vermittelnden Wissen, so setzen sich Interessenten mit den Experten in Kontakt oder nehmen einen Kontaktaufbau an. Daraufhin bringen die Experten ihr Wissen in eine vermittelbare Form, sei es mündlich, textlich oder in anderen Varianten. Interessenten können dadurch auf das Expertenwissen zugreifen und eine Wissensvermittlung findet erfolgreich statt. Nun können auch die Interessenten die Form der Experten einnehmen und das gelernte Wissen ebenfalls weitergeben. Besteht vor der Weitergabe allerdings kein Interesse an den spezifischen Wissen so findet keine Wissensvermittlung statt.
 
-## Paradigmen
+## Paradigmen zur Wissensvermittlung
+
+Durch die Corona-Pandemie musste sich insbesondere der Bereich der Wissensvermittlung an das digitale Umfeld anpassen. Durch diese Entwicklung entstanden ebenso Paradigmen, die eine neue Machtverteilung in der Lehre fordern<sup>10</sup>. Diese neue Machtverteilung soll die hierarchische Beziehung zwischen Lehrenden und Lernenden durch vermehrte "Teilhabe, Partizipation, Ko-Kreation, horizontalem Wissensaustausch und produktiver Beteiligung"<sup>10</sup>  auflösen. Dadurch soll eine "informierte[], aktive[]  und verantwortliche[] Mitgestaltung der Welt" durch digitale Medien ermöglicht werden.<sup>10</sup>
+
+Im Bereich der Wissensvermittlung findet zurzeit, vor allem an Hochschulen, ein Paradigmenwechsel von dem Lehrparadigma hin zum Lernparadigma statt. Während in der Vergangenheit Lehre hauptsächlich durch das Vorlesen geprägt war, führte die zunehmende freie Verfügbarkeit von Lehrbüchern und Materialien dazu, dass das selbstständige Anwenden und Erarbeiten von Lehrinhalten mehr in den Fokus rückte.<sup>11</sup> Im Lehrparadigma liegt die aktive Rolle bei Lehrenden, im Lernparadigma tragen die aktive Rolle allerdings die Lernenden.<sup>11</sup> Somit kann das Lernparadigma durch die in (10) geforderten Aspekte der Partizipation und des horizontalen Wissensaustausches beschrieben werden.<sup>10</sup>
+
+Das Konsumenten & Produzenten Paradigma beschreibt Lehrende als Produzierende von Materialien zur Wissensvermittlung und Lernende als die Konsumierenden dieser Materialien.<sup>12</sup> Dabei ist diese Rollenzuteilung nie fest und kann sich ständig ändern. Bilden sich Produzierende fort, nehmen sie selbst die Rolle der Konsumierenden ein.<sup>12</sup> Haben sich Konsumierende dagegen ausreichend Wissen angeeignet, sind sie selbst in der Lage dieses Wissen an Andere auf eigene Art und Weise weiterzugeben und nehmen damit die Rolle der Produzierenden an.<sup>12</sup>
+
+Besonders im Kontext des Gärtnerns ist das Lernen von- und untereinander ein wichtiger Bestandteil für den Aufbau einer beständigen Gartengemeinschaft, zumal diese von Menschen unterschiedlicher Herkünfte und Wissensstufen geprägt ist und der Austausch der Mitglieder eine tiefgreifende Verbundenheit fördert.<sup>13</sup>
+
+Hervorzuheben ist dabei, dass das Wissen der Gärtner*innen auf zahlreichen und wissenswerten Kenntnissen und Fähigkeiten, zum Beispiel der Wahl geeigneter Pflanzenarten für heimische Insekten, basieren.<sup>14</sup> Somit gehört die Wissensvermittlung und Aufnahme zu den regulären Praktiken von Gärtner*innen. Darin sehen wir eine Lösung zur Bekämpfung der vorherrschenden Unwissenheit in Bezug auf Pflanzen und Insekten, sowie deren Bedürfnisse und Nutzen.
 
 ## Metaphern
 
@@ -58,3 +68,13 @@ Um eine Wissensvermittlung überhaupt zu ermöglichen, eignen sich Menschen Wiss
 <sup>8</sup> Vgl. Böll, S. (2019): Urbane Artenvielfalt fördern / Arthropodenvielfalt auf heimischen und gebietsfremden Stadtbäumen.
 
 <sup>9</sup> Vgl. Rudknicka, J.: Entwicklung der Weltbevölkerung von Christi Geburt bis zum Jahr 2020, 2021, URL: https://de.statista.com/statistik/daten/studie/1694/umfrage/entwicklung-der-weltbevoelkerungszahl/ [Letzter Aufruf: 30.03.21]
+
+<sup>10</sup> Vgl. Faller, S. : Innovative Wissensvermittlung in der digitalisierten Gesellschaft - Die Digiloglounge, 2020, URL: https://digilog-bw.de/blog/innovative-wissensvermittlung-in-der-digitalisierten-gesellschaft-die-digiloglounge [Letzter Aufruf: 30.03.21]
+
+<sup>11</sup> Vgl. Forster, P. (2006): Vom Lehren zum Lernen: Ein neues Paradigma für die Hochschullehre.
+
+<sup>12</sup> Vgl. Kuntz, C., Braun. O. (2021): HCI Trends im Kontext Gardening.
+
+<sup>13</sup> Hanuma Teja Maddali and Amanda Lazar. 2020. Sociality and Skill Sharing in the Garden. In Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems (Honolulu, HI, USA) (CHI ’20). Association for Computing Machinery, New York, NY, USA, 1–13. https://doi.org/10.1145/3313831.3376246
+
+<sup>14</sup> Swapna Joshi, Natasha Randall, Suraj Chiplunkar, Theodora Wattimena, and Kostas Stavrianakis. 2018. ’We’- A Robotic System to Extend Social Impact of Community Gardens. In Companion of the 2018 ACM/IEEE International Conference on Human-Robot Interaction (Chicago, IL, USA) (HRI ’18). Association for Computing Machinery, New York, NY, USA, 349–350. https://doi.org/10.1145/3173386.3177817
