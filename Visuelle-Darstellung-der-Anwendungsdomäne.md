@@ -29,18 +29,18 @@ Eine der relevantesten Funktionen der Insekten und der intensivste Zusammenhang 
 
 ***
 
-(1) Tscharntke, T. (2020). Landwirtschaft: Mit Vielfalt zur Ernte. In Chemnitz, C. u.a. (2020)2. Insektenatlas 2020/Daten und Fakten über Nütz- und Schädlinge in der Landwirtschaft (S. 12-13).
+<sup>1</sup> Vgl. Tscharntke, T. (2020). Landwirtschaft: Mit Vielfalt zur Ernte. In Chemnitz, C. u.a. (2020)2. Insektenatlas 2020/Daten und Fakten über Nütz- und Schädlinge in der Landwirtschaft.
 
-(2) https://magazin.tu-braunschweig.de/pi-post/libellen-ziehen-in-die-stadt/
+<sup>2</sup> Vgl. Suhling, F.: Libellen ziehen in die Stadt, 2020, URL: https://magazin.tu-braunschweig.de/pi-post/libellen-ziehen-in-die-stadt/ [Letzter Aufruf: 30.03.21]
 
-(3) https://baden-wuerttemberg.nabu.de/news/2020/Mai/28199.html
+<sup>3</sup> Vgl. NABU: Ist das Unkraut oder kann das weg?, 2020, URL: https://baden-wuerttemberg.nabu.de/news/2020/Mai/28199.html [Letzter Aufruf: 30.03.21]
 
-(4) https://www.stadtfarm.de/insektensterben/
+<sup>4</sup> Vgl. Stadtfarm: Insektensterben - und was wir dagegen tun können!, URL: https://www.stadtfarm.de/insektensterben/ [Letzter Aufruf: 30.03.21]
 
-(5) https://de.statista.com/infografik/17074/anteil-ruecklaeufiger-insektenarten/
+<sup>5</sup> Vgl. Suhr, F.: Insektensterben: Nicht nur die Bienen sind bedroht, URL: https://de.statista.com/infografik/17074/anteil-ruecklaeufiger-insektenarten/ [Letzter Aufruf: 30.03.21]
 
-(6) Grüne Infrastruktur im urbanen Raum:Grundlagen, Planung und Umsetzung inder integrierten Stadtentwicklung - Rieke Hansen 2018
+<sup>6</sup> Vgl. Hansen, R. (2018): Grüne Infrastruktur im urbanen Raum: Grundlagen, Planung und Umsetzung in der integrierten Stadtentwicklung.
 
-(7) Die grüne Stadt - Jürgen Breuste 2019
+<sup>7</sup> Vgl. Breuste, J. (2019): Die grüne Stadt / Stadtnatur als Ideal, Leistungsträger und Konzept für Stadtgestaltung.
 
-(8) Urbane Artenvielfalt fördern - Böll 2019
+<sup>8</sup> Vgl. Böll, S. (2019): Urbane Artenvielfalt fördern / Arthropodenvielfalt auf heimischen und gebietsfremden Stadtbäumen.
