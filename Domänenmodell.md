@@ -1,11 +1,13 @@
+## Das Domänenmodell
+
 ![Das Domänenmodell](img/domanenmodell.jpg)
 
-### Existierende Prozesse innerhalb der Domäne
+## Existierende Prozesse innerhalb der Domäne
 
 ![Flussdiagramme](img/flussdiagramm.jpg) 
 
-### Paradigmen
+## Paradigmen
 
-### Metaphern
+## Metaphern
 
-### Konzepte als UML-Klassendiagramm
+## Konzepte als UML-Klassendiagramm
