@@ -1,4 +1,4 @@
-![Das Domänenmodell](img/domanenmodell.jpg) 
+![Das Domänenmodell](img/domänenmodell.jpg) 
 
 ### Existierende Prozesse innerhalb der Domäne
 
