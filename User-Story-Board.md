@@ -35,7 +35,7 @@ Die Nutzer kommen zurück auf den Startbildschirm und erhalten einen Pop-Up Bena
 
 Auf dem Startbildschirm ist es nun den Nutzern möglich, ihre erarbeiten Punkte aus den eigenen Bewertungen und den Bewertungen anderer Grow Spaces einzusammeln und zu sehen wie diese die eigene Stufenanzeige auffüllen
 
-10. **Level Up(Grow Up) **
+10. **Level Up(Grow Up)**
 
 Der Levelaufstieg ist der letzte Schritt in unserem User Story Board und schließt die Aufgabe(Story) ab. Die Nutzer sehen wie ihre komplett gefüllte Stufenleiste und die Aufforderung aufzusteigen. Das interagieren mit der Stufenleiste zeigt den Nutzern an, dass sie nun neue Fertigkeiten freigeschaltet haben und welche Fertigkeiten sie auf der nächsten Stufe erlernen würden. Eine Animation, die ein Wachstum den Nutzern zeigt, soll den Fortschritt verdeutlichen. Die Nutzer dahin getestet werden ob und wie dieser Erfolg sie motivieren würde, das System weiter zu verwenden.
 
