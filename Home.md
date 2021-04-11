@@ -6,7 +6,7 @@ Welcome to the Projekt Team GrowUp wiki!
 Projekt 1 |Projekt 2 |Projekt 3
 
 
-_Unsere Vision_
+Unser Projekt strebt mehr Insektenfreundlichkeit in urbanen Räumen an, durch die Zusammenarbeit und den Austausch einer Community!
 
 _Hier folgt eine Beschreibung des Konzeptes_
 
