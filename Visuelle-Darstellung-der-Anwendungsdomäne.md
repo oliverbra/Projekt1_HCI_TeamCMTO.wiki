@@ -57,6 +57,8 @@ Diese Methaper zur Wissensvermittlung hat uns bei der Konzeption des System unte
 
 Das UML-Klassendiagramm stellt die Konzepte, die in der Bewusstseinsbildung und der Wissensvermittlung zu dem insektenfreundlichen Umgang und der insektenfreundlichen Gestaltung von Erholungsgebieten vertreten sind, und die Beziehungen innerhalb dieser grafisch dar und ermöglicht dadurch eine strukturierte Übersicht.
 
+![UML-Klassendiagramm der Domäne](img/domaneklassendiagramm.jpg) 
+
 ### Assoziation _Mensch_:_Begrünte Fläche_
 
 Die Klasse _Mensch_ steht in direkter n:m Beziehung zu dem zugehörigen, zu bearbeitenden Erholungsgebiet bzw. der Klasse _Begrünte Fläche._
