@@ -1,6 +1,6 @@
 [Experteninterviews](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Leitfaden-&-Ergebnis-der-Experteninterviews)
 
-[How might we?](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/How-might-we%3F)
+[How might we?](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/How-might-we)
 
 [Sprint Questions & Long Term Goal](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Sprint-Questions-&-Long-Term-Goal)
 
