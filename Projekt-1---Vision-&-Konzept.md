@@ -1,7 +1,7 @@
 
 In unserem [Expose](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Expose) könnt ihr euch ein ersten Bild zu unserer Ausgangslage des Projekts 1 machen.
 
-Zu Beginn des Projektes haben wir eine Phase des Verstehens und Fokussierens durchlaufen. Diese wurde insbesondere durch die Durchführung eines Experteninterviews und Recherche bereichert: [Fokusphase](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Fokusphase)
+Zu Beginn des Projektes haben wir eine Phase des Verstehens und Fokussierens durchlaufen. Diese wurde insbesondere durch die Durchführung eines Experteninterviews und Recherche bereichert: [Fokusphase](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Fokusphase).    
 
 Auf Basis der Fokusphase haben wir dann das Nutzungsproblem formuliert:
 
