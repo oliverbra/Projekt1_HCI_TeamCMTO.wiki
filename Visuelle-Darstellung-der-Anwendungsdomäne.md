@@ -44,7 +44,10 @@ Besonders im Kontext des Gärtnerns ist das Lernen von- und untereinander ein wi
 
 Hervorzuheben ist dabei, dass das Wissen der Gärtner*innen auf zahlreichen und wissenswerten Kenntnissen und Fähigkeiten, zum Beispiel der Wahl geeigneter Pflanzenarten für heimische Insekten, basieren.<sup>14</sup> Somit gehört die Wissensvermittlung und Aufnahme zu den regulären Praktiken von Gärtner*innen. Darin sehen wir eine Lösung zur Bekämpfung der vorherrschenden Unwissenheit in Bezug auf Pflanzen und Insekten, sowie deren Bedürfnisse und Nutzen.
 
-## Metaphern
+## Metaphern zur Wissensvermittlung 
+Auf der Suche nach Metaphern wurden wir auf ein Projekt der TU Darmstadt aufmerksam. In diesem Projekt wurden Metaphern zu Bildung und Didaktik offen und partizipativ in Form eines Wikibooks erstellt.<sup>15</sup> Innerhalb des Wikibooks finden sich mehrere Metaphern zur Darstellung von Lehr- und Lernprozessen.<sup>16</sup> Unter anderem wird das Lehren und Lernen mit einem Besuch einer Bäckerei oder dem Bauen eines Hauses verglichen. Passend zu unserer Domäne gibt es ebenfalls einen Vergleich mit dem Anlegen und der Pflege eines wilden Gartens.<sup>17</sup>
+
+Innerhalb der Metapher werden die Lehrenden als Gärtner*innen verglichen und die Lernenden mit Pflanzen. Die Pflege der Pflanzen symbolisiert das Lehren, während das Wachstum den Zuwachs an Wissen widergespiegelt. In der Metapher wird beschrieben, dass die Pflanzen im Garten frei wachsen und sich entfalten können sollen, dadurch wird verdeutlicht, dass die Individualität der Lernenden im Vordergrund steht und nicht durch Lehrprozesse eingeschränkt werden sollen. Dennoch ist das Zurückschneiden der Pflanzen wichtig um ihnen mehr Kraft und Raum zur weiteren Entwicklung zugeben. Dies soll nicht als Einschränkung, sondern als Förderung von Talenten und Interessen verstanden werden.<sup>17</sup>
 
 ## Konzepte als UML-Klassendiagramm
 
@@ -78,3 +81,9 @@ Hervorzuheben ist dabei, dass das Wissen der Gärtner*innen auf zahlreichen und 
 <sup>13</sup> Hanuma Teja Maddali and Amanda Lazar. 2020. Sociality and Skill Sharing in the Garden. In Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems (Honolulu, HI, USA) (CHI ’20). Association for Computing Machinery, New York, NY, USA, 1–13. https://doi.org/10.1145/3313831.3376246
 
 <sup>14</sup> Swapna Joshi, Natasha Randall, Suraj Chiplunkar, Theodora Wattimena, and Kostas Stavrianakis. 2018. ’We’- A Robotic System to Extend Social Impact of Community Gardens. In Companion of the 2018 ACM/IEEE International Conference on Human-Robot Interaction (Chicago, IL, USA) (HRI ’18). Association for Computing Machinery, New York, NY, USA, 349–350. https://doi.org/10.1145/3173386.3177817
+
+<sup>15</sup> Rau, F.: Lehren und Lernen metaphorisch verstehen? Ein kollaboratives Wikibookprojekt, 2015, URL: https://www.medienbildung.tu-darmstadt.de/projekte_medienbildung_1/forschung___entwicklung/projekt__metaphern_zum_lehren_und_lernen_/metaphern_wikibook.de.jsp [Letzter Aufruf: 30.03.21]
+
+<sup>16</sup> Wikibooks: Lehren, Lernen und Bildung metaphorisch verstehen, 2018, URL: https://de.wikibooks.org/wiki/Lehren,_Lernen_und_Bildung_metaphorisch_verstehen [Letzter Aufruf: 30.03.21]
+
+<sup>17</sup> Wikibooks: Lehren, Lernen und Bildung metaphorisch verstehen/ Vorstellungen/ Lehren und Lernen ist wie das Anlegen und Pflegen eines wilden, 2016, URL: Gartenshttps://de.wikibooks.org/wiki/Lehren,_Lernen_und_Bildung_metaphorisch_verstehen/_Vorstellungen/_Lehren_und_Lernen_ist_wie_das_Anlegen_und_Pflegen_eines_wilden_Gartens [Letzter Aufruf: 30.03.21]
