@@ -1,6 +1,8 @@
-![Mindmap zur Domänenanalyse](img/domainmap.jpg) 
+![Das Domänenmodell](img/domänenmodell.jpg) 
 
 ### Existierende Prozesse innerhalb der Domäne
+
+![Flussdiagramme](img/flussdiagramm.jpg) 
 
 ### Paradigmen
 
