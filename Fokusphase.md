@@ -1,0 +1,1 @@
+![Mindmap zur Domänenanalyse](img/domainmap.jpg) 
