@@ -17,6 +17,7 @@ die umweltfreundliche Gestaltung urbaner Grünflächen einsetzen. Die zweite Gru
 besteht aus den Vermittlern von Informationen, zum Beispiel erfahrenen Gärtnern*innen oder
 Imker*innen. 
 
+## Discover
 Die erste Phase, **Discover**, beschreibt wie Nutzende auf das System aufmerksam
 werden. Die erste Kernnutzergruppe kann zum Beispiel über Werbung auf den sozialen
 Medien in relevanten Nischen oder in Zeitschriften zum Thema Nachhaltigkeit oder
@@ -26,11 +27,13 @@ aufbauen soll, können Nutzende von sich aus auch Andere darauf aufmerksam mache
 Zu dieser Phase stellt sich die Frage wie Menschen, die auf das System aufmerksam
 geworden sind, dazu bewegt werden können es auch auszuprobieren.
 
+## Learn
 Die zweite Phase, **Learn**, schließt direkt an die erste Phase an. Nachdem Nutzende auf
 das System aufmerksam geworden sind, müssen sie Informationen zu diesem erhalten.
 Dazu können sie beispielsweise auf eine Website mit detaillierten Informationen zu dem
 System, dessen Ziel und Funktion weitergeleitet werden.
 
+## Using
 Die dritte Phase, **Using**, beschreibt schließlich die Funktionen des Systems durch die
 Nutzende ein Ziel erreichen können. Als Ziel wurde die umweltfreundliche Gestaltung 
 eines eigenen Gartens oder Balkons gewählt. Zur Erreichung dieses Ziels können
@@ -44,6 +47,7 @@ Phase betreffen, sind unter anderem wie Nutzende im System repräsentiert werden
 Nutzende mit Mentoren vernetzt werden und wie das Erlernen nachhaltiger
 Gärtnereifähigkeiten gefördert werden kann.
 
+## Fokus
 Der Bereich „Präsentation des eigenen Gartens / Balkons“ wurde dabei als Fokus für das
 weitere Vorgehen im Projekt ausgewählt. Wir haben uns dafür entschieden, da durch das
 Vorzeigen ein Austausch in der Community angestoßen wird und durch das Betrachten
