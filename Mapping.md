@@ -5,6 +5,8 @@ Nachdem die Phasen dargestellt wurden, werden relevante _How might we_ Frage in 
 _Map_ eingetragen und ein Fokusbereich aus der _Map_ markiert, der im weiteren Verlauf des
 Projekts bearbeitet wird.
 
+![Map](img/mapping.jpg)
+
 Zu Beginn des Prozesses wurden mehrere Nutzergruppen in die _Map_ eingetragen. Durch
 Arbeiten innerhalb des Moduls „_Business Innovation_“ waren uns bereits relevante
 Nutzergruppen bekannt. Da das System eine Community über Insekten- und
@@ -49,4 +51,3 @@ der verschiedenen Gärten und Balkone deren Stärken und Schwächen erkannt werd
 können. Die Stärken verschiedener Gärten können als Inspiration dienen und nachgeahmt
 werden. Die Schwächen zeigen dagegen Potenziale für Verbesserungen auf. Wir nehmen
 an, dass dadurch bereits Aspekte eines umweltfreundlichen Grünraums vermittelt werden.
-![Map](img/mapping.jpg)
