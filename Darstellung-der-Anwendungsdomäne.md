@@ -32,7 +32,7 @@ Wie in Lebensraum - Urbanisierung schon angesprochen steigt mit der wachsenden W
 ### (5) Wissensvermittlung
 Um eine Wissensvermittlung überhaupt zu ermöglichen, eignen sich Menschen Wissen an (Experten), welches sie gegebenenfalls weitergeben wollen. Besteht Interesse an dem zu vermittelnden Wissen, so setzen sich Interessenten mit den Experten in Kontakt oder nehmen einen Kontaktaufbau an. Daraufhin bringen die Experten ihr Wissen in eine vermittelbare Form, sei es mündlich, textlich oder in anderen Varianten. Interessenten können dadurch auf das Expertenwissen zugreifen und eine Wissensvermittlung findet erfolgreich statt. Nun können auch die Interessenten die Form der Experten einnehmen und das gelernte Wissen ebenfalls weitergeben. Besteht vor der Weitergabe allerdings kein Interesse an den spezifischen Wissen so findet keine Wissensvermittlung statt.
 
-# Paradigmen zur Wissensvermittlung
+# Paradigmen zur Wissensvermittlung <a name="paradigmen"></a>
 
 Durch die Corona-Pandemie musste sich insbesondere der Bereich der Wissensvermittlung an das digitale Umfeld anpassen. Durch diese Entwicklung entstanden ebenso Paradigmen, die eine neue Machtverteilung in der Lehre fordern<sup>10</sup>. Diese neue Machtverteilung soll die hierarchische Beziehung zwischen Lehrenden und Lernenden durch vermehrte "Teilhabe, Partizipation, Ko-Kreation, horizontalem Wissensaustausch und produktiver Beteiligung"<sup>10</sup>  auflösen. Dadurch soll eine "informierte[], aktive[]  und verantwortliche[] Mitgestaltung der Welt" durch digitale Medien ermöglicht werden.<sup>10</sup>
 
@@ -108,7 +108,7 @@ Das spezifische _Wissen_ können mehreren Menschen besitzen.
 
 ### Generalisierung _Mensch_:_Experte_
 
-Aufgrund der Rollenverteilung in dem Paradigma der Wissensvermittlung (s. o.) gibt es zum einen die Klasse _Mensch_, als Konsument des Wissens, durch wissenAufnehmen(), und zum anderen die Klasse _Experte_, als Produzent des Wissens, durch wissenTeilen(). Die Klasse _Mensch_ kann dabei zunächst lediglich Wissen aufnehmen. Ist dieses Wissen aufgenommen werden sie der Klasse _Experte_ zugeordnet, welche die Klasse _Mensch_ durch die Funktion wissenTeilen() erweitert. Da die Klasse _Experte_ eine spezialisierte Klasse der Klasse _Mensch_ ist, kann diese ebenfalls wissenAufnehmen() und impliziert die weiteren Attribute, Funktionen und Beziehungen der Klasse Mensch. Eine Voraussetzung der Klasse _Experte_ ist ein Wissensstand > null.
+Aufgrund der Rollenverteilung in dem Paradigma der Wissensvermittlung ([s. o.](#paradigmen)) gibt es zum einen die Klasse _Mensch_, als Konsument des Wissens, durch wissenAufnehmen(), und zum anderen die Klasse _Experte_, als Produzent des Wissens, durch wissenTeilen(). Die Klasse _Mensch_ kann dabei zunächst lediglich Wissen aufnehmen. Ist dieses Wissen aufgenommen werden sie der Klasse _Experte_ zugeordnet, welche die Klasse _Mensch_ durch die Funktion wissenTeilen() erweitert. Da die Klasse _Experte_ eine spezialisierte Klasse der Klasse _Mensch_ ist, kann diese ebenfalls wissenAufnehmen() und impliziert die weiteren Attribute, Funktionen und Beziehungen der Klasse Mensch. Eine Voraussetzung der Klasse _Experte_ ist ein Wissensstand > null.
 
 Besonders die Attribute der Klassen dieses UML-Klassendiagramm sind relevant für das Verständnis des UML-Klassendiagramme aus der Implementierungs-Sicht.
 
