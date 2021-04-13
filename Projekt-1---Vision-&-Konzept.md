@@ -37,11 +37,11 @@ Nach der Fokusphase und einer intensiven Analyse der Anwendungsdomäne sowie Sta
 ## Design Sprint
 Das Modul _Design Sprint_ hat uns insbesondere bei der Entwicklung des Konzeptes unterstützt. 
 
-### Long Term Goal
-> Ziel dieses Projekts ist die Gestaltung der UX einer digitalen Lösung mit der eine Community über Insekten- und Pflanzenarten, deren Bedürfnisse und deren Nutzen speziell für den urbanen Raum aufgeklärt wird und voneinander lernt.
-
 Der _Design Sprint_ wurde auf vier Tage unterteilt: [Day 1](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-1) | [Day 2](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-2) | [Day 3](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-3)
  | [Day 4](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-4)
+
+### Long Term Goal
+> Ziel dieses Projekts ist die Gestaltung der UX einer digitalen Lösung mit der eine Community über Insekten- und Pflanzenarten, deren Bedürfnisse und deren Nutzen speziell für den urbanen Raum aufgeklärt wird und voneinander lernt.
 
 ### Prototyp
 
