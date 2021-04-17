@@ -19,5 +19,7 @@
 
 [Niedrige Priorität](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Nutzungsanforderungen#low)
 
+[Datei mit allen Anforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%201/Anforderungen.jpg)
+
 > Verweis auf Anforderungen; Einige hier als Beispiel einfügen
 
