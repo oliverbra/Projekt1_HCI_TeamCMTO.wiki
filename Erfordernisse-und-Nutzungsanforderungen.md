@@ -9,7 +9,7 @@
 
 [Gärtnereien](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/SWOT-Analyse#gartnereien)
 
-## Erfordernisse
+## [Erfordernisse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Erfordernisse)
 
 ## [Nutzungsanforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Nutzungsanforderungen)
 
