@@ -9,7 +9,7 @@
 
 [Realer Raum](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Interaction-Spaces#real)
 
-## Navigation Model
+## [Navigation Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Navigation-Model)
 [User-Navigation](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Navigation-Model#user)
 
 [Prozess-Navigation](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Navigation-Model#prozess)
