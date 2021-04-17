@@ -1,8 +1,8 @@
 ### Use Cases
-### Content Model
-### Interaction Spaces
-### Navigation Model
-### Spezifikation der Interaktionsparadigmen
+## Content Model
+## Interaction Spaces
+## Navigation Model
+## Spezifikation der Interaktionsparadigmen
 # Systemcharakter
 
 Der Systemcharakter von _Grow Up_ ist geprägt von den Haupt-Komponenten _Grow Points_, die _Grow Spaces_, die Bewertung und die Kommunikation.
