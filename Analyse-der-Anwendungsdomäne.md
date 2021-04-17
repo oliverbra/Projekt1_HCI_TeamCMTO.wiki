@@ -15,3 +15,8 @@
 [Darstellung der Stakeholder und deren Beziehungen durch die Stakeholder-Map](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Stakeholderanalyse#stakeholdermap)
 
 ## [Spezifikation der Nutzungskontexte](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Spezifikation-der-Nutzungskontexte)
+[Bewusstseinsbildung zur Artenvielfalt von Insekten ihren Bedürfnissen und ihren Nutzen für die Region](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Spezifikation-der-Nutzungskontexte#bewusst1)
+
+[Wissensvermittlung für den Aufbau und Instandhaltung von Pflanzen, ihren Bedürfnissen, sowie ihren Nutzen für regionale Insekten](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Spezifikation-der-Nutzungskontexte#wissen)
+
+[Bewusstseinsbildung für den Aufbau und Instandhaltung eines Gartens](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Spezifikation-der-Nutzungskontexte#bewusst2)
