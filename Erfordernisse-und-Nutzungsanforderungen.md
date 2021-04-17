@@ -1,4 +1,15 @@
 # SWOT-Analyse
+
+![Balkon- / Terassenbesitzer](img/swotbalkonbesitzer.jpg)
+
+![Hobbygärtner](img/swothobbygartner.jpg)
+
+![Naturschutzverband](img/swotnaturschutzverband.jpg)
+
+![Umweltwissenschaftler](img/swotwissenschaftler.jpg)
+
+![Gärtnereien](img/swotgartnereien.jpg)
+
 # Erfordernisse
 # Nutzungsanforderungen
 > Verweis auf Anforderungen; Einige hier als Beispiel einfügen
