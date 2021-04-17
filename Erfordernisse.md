@@ -1,0 +1,1 @@
+[Die gesamte Datei mit den Erfordernissen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%201/Erfordernisse.jpg)
