@@ -29,7 +29,7 @@ Die Zahl der Menschen nimmt kontinuierlich zu. Alleine von 2010 auf 2020 hat sic
 ### (4) Lebensraum - Landwirtschaft
 Wie in Lebensraum - Urbanisierung schon angesprochen steigt mit der wachsenden Weltbevölkerung der Bedarf an Lebensmitteln und Rohstoffen. Diese werden auf ländlichen Flächen außerhalb des städtischen Raums erzeugt. Kann der aktuelle Bedarf der Menschen mit den bestehenden Agrarflächen gedeckt werden, so wird der noch bestehende Lebensraum der Tiere nicht weiter eingenommen oder beeinträchtigt. Ist dies aber nicht der Fall, wird die Landwirtschaft stets intensiviert und neue Flächen für den landwirtschaftlichen Gebrauch erschlossen, sowie die Nutzung von Pestiziden und Düngern erhöht. Dadurch schrumpft der Lebensraum der Tiere und sie müssen auf andere Strukturen zurückgreifen.
 
-### (5) Wissensvermittlung
+### (5) Wissensvermittlung <a name="wissensvermittlung"></a>
 Um eine Wissensvermittlung überhaupt zu ermöglichen, eignen sich Menschen Wissen an (Experten), welches sie gegebenenfalls weitergeben wollen. Besteht Interesse an dem zu vermittelnden Wissen, so setzen sich Interessenten mit den Experten in Kontakt oder nehmen einen Kontaktaufbau an. Daraufhin bringen die Experten ihr Wissen in eine vermittelbare Form, sei es mündlich, textlich oder in anderen Varianten. Interessenten können dadurch auf das Expertenwissen zugreifen und eine Wissensvermittlung findet erfolgreich statt. Nun können auch die Interessenten die Form der Experten einnehmen und das gelernte Wissen ebenfalls weitergeben. Besteht vor der Weitergabe allerdings kein Interesse an den spezifischen Wissen so findet keine Wissensvermittlung statt.
 
 # Paradigmen zur Wissensvermittlung <a name="paradigmen"></a>
