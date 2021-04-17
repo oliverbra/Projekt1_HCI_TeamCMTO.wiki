@@ -11,6 +11,8 @@
 
 ## [Erfordernisse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Erfordernisse)
 
+[Datei mit allen Erfordernissen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%201/Erfordernisse.jpg)
+
 ## [Nutzungsanforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Nutzungsanforderungen)
 
 [Hohe Priorität](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Nutzungsanforderungen#high)
@@ -21,5 +23,4 @@
 
 [Datei mit allen Anforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%201/Anforderungen.jpg)
 
-> Verweis auf Anforderungen; Einige hier als Beispiel einfügen
 
