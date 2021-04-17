@@ -1,6 +1,6 @@
 Für die Interaktion mit dem System spielen sowohl die reale, als auch die virtuelle Welt eine Rolle. Während die reale Welt den Ort darstellt an dem sich die begrünten Flächen und Pflanzen der Nutzenden befinden und Tiere leben, stellt die virtuelle Welt den Ort dar, an dem ein Austausch innerhalb einer Gemeinschaft stattfindet und diese Gemeinschaft von- und untereinander neues Wissen und Fähigkeiten lernt. Die Nutzung des Systems findet vollkommen im virtuellen Raum statt; allerdings beziehen sich vermittelte Inhalte auf die reale Welt und finden dort Anwendung. Weiterhin werden Abbildungen des realen Raums durch Fotografien und Beschreibungen in den virtuellen Raum überführt.
 
-## Virtueller Raum
+## Virtueller Raum <a name="virtuell"></a>
 
 ### Grow Space
 
@@ -21,7 +21,7 @@ Erlangtes Wissen kann schließlich im realen Raum angewandt werden.
 Indem Wissen erlangt und weitergeben wird können Nutzende _GrowPoints_ sammeln und in Rängen aufsteigen, wodurch ihr erzielter Fortschritt bei der Erlangung und Vertiefung eines umweltbewussten und insektenfreundlichen Bewusstseins symbolisch dargestellt wird.
 
 
-## Realer Raum
+## Realer Raum <a name="real"></a>
 
 Bevor erlangtes Wissen im realen Raum angewandt oder ein GS zur Präsentation im virtuellen Raum erstellt werden kann, muss in der realen Welt eine begrünte Fläche erschlossen und Pflanzen darin angelegt werden. Erst dadurch wird es möglich, die zur Erstellung eines GS notwendigen Bilder zu fotografieren.
 
