@@ -12,11 +12,11 @@
 # Erfordernisse
 # [Nutzungsanforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Nutzungsanforderungen)
 
-### [Hohe Priorität](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Nutzungsanforderungen#high)
+[Hohe Priorität](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Nutzungsanforderungen#high)
 
-### [Mittlere Priorität](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Nutzungsanforderungen#mid)
+[Mittlere Priorität](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Nutzungsanforderungen#mid)
 
-### [Niedrige Priorität](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Nutzungsanforderungen#low)
+[Niedrige Priorität](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Nutzungsanforderungen#low)
 
 > Verweis auf Anforderungen; Einige hier als Beispiel einfügen
 
