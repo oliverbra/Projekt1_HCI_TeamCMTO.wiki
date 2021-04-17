@@ -2,9 +2,13 @@ Im System befinden sich zwei hauptsächliche Konzepte. Dabei handelt es sich um 
 
 ## Hobbygärtner
 
+![Content Model](img/contentmodel2.jpg)
+
 Hobby Gärtner sind die Nutzende des Systems. Sie sind in der Lage GS anzulegen, zu bewerten und sich inspirierende GS zu merken. Um erlangtes Wissen und Fortschritte bei der insektenfreundlichen Gestaltung zu repräsentieren wird ihr allgemeiner Fortschritt durch _GrowPoints_ dargestellt.
 
 ## GrowSpace
+
+![Content Model](img/contentmodel1.jpg)
 
 _GrowSpaces_ werden von Nutzenden angelegt. Dazu ist es erforderlich, dass Nutzende dem GS durch individuelle Informationen, wie einer Beschreibung und einem Ziel, welches sie verfolgen, und realitätsnahe Informationen, wie die Kategorie des GS und darin vorkommende Pflanzen, zu beschreiben. Die realitätsnahen Informationen sollen den GS durch Daten und Fakten nüchtern und anschaulich darstellen. Durch die individuellen Informationen wird es möglich den GS persönlich zu präsentieren.
 
