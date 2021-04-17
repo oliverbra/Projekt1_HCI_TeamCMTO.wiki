@@ -5,7 +5,7 @@ Um diese Funktionalität des MVPs zu gewährleisten wurden folgende funktionale 
 
 Nutzende müssen einen GS anlegen und ihn mit Informationen füllen können. Beigetragene Informationen müssen sowohl die Realität beschreiben, als auch einen Überblick zum GS bieten. Da ein GS einen organischen und veränderbaren Raum abbildet, müssen gemachte Angaben auch wieder geändert oder entfernt werden können. 
 
-![Anfoderung1](img/anforderung1.jpg)
+![Anfoderung1](img/anforderung1.png)
 
 Da Pflanzen die wichtigsten Objekte eines GS sind, muss das System Nutzende mit Informationen zu den Bedürfnissen, der Pflege und dem Nutzen einer Pflanzenart versorgen. Gemäß dem Prinzip "Steuerbarkeit" nach ISO 9241, Teil 110 darf das System nicht erzwingen, dass alle Angaben zu einem GS gemacht werden müssen, stattdessen müssen Nutzende die Möglichkeit haben nur Angaben zu machen, die sie als relevant ansehen.
 
@@ -18,11 +18,11 @@ Damit sich Nutzende anhand der GS anderer Nutzender zu der insektenfreundlichen 
 
 Um einen GS angemessen bewerten zu können muss das System Nutzenden GS, zu denen sie eine fundierte Bewertung abgeben können, zum Bewerten vorschlagen. Ebenso müssen zutreffende Bewertungskriterien dargestellt und erklärt werden, um Nutzende bei der Abgabe einer subjektiven Bewertung zu unterstützen. Hilfreiche, in einer Bewertung, vermittelte Informationen müssen von Experten hervorgehoben werden können, damit deren Qualität auch von Novizen erkannt werden kann. Dazu ist es auch notwendig, dass Experten im System selbst hervorgehoben sind, um deren Qualifikation zu verdeutlichen.
 
-![Anforderung4](img/anforderung4.jpg)
+![Anforderung4](img/anforderung4.png)
 
 Um Fortschritte des Wissensstandes zur Thematik und bei der insektenfreundlichen Gestaltung von Grünflächen zu verdeutlichen, muss das System Indikatoren besitzen, die dies verdeutlichen. Beispielsweise kann dies durch die Anzeige von Rängen Nutzender oder der Durchschnittsbewertung eines GS geschehen.
 
-![Anforderung5](img/anforderung5.jpg)
+![Anforderung5](img/anforderung5.png)
 
 ## Mittlere Priorität <a name="mid"></a>
 
@@ -30,19 +30,19 @@ Nachdem die Anforderungen mit der höchsten Priorität, die generelle Funktional
 
 So soll es möglich werden weitere Informationen in einen GS angeben zu können und auch Informationen zu den darin vorkommenden Insekten zu erhalten.
 
-![MidAnforderung1](img/midanforderung1.jpg)
+![MidAnforderung1](img/midanforderung1.png)
 
 Bei der Inspiration durch das Betrachten von GS sollen weitere GS, mit unterschiedlichen vordefinierten Eigenschaften, vorgeschlagen und die Suche nach GS mit bestimmten Eigenschaften ermöglicht werden. Außerdem soll das System Markierungen für Pflanzenarten bereitstellen, die entweder für eine bestimmte Insektenart oder eine GS-Kategorie besonders geeignet ist. Dadurch wird ermöglicht, dass jeweilige Insektenarten gezielt gefördert oder bestimmte GS-Kategorien gezielt bepflanzt werden können.
 
-![MidAnforderung2](img/midanforderung2.jpg)
+![MidAnforderung2](img/midanforderung2.png)
 
 Das Bewertungssystem soll um die Kontrolle abgegebener Bewertungen durch Experten ergänzt werden. Somit wird es ihnen ermöglicht, Bewertungen mit fehlerhaften Informationen zu entfernen.
 
-![MidAnforderung3](img/midanforderung3.jpg)
+![MidAnforderung3](img/midanforderung3.png)
 
 Nachdem Nutzende Informationen durch das System erlangt und vertieft haben und sich somit eine eigene Wissensbasis aufgebaut haben, sollen sie die Möglichkeit haben selbst zum Experten zu werden um ihr Wissen innerhalb der Community weitergeben zu können. Infolge dessen sollen auch bestehende Experten die Möglichkeit erhalten Nutzende für eine Beförderung zum Experten vorzuschlagen.
 
-![MidAnforderung4](img/midanforderung4.jpg)
+![MidAnforderung4](img/midanforderung4.png)
 
 ## Niedrige Priorität <a name="low"></a>
 
