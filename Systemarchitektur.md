@@ -8,7 +8,34 @@ Für den Aufbau der Architektur wurden verschiedene Entwurfsmuster betrachtet. D
 
 Entschieden haben wir uns für eine Architektur, die das MVP Entwurfsmuster umsetzen soll. Grundlegend für diese Entscheidungen waren die Aspekte, dass in MVP eine View lediglich dazu dient Inhalte darzustellen und Nutzeraktionen immer über den Presenter gehandhabt werden, wodurch der Einsatz des Musters für uns intuitiv wirkt, sowie die bessere Testbarkeit von Funktionen.
 
-## Spezifikation
+![Spezifikation](img/architekturspezi1.jpg)
+
+## Spezifikation anhand _Spezifischen GS zur Inspiration auswählen_
+
+Beispiel: Spezifischen GS zur Inspiration auswählen 
+
+![Spezifikation](img/architekturspezi2.jpg)
+
+Initial situation: User is on main page
+
+1. User clicks on filter menu
+1. View forwards user interaction to Presenter
+1. Presenter updates View to filter menu
+1. User sees filter menu
+1. User selects GS category "Balkon"
+1. User selects "Nur Experten GS"
+1. User clicks on apply filter
+1. View forwards user selection and interaction to presenter
+1. Presenter updates Model
+1. Model sends acknowledgment to Presenter
+1. Presenter updates view back to main page
+1. User sees main page
+1. User clicks on "Inspirieren"
+1. View forwards user interaction to Presenter
+1. Presenter requests a random GS fitting to the made selection from the Model
+1. Model sends a GS fitting to the selection to the Presenter
+1. Presenter updates View with said GS
+1. User sees a fitting GS as inspiration
 
 ***
 
