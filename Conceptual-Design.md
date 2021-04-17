@@ -1,5 +1,5 @@
 ### Use Cases
-## Content Model
+## [Content Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Content-Model)
 ## Interaction Spaces
 ## Navigation Model
 ## Spezifikation der Interaktionsparadigmen
