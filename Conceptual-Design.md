@@ -10,6 +10,10 @@
 [Realer Raum](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Interaction-Spaces#real)
 
 ## Navigation Model
+[User-Navigation](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Navigation-Model#user)
+
+[Prozess-Navigation](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Navigation-Model#prozess)
+
 ## Spezifikation der Interaktionsparadigmen
 # Systemcharakter
 
