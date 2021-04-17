@@ -8,7 +8,7 @@
 
 [Zielhierarchie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Zielhierarchie)
 
-[Erfordernisse und Nutzungsanforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Erfordernisse-und-Nutzungsanforderungen)
+[SWOT, Erfordernisse und Nutzungsanforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/SWOT,-Erfordernisse-und-Nutzungsanforderungen)
 
 [Conceptual Design](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Conceptual-Design)
 
