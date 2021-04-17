@@ -1,5 +1,7 @@
 Für die Interaktion mit dem System spielen sowohl die reale, als auch die virtuelle Welt eine Rolle. Während die reale Welt den Ort darstellt an dem sich die begrünten Flächen und Pflanzen der Nutzenden befinden und Tiere leben, stellt die virtuelle Welt den Ort dar, an dem ein Austausch innerhalb einer Gemeinschaft stattfindet und diese Gemeinschaft von- und untereinander neues Wissen und Fähigkeiten lernt. Die Nutzung des Systems findet vollkommen im virtuellen Raum statt; allerdings beziehen sich vermittelte Inhalte auf die reale Welt und finden dort Anwendung. Weiterhin werden Abbildungen des realen Raums durch Fotografien und Beschreibungen in den virtuellen Raum überführt.
 
+![Interaction Spaces](img/interactionspaces.jpg)
+
 ## Virtueller Raum <a name="virtuell"></a>
 
 ### Grow Space
