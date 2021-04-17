@@ -1,5 +1,13 @@
-# SWOT-Analyse
+## [SWOT-Analyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/SWOT-Analyse)
+[Balkon- und Terassenbesitzer](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/SWOT-Analyse#balkonbesitzer)
 
+[Hobbygärtner](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/SWOT-Analyse#hobbygartner)
+
+[Naturschutzverband](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/SWOT-Analyse#verband)
+
+[Umweltwissenschaftler](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/SWOT-Analyse#wissenschaftler)
+
+[Gärtnereien](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/SWOT-Analyse#gartnereien)
 
 # Erfordernisse
 # Nutzungsanforderungen
