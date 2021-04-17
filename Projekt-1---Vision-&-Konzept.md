@@ -33,7 +33,7 @@ Nach der Fokusphase und einer intensiven Analyse der Anwendungsdomäne sowie Sta
 
 ### [Realisierung und Implementierung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Realisierung-und-Implementierung)
 
-## Design Sprint
+# Design Sprint
 Das Modul _Design Sprint_ hat uns insbesondere bei der Entwicklung des Konzeptes unterstützt. 
 
 Der _Design Sprint_ wurde auf vier Tage unterteilt: [Day 1](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-1) | [Day 2](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-2) | [Day 3](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-3)
@@ -42,7 +42,7 @@ Der _Design Sprint_ wurde auf vier Tage unterteilt: [Day 1](https://github.com/o
 ### Long Term Goal
 > Ziel dieses Projekts ist die Gestaltung der UX einer digitalen Lösung mit der eine Community über Insekten- und Pflanzenarten, deren Bedürfnisse und deren Nutzen speziell für den urbanen Raum aufgeklärt wird und voneinander lernt.
 
-### Prototyp
+## Prototyp
 
 Innerhalb des _Design Sprint_ haben wir einen Click Dummy als Prototyp erstellt. Genauere Informationen sind im [Sprint Day 3](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-3) zu finden. 
 
@@ -52,13 +52,13 @@ Hier kannst du dich direkt durch beide Versionen klicken:
 
 > V2: https://xd.adobe.com/view/f0aaacbb-ee66-44e6-8097-299c0ee8c1f0-a5f9/?fullscreen
 
-### Dokumentation
+## Dokumentation
 
 [Die Gesamt-Dokumentation für den _Design Sprint_ auf einem Blick](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint-Dokumentation)
 
 Hier gehts zu unserem Miro-Board: https://miro.com/app/board/o9J_lcetnBo=/
 
-## Business Innovation <a name="businessinnovation"></a> 
+# Business Innovation <a name="businessinnovation"></a> 
 
 Durch das Modul _Business Innovation_ haben wir die Möglichkeit genutzt, unser Projekt aus einer unternehmerischen Perspektive zu betrachten. Das sind die Artefakte, die in diesem Modul entstanden sind: 
 
