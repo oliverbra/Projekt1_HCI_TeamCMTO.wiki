@@ -1,12 +1,13 @@
-Für die Stakeholder-Analyse haben wir zunächst ein Brainstorming betrieben und diese daraufhin in Kategorien Nutzer, Experten, Institute, Politik und Vereinigungen aufgeteilt. In der folgenden Priorisierungsmatrix haben wir dann die vorerst wichtigsten anhand der Skalen _Power_ und _Interest_ priorisiert.
+Für die Stakeholder-Analyse haben wir zunächst ein Brainstorming betrieben und diese daraufhin in Kategorien Nutzer, Experten, Institute, Politik und Vereinigungen aufgeteilt. 
 
 # Priorisiungsmatrix <a name="matrix"></a>
+In der folgenden Priorisierungsmatrix haben wir dann die vorerst wichtigsten Stakeholder anhand der Skalen _Power_ und _Interest_ priorisiert.
+
+![Priorisierungsmatrix](img/priorisierungsmatrix2.jpg) 
 
 Von Bedeutung für das System sind vor allem die Stakeholder in den Bereichen _Manage closely_ und _Keep satisfied_, da sie entweder das meiste Interesse an dem System oder die meiste Relevanz für das System besitzen und somit direkte Stakeholder darstellen. Die Stakeholder Hobbygärtner und Terrassen-/Balkonbesitzer sind von hoher Priorität für das System, da sie die primäre Zielgruppe darstellen. Da diese Stakeholder Terrassen, Gärten und Balkone im urbanen Raum besitzen, sind sie Akteure, die sich direkt für das Insektenwohl einsetzen können, indem sie ihre Außenräume auf die Bedürfnisse der Insekten angepasst gestalten. 
 
 Des Weiteren werden Naturschutzverbände, Umweltwissenschaftler und Gärtnereien/Landschaftsgärtner im Bereich _Manage Closely_ angesehen, da sie durch ihr Expertenwissen wichtige Informationen beitragen können und kollaborativ die Entwicklung des Systems unterstützen können.
-
-![Priorisierungsmatrix](img/priorisierungsmatrix2.jpg) 
 
 # Stakeholder-Map <a name="stakeholdermap"></a>
 
