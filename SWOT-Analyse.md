@@ -1,3 +1,5 @@
+Die SWOT-Analyse wurde für die höchstpriorisierten Stakeholder, die in der [Stakeholderanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Stakeholderanalyse) identifiziert wurde, durchgeführt.
+
 ### Balkon- und Terassenbesitzer  <a name="balkonbesitzer"></a>
 
 ![Balkon- / Terassenbesitzer](img/swotbalkonbesitzer.jpg)
