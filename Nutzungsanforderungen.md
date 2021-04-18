@@ -47,3 +47,38 @@ Nachdem Nutzende Informationen durch das System erlangt und vertieft haben und s
 ## Niedrige Priorität <a name="low"></a>
 
 Alle funktionalen Anforderungen zum Aufbau von Kontakt und zur Wissensvermittlung durch Experten außerhalb von Bewertungen werden für einen MVP des Konzepts als nicht prioritär angesehen, da vorerst das Anlegen eines GS und das eigenständige Erkennen relevanter Informationen durch Inspiration und Bewertung anderer GS fokussiert wird. Ebenso wird das Bereitstellen von FAQs im MVP als nicht prioritär angesehen. Zum einen aus den eben beschriebenen Grund, zum anderen, da zuerst häufig gestellte Fragen identifiziert und deren Antworten formuliert werden müssen. Weiterhin würde eine Moderation von Diskussionen durch Experten den Scope des MVP und Fokus des Projekts übersteigen. Das Zurücknehmen von Bewertungen, falls fehlerhafte Angaben gemacht wurden, wird ebenfalls vorerst als nicht prioritär angesehen, da organisatorische Anforderungen, die Abgabe qualitativer und korrekter Bewertungen sicherstellen sollen.
+
+# Qualitative Anforderungen <a name="quali"></a>
+
+Die qualitativen Anforderungen an das System lassen sich in Erwartungen aufteilen, die in Bezug auf Umweltschutz stattfinden und Erwartungen die generell an das System gestellt werden. Die Anforderung: "Das System muss fähig sein, Nutzern zu helfen/unterstützen lokale Pflanzen anzupflanzen und zu pflegen", ist deswegen eine qualitative Anforderung, da sie an unser System gestellt wird. Nutzer erwarten, dass das System die Eigenschaft aufweist sie beim Anpflanzen und Pflegen zu unterstützten.
+
+Die Anforderung: "Das System muss die Nutzer unterstützen ein Bewusstsein für Umwelt und Insekten zu schaffen", ist etwas, dass unter Umständen weniger von den Nutzern erwartet wird, jedoch ebenfalls eine Eigenschaft des Systems ist die benötigt wird, um Nutzern zu helfen Urban Gardening zu betreiben.
+
+Weitere qualitative Anforderungen, wie unter anderem: "Das System muss trotz fehlerhafter Handhabung seitens des Nutzers, diesen zu einem für den Nutzer befriedigenden Ergebnis führen", richten sich an die Erwartung von Nutzern an Systeme und wie diese generell zu funktionieren haben. Diese qualitativen Anforderungen orientieren sich an den Interaktionsprinzipien der ISO 9241-110 und sollen sicherstellen, dass das System gebrauchstauglich, zugänglich und konsistent ist, sowie die Produktivität der Benutzenden steigert und ihnen ein positives Nutzungserlebnis ermöglicht.
+
+Anforderungen, die speziell an den Kontext Umweltschutz und Urban Gardening gerichtet sind, sind hingegen Systemeigenschaften, die nur auf der Grundlage dieser Thematiken an das System gestellt werden.
+
+* `Das System muss den Nutzern das nötige Wissen vermitteln, damit sie einschätzen können, ob ihr Garten umweltbewusst ist und Artenvielfalt unterstützt.﻿`
+
+* `Das System muss die Nutzer unterstützen ein Bewusstsein für Umwelt und Insekten zu schaffen.`
+
+* `Das System muss fähig sein Nutzern den Kontaktaufbau mit anderen Nutzern zu ermöglichen und diesen zu fördern﻿.`
+
+* `Das System muss den Nutzern ermöglichen ihre Aufgaben effektiv und effizient zu erledigen.﻿`
+
+* `Das System wird den Nutzer beim Erlernen des Systems unterstützen und anleiten.`
+
+* `Das System wird dem Nutzer Informationen verständlich präsentieren﻿`
+
+* `Das System muss den Nutzern ermöglichen Dialogabläufe innerhalb des Systems nach eignen Präferenzen zu steuern.﻿`
+
+* `Das System muss trotz fehlerhafter Handhabung seitens des Nutzers diesen, zu einem für den Nutzer befriedigenden Ergebnis führen﻿.`
+
+* `Das System muss dem Hobbygärtner die Möglichkeit bieten nur Informationen, die für relevant angesehen werden, anzugeben.`
+
+
+# Organisatorische Anforderungen <a name="orga"></a>
+
+In unserem System und den damit verbunden Systemen gibt es wenig zwingende organisatorische Abläufe, die berücksichtigt werden müssen. Es gibt organisatorische Prozesse, die Außerhalb des Einflussbereiches unseres Systems liegen. Diese haben Einfluss auf das System jedoch können sie nicht von unserem System gesteuert werden, bzw. abgebildet werden. Das Nutzer die Erlaubnisse besitzen, eine Grünfläche zu bearbeiten, ist relevant für das System. Der Prozessablauf selber liegt aber außerhalb des Systems. Die Kontrolle, ob eine Person oder Nutzer die Rolle des Experten ausüben darf,  ist jedoch ein reiner interner Kontrollprozess und daher relevant.
+
+* `Das System muss fähig sein zu prüfen, ob eine Person berechtigt ist die Klassifizierung Experte zu erhalten`
