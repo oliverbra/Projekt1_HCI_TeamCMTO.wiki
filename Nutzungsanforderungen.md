@@ -47,3 +47,7 @@ Nachdem Nutzende Informationen durch das System erlangt und vertieft haben und s
 ## Niedrige Priorität <a name="low"></a>
 
 Alle funktionalen Anforderungen zum Aufbau von Kontakt und zur Wissensvermittlung durch Experten außerhalb von Bewertungen werden für einen MVP des Konzepts als nicht prioritär angesehen, da vorerst das Anlegen eines GS und das eigenständige Erkennen relevanter Informationen durch Inspiration und Bewertung anderer GS fokussiert wird. Ebenso wird das Bereitstellen von FAQs im MVP als nicht prioritär angesehen. Zum einen aus den eben beschriebenen Grund, zum anderen, da zuerst häufig gestellte Fragen identifiziert und deren Antworten formuliert werden müssen. Weiterhin würde eine Moderation von Diskussionen durch Experten den Scope des MVP und Fokus des Projekts übersteigen. Das Zurücknehmen von Bewertungen, falls fehlerhafte Angaben gemacht wurden, wird ebenfalls vorerst als nicht prioritär angesehen, da organisatorische Anforderungen, die Abgabe qualitativer und korrekter Bewertungen sicherstellen sollen.
+
+# Qualitative Anforderungen <a name="quali"></a>
+
+# Organisatorische Anfoderungen <a name="orga"></a>
