@@ -4,11 +4,9 @@ Die Nutzungskontexte wurden aus der Recherche zu der [Anwendungsdomäne](https:/
 
 `Benutzer`: Personen mit einem Garten, Personen mit einer Grünfläche, Personen mit einem Balkon, Personen mit einer Terrasse, Personen mit einer Dachterrasse, Landschaftsgärtner/innen, Privatpersonen, Umweltschützer/innen, Selbstversorger/innen, Vermieter/innen, Mieter/innen.
 
-`Arbeitsaufgaben`: Beobachtung von natürlichen Prozessen in der Natur, Diskussion mit anderen Personen über den Kontext Natur.
+`Arbeitsaufgaben`: Beobachtung von natürlichen Prozessen in der Natur, Diskussion mit anderen Personen über den Kontext Natur, Ortung der Materialien, Lesen, Anschauen, Verstehen der Materialien, Auseinandersetzung mit den eigenen Prinzipien.
 
 `Physische Umgebung`: Garten/Balkon/Park, Unterwegs, auf der Couch, außerhalb/innerhalb einer Region.
-
-`Arbeitsaufgaben`: Ortung der Materialien, Lesen, Anschauen, Verstehen der Materialien, Auseinandersetzung mit den eigenen Prinzipien.
 
 `Arbeitsmittel`: Bücher, Webseiten, Magazine, Videos, Podcast, Alltagsgespräche, Forenbeiträge, physisches Umfeld, Smartphone-Anwendungen, Bilder, Texte.
 
