@@ -60,7 +60,7 @@ Hier gehts zu unserem Miro-Board: https://miro.com/app/board/o9J_lcetnBo=/
 
 Durch das Modul _Business Innovation_ haben wir die Möglichkeit genutzt, unser Projekt aus einer unternehmerischen Perspektive zu betrachten. Das sind die Artefakte, die in diesem Modul entstanden sind: 
 
-[Angebot](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Angebot) | [Geschäftsmodell](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Gesch%C3%A4ftsmodell) | [Experimente - Fragen & Hypothesen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Experimente---Fragen-&-Hypothesen) 
+[Angebot](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Angebot) | [Geschäftsmodell](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Gesch%C3%A4ftsmodell) | [Story Pitch](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Story-Pitch) 
 
 ### [Retrospektive der projektbegleitenden Module](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Retrospektive)
 
