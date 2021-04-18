@@ -4,4 +4,4 @@ Das _User Story Board_ visualisiert nun die Zusammenhänge und Abfolge dieser Is
 
 Des Weiteren ist zu erwähnen, dass bei den Activities _GS erstellen_ und _GS bewerten_ die Angaben mit `(optional)` markiert sind, da die Nutzer des Systems nicht zu Angaben gezwungen sind. Dennoch müssen Bilder für einen GS hochgeladen werden bevor dieser zur Bewertung oder Inspiration für andere Nutzer freigegeben werden kann, da die Präsentation durch Bilder eine relevante Grundlage für die Activities _Bewerten_ und _Inspirieren_ darstellt.
 
-![User Story Board](img/userstoryboard.jpg)
+![User Story Board](img/userstoryboard2.jpg)
