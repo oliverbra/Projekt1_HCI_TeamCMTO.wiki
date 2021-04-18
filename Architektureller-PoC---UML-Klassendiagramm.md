@@ -3,6 +3,9 @@
 
 Das UML-Klassendiagramm stellt die Klassen, deren Attribute und Funktionen, sowie die Beziehungen zwischen den Klassen dar. Somit dient es als Implementierungsgrundlage für das Projekt II. Im Folgenden werden Anpassungen in Betracht auf das Content Model (REFERENZ) und die relevantesten Entscheidungen zur Gestaltung des UML-Klassendiagramms erläutert.
 
+![UML](img/uml.jpg)
+
+
 ### Informative Attribute eines GrowSpace
 
 Im Content Model wurden die Eigenschaften eines GS zur verbesserten Übersicht und Differenzierung in individuelle und realitätsnahe Informationen unterteilt. Um Redundanzen zu vermeiden, ist diese objektorientierte Unterteilung im UML-Klassendiagramm in dieser Form nicht mehr vorhanden, dient aber des Weiteren zur Spezifizierung der Attribute eines GS. Die Attribute der Klasse GrowSpace wurden anhand des UML-Klassendiagramms der Domänensicht (REFERENZ) und den Anforderungen (REFERENZ) spezifiziert:
