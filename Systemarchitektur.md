@@ -18,7 +18,7 @@ Für unsere System-Architektur haben wir uns für eine REST Architektur entschie
 
 ![Abwägung der REST Architektur](img/architektur2.jpg)
 
-## Risiken der Architektur
+## Architekturelle Risiken
 
 Bei der Konzeption der Architektur sind folgende Risiken aufgefallen, die sich negativ auf die Nutzung des Systems auswirken können oder die Nutzung gänzlich verhindern.
 
