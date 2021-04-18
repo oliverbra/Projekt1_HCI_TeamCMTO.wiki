@@ -1,1 +1,1 @@
-_Hier kommt das Business Model_
+![Geschäftsmodell](img/geschaftsmodell.jpg)
