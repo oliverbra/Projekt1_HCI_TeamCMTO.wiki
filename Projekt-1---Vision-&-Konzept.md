@@ -27,7 +27,7 @@ Nach der Fokusphase und einer intensiven Analyse der Anwendungsdomäne sowie Sta
 
 ### [Systemarchitektur](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Systemarchitektur)
 
-### [Proof of Concept](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Proof-of-Concept)
+### [Architektureller Proof of Concept](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Architektureller-Proof-of-Concept)
 
 ### [Realisierung und Implementierung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Realisierung-und-Implementierung)
 
