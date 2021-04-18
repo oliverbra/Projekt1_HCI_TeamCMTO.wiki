@@ -42,16 +42,12 @@ Das Konsumenten & Produzenten Paradigma beschreibt Lehrende als Produzierende vo
 
 Besonders im Kontext des Gärtnerns ist das Lernen von- und untereinander ein wichtiger Bestandteil für den Aufbau einer beständigen Gartengemeinschaft, zumal diese von Menschen unterschiedlicher Herkünfte und Wissensstufen geprägt ist und der Austausch der Mitglieder eine tiefgreifende Verbundenheit fördert.<sup>13</sup>
 
-Hervorzuheben ist dabei, dass das Wissen der Gärtner*innen auf zahlreichen und wissenswerten Kenntnissen und Fähigkeiten, zum Beispiel der Wahl geeigneter Pflanzenarten für heimische Insekten, basieren.<sup>14</sup> Somit gehört die Wissensvermittlung und Aufnahme zu den regulären Praktiken von Gärtner*innen. Darin sehen wir eine Lösung zur Bekämpfung der vorherrschenden Unwissenheit in Bezug auf Pflanzen und Insekten, sowie deren Bedürfnisse und Nutzen.
+Hervorzuheben ist dabei, dass das Wissen der Gärtner:innen auf zahlreichen und wissenswerten Kenntnissen und Fähigkeiten, zum Beispiel der Wahl geeigneter Pflanzenarten für heimische Insekten, basieren.<sup>14</sup> Somit gehört die Wissensvermittlung und Aufnahme zu den regulären Praktiken von Gärtner*innen. Darin sehen wir eine Lösung zur Bekämpfung der vorherrschenden Unwissenheit in Bezug auf Pflanzen und Insekten, sowie deren Bedürfnisse und Nutzen.
 
 # Metaphern zur Wissensvermittlung <a name="metaphern"></a> 
 Auf der Suche nach Metaphern wurden wir auf ein Projekt der TU Darmstadt aufmerksam. In diesem Projekt wurden Metaphern zu Bildung und Didaktik offen und partizipativ in Form eines Wikibooks erstellt.<sup>15</sup> Innerhalb des Wikibooks finden sich mehrere Metaphern zur Darstellung von Lehr- und Lernprozessen.<sup>16</sup> Unter anderem wird das Lehren und Lernen mit einem Besuch einer Bäckerei oder dem Bauen eines Hauses verglichen. Passend zu unserer Domäne gibt es ebenfalls einen Vergleich mit dem Anlegen und der Pflege eines wilden Gartens.<sup>17</sup>
 
 Innerhalb der Metapher werden die Lehrenden als Gärtner*innen verglichen und die Lernenden mit Pflanzen. Die Pflege der Pflanzen symbolisiert das Lehren, während das Wachstum den Zuwachs an Wissen widergespiegelt. In der Metapher wird beschrieben, dass die Pflanzen im Garten frei wachsen und sich entfalten können sollen, dadurch wird verdeutlicht, dass die Individualität der Lernenden im Vordergrund steht und nicht durch Lehrprozesse eingeschränkt werden sollen. Dennoch ist das Zurückschneiden der Pflanzen wichtig um ihnen mehr Kraft und Raum zur weiteren Entwicklung zugeben. Dies soll nicht als Einschränkung, sondern als Förderung von Talenten und Interessen verstanden werden.<sup>17</sup>
-
-Diese Methaper zur Wissensvermittlung hat uns bei der Konzeption des System unterstützte und gab Inspiration für die Levelgestaltung.
-
-> Referenz zu Conceptual Design Levelgestaltung
 
 # Konzepte und Beziehungen als UML-Klassendiagramm <a name="umldomane"></a>
 
