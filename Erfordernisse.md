@@ -3,7 +3,7 @@ Die ermittelten Erfordernisse wurden unter Betrachtung unserer [Vision](https://
 ## Differenzierung Nutzergruppen
 Zur Differenzierung der unterschiedlichen Nutzergruppen wurden die Stakeholder _Hobbygärtner_ und _Terrassen-/Balkonbesitzer_ als _Allgemeine Nutzer_ zusammengefasst, da sie die Menge der Nutzenden ausmachen, die das System primär zur Wissensaufnahme nutzen. Die Stakeholder _Naturschutzverband_, _Umweltwissenschaftler_ und _Gärtnereien_ wurden dagegen als _Experten / Mentoren_ zusammengefasst, da sie im System primär Wissen zu Verfügung stellen.
 
-## Tabellarische Organisation der Erfordernisse
+## Tabellarische Organisation der Erfordernisse <a name="orga"></a> 
 Die ermittelten Erfordernisse wurden in einer Tabelle organisiert und geordnet dargestellt. Zeilenblöcke beziehen sich jeweils auf die Erfordernisse einer bestimmten **Nutzergruppe** oder, falls sie nicht allgemein gültig sind, auf einen bestimmten Stakeholder. Innerhalb der Spalten wurden ähnliche Erfordernisse zusammengefasst und mit einer Kategoriebezeichnung versehen. 
 
 Erfordernisse in der Spalte **GrowSpace** betreffen das Anlegen, Bearbeiten und Betrachten eines _GrowSpace_. 
