@@ -14,7 +14,7 @@
 
 [Prozess-Navigation](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Navigation-Model#prozess)
 
-## Spezifikation der Interaktionsparadigmen
+## [Spezifikation der Interaktionsparadigmen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Spezifikation-der-Interaktions-Paradigmen)
 
 ## [Systemcharakter](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Systemcharakter)
 
