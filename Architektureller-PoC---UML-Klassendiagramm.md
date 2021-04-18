@@ -3,7 +3,7 @@
 
 Das UML-Klassendiagramm stellt die Klassen, deren Attribute und Funktionen, sowie die Beziehungen zwischen den Klassen dar. Somit dient es als Implementierungsgrundlage für das Projekt II. Im Folgenden werden Anpassungen in Betracht auf das Content Model (REFERENZ) und die relevantesten Entscheidungen zur Gestaltung des UML-Klassendiagramms erläutert.
 
-![UML](img/uml.jpg)
+![UML](img/uml.jpg) <a name="uml"></a> 
 
 
 ### Informative Attribute eines GrowSpace
