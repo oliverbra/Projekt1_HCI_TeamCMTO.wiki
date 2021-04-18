@@ -22,6 +22,10 @@
 
 [Niedrige Priorität](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Nutzungsanforderungen#low)
 
+[Qualitative Anforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Nutzungsanforderungen#quali)
+
+[Organisatorische Anforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Nutzungsanforderungen#orga)
+
 [Datei mit allen Anforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%201/Anforderungen.jpg)
 
 
