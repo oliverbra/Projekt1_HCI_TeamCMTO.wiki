@@ -1,0 +1,5 @@
+Um eine bessere Übersicht zu den Objekten, ihren Attributen und den darauf ausführbaren Aktionen zu erhalten wurde eine Task-Objekt-Tabelle erstellt. Zuerst wurden bestehende Objekte samt ihren Attributen mithilfe der funktionalen Anforderungen identifiziert und in die Tabelle eingetragen. Attribute, die wiederum ein eigenes Objekt sind, wurden dementsprechend mit der Markierung (O) versehen. Im Falle der Markierungen die manche Objekte, zum Beispiel GrowSpace, als Attribut besitzen wurde in eckigen Klammern angegeben durch welche Akteure die Markierung vergeben wird, falls die Vergabe nicht durch die allgemeinen Benutzer erfolgt.
+
+Nachdem die Objekte und ihre Attribute in die Tabelle eingetragen waren, wurden, ebenfalls auf Basis der funktionalen Anforderungen, die Aktionen, die auf ein Objekt ausgeführt werden können, identifiziert und in der Tabelle in die jeweilige Zeile eingetragen. Auch hier wurden Akteure, die sich von den allgemeinen Benutzern unterscheiden, in eckigen Klammern angegeben.
+
+Die Tabelle befindet sich [hier](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%201/task%20objects%2C%20attributes%20and%20actions.jpg).
