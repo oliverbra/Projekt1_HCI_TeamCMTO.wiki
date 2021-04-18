@@ -39,6 +39,3 @@ Bei den operativen Zielen stand die digitale Plattform, über welche wir das Sys
 * `Verwendung eines Informationssystems, welches Informationen über Pflanzen und Insekten speichert.`
 
 * `Implementierung einer Netzwerkstruktur, die es Nutzern ermöglicht miteinander zu interagieren.`
-
-
-## Konzeption einer formativen Evaluation des Conceptual Designs
