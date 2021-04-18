@@ -1,7 +1,7 @@
 Die Gamification-Prozesse im System dienen dazu Nutzende zu der Präsentation ihrer GrowSpaces und zu der Aufnahme sowie Weitergabe von Wissen bezüglich der insektenfreundlichen Gestaltung von Außenräumen zu motivieren. Dazu werden sie für die Durchführung bestimmter Aktivitäten mit GrowPoints belohnt, die wiederum ihren Fortschritt bei der Aufnahme von Wissen und der insektenfreundlichen Gestaltung widerspiegeln sollen.
 
 
-![Framework](img/gamification.jpg)
+![Framework](img/gamification.jpg) <a name="framework"></a> 
 
 
 ## On-Board
