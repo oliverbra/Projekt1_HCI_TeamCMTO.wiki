@@ -1,6 +1,6 @@
 > Für eine detaillierte Ansicht einer Abbildung: Rechtsklick _Bild in neuem Tab öffnen_
 
-Zu Beginn des Projektes haben wir eine Phase des Verstehens und Fokussierens durchlaufen. Diese wurde insbesondere durch die Durchführung eines Experteninterviews und Recherche bereichert: [Fokusphase](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Fokusphase). Auf Basis der Fokusphase haben wir dann das Nutzungsproblem formuliert:
+Zu Beginn des Projektes haben wir eine Phase des Verstehens und Fokussierens durchlaufen. Diese wurde insbesondere durch die Durchführung eines Experteninterviews und intensive Recherche bereichert: [Fokusphase](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Fokusphase). Auf Basis der Fokusphase haben wir dann das Nutzungsproblem formuliert:
 
 ### Nutzungsproblem <a name="nutzungsproblem"></a> 
 Die intensive Landwirtschaft und der vermehrte Einsatz von Pestiziden sowie chemischen Düngern vertreiben Insekten aus ihren Lebensräumen und vernichten für deren Überleben relevante Wildpflanzen<sup>1</sup>. Aufgrund dessen wandern Insekten, trotz der Urbanisierung, wieder vermehrt in den städtischen Raum, da dort mehr naturnahe Landschaftselemente, wie Heckenstrukturen, Wasserläufe oder Bäume, vorhanden sind, die den Insekten einen vielfältigeren Lebensraum bieten können<sup>1</sup>. Die Randbereiche der Städte dienen als Erholungsorte für die Menschen und werden demnach umweltverträglicher und naturbelassener gestaltet<sup>1</sup>. Allerdings ist das Wissen und das Bewusstsein über die Relevanz der Insekten und vor allem über deren Bedürfnisse und lebensnotwendigen Wildpflanzen im urbanen Raum meist nicht ausreichend vorhanden. Dadurch werden beispielsweise wichtige Nährpflanzen als Unkraut bezeichnet und vernichtet oder Rasen so oft gemäht, dass Pflanzen keine Chance haben zu blühen<sup>2</sup>. Weitere Unwissenheit und Ignoranz besteht bei der Auswirkung künstlichen Lichtes auf die Insektenpopulation und bei der Verwendung der passenden und umweltschonenden Gartenutensilien, wie die Wahl der richtigen Erde oder Wildpflanzen-Samen. Es gibt zahlreiche Möglichkeiten, wie selbstständiges Kompostieren, standortgerechte Pflanzenarten oder das Anbieten von Nisthilfen, wodurch der eigene Garten oder Balkon insektenfreundlich, aber auch ästhetisch für die Menschen gestaltet werden kann<sup>3</sup>.
@@ -20,16 +20,17 @@ Nach der Fokusphase und einer intensiven Analyse der Anwendungsdomäne sowie Sta
 
 ### [SWOT, Erfordernisse und Nutzungsanforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/SWOT,-Erfordernisse-und-Nutzungsanforderungen)
 
-### [Conceptual Design:](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Conceptual-Design)
-[Content Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Content-Model) | [Interaction Spaces](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Interaction-Spaces) | [Navigation Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Navigation-Model) | [Systemcharakter](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Systemcharakter) | [User Story Board](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Visualisierung-des-Conceptual-Designs) 
-
-### [Kritische Einordnung der Ergebnisse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Kritische-Einordnung-der-Ergebnisse)
+### [Conceptual Design](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Conceptual-Design)
+[Content Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Content-Model) | [Interaction Spaces](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Interaction-Spaces) | [Navigation Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Navigation-Model) | [Systemcharakter](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Systemcharakter) | [Gamification Framework](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Gamification-Framework) | [User Story Board](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Visualisierung-des-Conceptual-Designs) | [Evaluation des Conceptual Designs](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Formative-Evaluation-des-Conceptual-Designs)
 
 ### [Systemarchitektur](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Systemarchitektur)
 
-### [Proof of Concept](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Proof-of-Concept)
+### [Architektureller Proof of Concept](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Architektureller-Proof-of-Concept)
 
 ### [Realisierung und Implementierung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Realisierung-und-Implementierung)
+
+### [Kritische Einordnung der Ergebnisse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Kritische-Einordnung-der-Ergebnisse)
+
 
 # Design Sprint
 Das Modul _Design Sprint_ hat uns insbesondere bei der Entwicklung des Konzeptes unterstützt. 

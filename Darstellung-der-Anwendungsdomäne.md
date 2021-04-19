@@ -106,9 +106,7 @@ Das spezifische _Wissen_ können mehreren Menschen besitzen.
 
 Aufgrund der Rollenverteilung in dem `Paradigma der Wissensvermittlung` ([s. o.](#paradigmen)) gibt es zum einen die Klasse _Mensch_, als Konsument des Wissens, durch wissenAufnehmen(), und zum anderen die Klasse _Experte_, als Produzent des Wissens, durch wissenTeilen(). Die Klasse _Mensch_ kann dabei zunächst lediglich Wissen aufnehmen. Ist dieses Wissen aufgenommen werden sie der Klasse _Experte_ zugeordnet, welche die Klasse _Mensch_ durch die Funktion wissenTeilen() erweitert. Da die Klasse _Experte_ eine spezialisierte Klasse der Klasse _Mensch_ ist, kann diese ebenfalls wissenAufnehmen() und impliziert die weiteren Attribute, Funktionen und Beziehungen der Klasse Mensch. Eine Voraussetzung der Klasse _Experte_ ist ein Wissensstand > null.
 
-Besonders die Attribute der Klassen dieses UML-Klassendiagramm sind relevant für das Verständnis des UML-Klassendiagramme aus der Implementierungs-Sicht.
-
-> Zu UML Klassendiagramm Verlinkung ergänzen
+Besonders die Attribute der Klassen dieses UML-Klassendiagramm sind relevant für das Verständnis des [UML-Klassendiagramme aus der Implementierungs-Sicht](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Architektureller-Proof-of-Concept).
 
 ***
 

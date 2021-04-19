@@ -29,7 +29,7 @@ Durch die taktischen Ziele werden die grundlegenden Funktionen des Systems abgeb
 * `Menschen, die das System nutzen, sollen beim Betrachten und Erkunden fremder Gärten erkennen und erlernen, wie ein Garten insektenfreundlich und umweltbewusst gestaltet werden kann.`
 
 ## Operative Ebene <a name="operativ"></a>
-Bei den operativen Zielen stand die digitale Plattform, über welche wir das System umsetzen wollen im Vordergrund. Für die operativen Ziele haben wir die taktischen Ziele betrachtet, sowie die Domäne Pflanzen und Gärten und womit Menschen in diesem Kontext am besten erreicht werden können. Für uns hat sich eine digitale Plattform als Ziel herauskristallisiert, um möglichst viele Menschen zu erreichen. Dabei haben wir uns an digitalen sozialen Plattformen, wie Instagram, orientiert, die den Community-Aspekt unserer Idee wieder spiegeln. Für den Aspekt der Wissensvermittlung haben wir uns an Plattformen wie Stack Overflow orientiert.
+Bei den operativen Zielen stand die digitale Plattform, über welche wir das System umsetzen wollen, im Vordergrund. Für die operativen Ziele haben wir die taktischen Ziele betrachtet, sowie die Domäne Pflanzen und Gärten und womit Menschen in diesem Kontext am besten erreicht werden können. Für uns hat sich eine digitale Plattform als Ziel herauskristallisiert, um möglichst viele Menschen zu erreichen. Dabei haben wir uns an digitalen sozialen Plattformen, wie Instagram, orientiert, die den Community-Aspekt unserer Idee wieder spiegeln. Für den Aspekt der Wissensvermittlung haben wir uns an Plattformen wie Stack Overflow orientiert.
 
 `Entwicklung einer digitalen Plattform,` ...
 * ... `über welche Personen Informationen über Insekten und Pflanzenarten erhalten.`

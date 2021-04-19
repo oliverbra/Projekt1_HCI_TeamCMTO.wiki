@@ -4,21 +4,21 @@
 
 [Analyse der Anwendungsdomäne](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Analyse-der-Anwendungsdom%C3%A4ne)
 
-[Vision & Ziel](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-1---Vision-&-Konzept#visionundziel)
-
 [Zielhierarchie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Zielhierarchie)
+
+[Vision & Ziel](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-1---Vision-&-Konzept#visionundziel)
 
 [SWOT, Erfordernisse und Nutzungsanforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/SWOT,-Erfordernisse-und-Nutzungsanforderungen)
 
 [Conceptual Design](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Conceptual-Design)
 
-[Kritische Einordnung der Ergebnisse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Kritische-Einordnung-der-Ergebnisse)
-
 [Systemarchitektur](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Systemarchitektur)
 
-[Proof of Concept](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Proof-of-Concept)
+[Architektureller Proof of Concept](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Architektureller-Proof-of-Concept)
 
 [Realisierung und Implementierung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Realisierung-und-Implementierung)
+
+[Kritische Einordnung der Ergebnisse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Kritische-Einordnung-der-Ergebnisse)
 
 ### [Design Sprint - Day 1](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-1) 
  
