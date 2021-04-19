@@ -24,7 +24,7 @@ Nutzer können Bewertungsbögen (**Spreadsheets**) ausfüllen, die einer festen 
 
 ### Inspirieren: <a name="inspirieren"></a> 
 
-Beim Inspirieren erhalten Nutzer eine Übersicht über verschiedene Objekte. Damit sie sich durch diese navigieren können, soll _WIMP _genutzt werden.  Ähnlich, wie bei der Navigation, sollen die Nutzer sich durch verschiedene Kontexte und Objekte hinweg  zurechtfinden. Dabei kann auch auf die natürliche Interaktion mit  Fingern zurückgegriffen werden. Die Nutzer sollen aber stärker zu Exploration und Browsing angehalten werden, damit sie sich durch verschiedene Objekte inspirieren lassen.
+Beim Inspirieren erhalten Nutzer eine Übersicht über verschiedene Objekte. Damit sie sich durch diese navigieren können, soll **WIMP** genutzt werden.  Ähnlich, wie bei der Navigation, sollen die Nutzer sich durch verschiedene Kontexte und Objekte hinweg  zurechtfinden. Dabei kann auch auf die natürliche Interaktion mit  Fingern zurückgegriffen werden. Die Nutzer sollen aber stärker zu _Exploration_ und _Browsing_ angehalten werden, damit sie sich durch verschiedene Objekte inspirieren lassen.
 
 
 
