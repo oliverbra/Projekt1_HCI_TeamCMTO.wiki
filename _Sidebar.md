@@ -4,9 +4,9 @@
 
 [Analyse der Anwendungsdomäne](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Analyse-der-Anwendungsdom%C3%A4ne)
 
-[Vision & Ziel](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-1---Vision-&-Konzept#visionundziel)
-
 [Zielhierarchie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Zielhierarchie)
+
+[Vision & Ziel](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-1---Vision-&-Konzept#visionundziel)
 
 [SWOT, Erfordernisse und Nutzungsanforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/SWOT,-Erfordernisse-und-Nutzungsanforderungen)
 
