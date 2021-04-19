@@ -19,10 +19,15 @@
 
 ## [Spezifikation der Interaktionsparadigmen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Spezifikation-der-Interaktions-Paradigmen)
 [Navigation](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Spezifikation-der-Interaktions-Paradigmen#navi)
+
 [Text-Eingabe](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Spezifikation-der-Interaktions-Paradigmen#eingabe)
+
 [Erlangen von Fortschritt](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Spezifikation-der-Interaktions-Paradigmen#fortschritt)
+
 [Bewertung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Spezifikation-der-Interaktions-Paradigmen#bewerten)
+
 [Inspiration](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Spezifikation-der-Interaktions-Paradigmen#inspirieren)
+
 [Kommunikation zwischen Nutzern](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Spezifikation-der-Interaktions-Paradigmen#komm)
 
 ## [Systemcharakter](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Systemcharakter)
