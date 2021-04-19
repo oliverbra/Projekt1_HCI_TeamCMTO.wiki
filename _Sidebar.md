@@ -12,13 +12,13 @@
 
 [Conceptual Design](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Conceptual-Design)
 
-[Kritische Einordnung der Ergebnisse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Kritische-Einordnung-der-Ergebnisse)
-
 [Systemarchitektur](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Systemarchitektur)
 
 [Architektureller Proof of Concept](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Architektureller-Proof-of-Concept)
 
 [Realisierung und Implementierung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Realisierung-und-Implementierung)
+
+[Kritische Einordnung der Ergebnisse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Kritische-Einordnung-der-Ergebnisse)
 
 ### [Design Sprint - Day 1](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-1) 
  
