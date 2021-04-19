@@ -1,4 +1,6 @@
-Die ermittelten Erfordernisse wurden unter Betrachtung unserer [Vision](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-1---Vision-&-Konzept#visionundziel) und der [SWOT-Analyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/SWOT-Analyse) hoch-prioritärer Stakeholder abgeleitet. Unter diesem [Link](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%201/Erfordernisse.jpg) befindet sich die Datei mit den Erfordernissen.
+Die ermittelten Erfordernisse wurden unter Betrachtung unserer [Vision](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-1---Vision-&-Konzept#visionundziel) und der [SWOT-Analyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/SWOT-Analyse) hoch-prioritärer Stakeholder abgeleitet. 
+
+> Unter diesem [Link](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%201/Erfordernisse.jpg) befindet sich die Datei mit den Erfordernissen.
 
 ## Differenzierung Nutzergruppen
 Zur Differenzierung der unterschiedlichen Nutzergruppen wurden die Stakeholder _Hobbygärtner_ und _Terrassen-/Balkonbesitzer_ als _Allgemeine Nutzer_ zusammengefasst, da sie die Menge der Nutzenden ausmachen, die das System primär zur Wissensaufnahme nutzen. Die Stakeholder _Naturschutzverband_, _Umweltwissenschaftler_ und _Gärtnereien_ wurden dagegen als _Experten / Mentoren_ zusammengefasst, da sie im System primär Wissen zu Verfügung stellen.
