@@ -1,6 +1,6 @@
 ### [Formulierung des Nutzungsproblems](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-1---Vision-&-Konzept#nutzungsproblem) 
 
-Durch die textuelle Formulierung des ausgesuchten Problemfeldes wurde eine Struktur für das folgende Semester festgelegt, an der wir die Konzeption orientieren konnten. Dadurch konnten wir, als Team, ein gemeinsames Verständnis für das Problem, welches das zu konzipierende System ansprechen soll, aufbauen und daraus resultierende Ziele verfolgen. Als einen kritischen Punkt wurde die Komplexität des Nutzungsproblems angesehen, da nicht definiert ist, wie tiefgehend dieses formuliert sein soll. Dadurch war nicht eindeutig, ob das gewählte Problem zu oberflächlich oder bereits zu detailliert beschrieben wurde.
+Durch die textuelle Formulierung des ausgesuchten Problemfeldes wurde ein Startpunkt für das folgende Semester festgelegt, an der wir die Konzeption orientieren konnten. Dadurch konnten wir die Basis für eine intensive Analyse der Anwendungsdomäne legen und daraus resultierende Ziele verfolgen. Kritisch war der Weg zum endgültigen Nutzungsproblem, da die Domäne zu Beginn sehr umfassend und komplex war. Doch besonders durch das Experteninterview mit Michael Gerhard konnten wir eine geeignete Spezifikation identifizieren und uns fokussieren. 
 
 
 ### [Domänenmodell]()
