@@ -20,8 +20,8 @@ Nach der Fokusphase und einer intensiven Analyse der Anwendungsdomäne sowie Sta
 
 ### [SWOT, Erfordernisse und Nutzungsanforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/SWOT,-Erfordernisse-und-Nutzungsanforderungen)
 
-### [Conceptual Design:](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Conceptual-Design)
-[Content Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Content-Model) | [Interaction Spaces](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Interaction-Spaces) | [Navigation Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Navigation-Model) | [Systemcharakter](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Systemcharakter) | [Gamification Framework](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Gamification-Framework) | [User Story Board](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Visualisierung-des-Conceptual-Designs) 
+### [Conceptual Design](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Conceptual-Design)
+[Content Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Content-Model) | [Interaction Spaces](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Interaction-Spaces) | [Navigation Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Navigation-Model) | [Systemcharakter](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Systemcharakter) | [Gamification Framework](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Gamification-Framework) | [User Story Board](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Visualisierung-des-Conceptual-Designs) | [Evaluation des Conceptual Designs](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Formative-Evaluation-des-Conceptual-Designs)
 
 ### [Kritische Einordnung der Ergebnisse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Kritische-Einordnung-der-Ergebnisse)
 
