@@ -1,4 +1,4 @@
-Für die Stakeholder-Analyse haben wir zunächst ein Brainstorming betrieben und diese daraufhin in Kategorien Nutzer, Experten, Institute, Politik und Vereinigungen aufgeteilt. 
+Für die Stakeholder-Analyse haben wir zunächst ein Brainstorming betrieben und die identifizierten Stakeholder daraufhin in die Kategorien Nutzer, Experten, Institute, Politik und Vereinigungen aufgeteilt. 
 
 # Priorisiungsmatrix <a name="matrix"></a>
 In der folgenden Priorisierungsmatrix haben wir dann die vorerst wichtigsten Stakeholder anhand der Achsen _Power_ und _Interest_ priorisiert.
