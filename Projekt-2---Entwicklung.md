@@ -1,6 +1,6 @@
 Einleitung
 
-(Revision der Anforderungen)[https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Revision-der-Anforderungen]
+[Revision der Anforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Revision-der-Anforderungen)
 
 Planung & Vorgehen
 - Rollenverteilung --> Wer hat welche Skills
