@@ -11,12 +11,12 @@ Einleitung
 - Level System
 - Datasets / API's
 
-## [Architektur](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Architektur)
+# [Architektur](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Architektur)
 ### [REST Kommunikation](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/REST-Kommunikation)
 ### [ER-Diagramm](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/ER-Diagramm)
 
 
-## [Screendesign](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Screendesign)
+# [Screendesign](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Screendesign)
 Einleitung: Orientierung an den Prinzipien von Material Design
 Einleitung (Brainstorming & Reflektion User Tests aus Projekt I)
 ### [Fokus](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Fokus)
@@ -24,12 +24,12 @@ Einleitung (Brainstorming & Reflektion User Tests aus Projekt I)
 ### [Screens](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Screens)
 ### [Ressourcen (Icons)](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ressourcen)
 
-## [Ergebnis](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ergebnis)
+# [Ergebnis](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ergebnis)
 ### [Umsetzung der Screens in Android](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Umsetzung-der-Screens-in-Android)
 ### [Aktueller Prototyp (Struktur)](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktueller-MVP)
 ### [UML](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktualisiertes-UML-Diagramm)
 
-## [Reflektion](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Reflektion)
+# [Reflektion](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Reflektion)
 - Herausforderungen
 - Learnings
 - Ausblick auf Projekt III
