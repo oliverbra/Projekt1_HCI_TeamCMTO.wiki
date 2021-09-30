@@ -8,6 +8,7 @@ Planung & Vorgehen
 
 Zusätzliche Recherche
 - Level System
+- Datasets / API's
 
 Architektur
 - REST Kommunikation
@@ -17,13 +18,25 @@ ER-Diagramm
 Einleitung: Orientierung an den Prinzipien von Material Design
 
 Screendesign
+- Einleitung (Brainstorming & Reflektion User Tests aus Projekt I)
 - Fokus
 - Farben
-- Schriften
+- Typographie
 - Layouts, Abstände
 - Formen
 - Illustrationen
 - Storytelling
 - Arbeit mit Figma (Komponenten, kollabrativ ...)
+- Screens
 - Ressourcen (Icons)
+
+Ergebnis
+- Umsetzung der Screens in Android
+- Aktueller Prototyp (Struktur)
+- UML
+
+Reflektion
+- Herausforderungen
+- Learnings
+- Ausblick auf Projekt III
 
