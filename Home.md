@@ -8,6 +8,8 @@ Projekt I |Projekt II |Projekt III
 
 > Unser Projekt strebt mehr Insektenfreundlichkeit in urbanen Räumen an, durch die Zusammenarbeit und den Austausch einer Community!
 
+Der Themen-Fokus für unser Semester: Digitalisierung zum Wohle von Mensch und Umwelt.
+
 ## Unser Konzept
 Der Lebensraum von Insekten wird täglich durch Urbanisierung und intensive Landwirtschaft zerstört. Unser Ziel ist es, Nachhaltigkeit und Biodiversität durch unser System in den städtischen Gebieten zu fördern.
 
