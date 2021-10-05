@@ -23,6 +23,7 @@ Einleitung: Orientierung an den Prinzipien von Material Design - Clara
 Einleitung (Brainstorming & Reflektion User Tests aus Projekt I) - Clara
 --> Schreiben, dass die Ergebnisse aus dem Screendesign nicht genauso in das MVP übernommen werden konnten
 --> Nutzung einiger designgrundlagen von material design (link) und den google fonts (link) --> Kostenfreie nutzung
+--> Schreiben, dass die genauen Specs mit dem Inspector in Figma nachgeschaut werden können und daher hier nicht explizit beschrieben werden müssen
 ### [Fokus](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Fokus) - Clara
 
 [Farben - Tugce](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Farben) | [Typografie - Clara](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Typografie) | [Layouts, Abstände - Marie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Layout-und-Raster) | [Komponenten (Formen, Buttons, Dropshadow ...) - Clara](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Komponenten) | [Illustrationen - Marie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Illustrationen)| [Storytelling - Clara](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Storytelling) | [Arbeit mit Figma (Komponenten, kollabrativ ...) - Tugce](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Arbeit-mit-Figma)
