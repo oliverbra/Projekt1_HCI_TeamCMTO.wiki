@@ -21,6 +21,7 @@ Einleitung - Clara
 # [Screendesign](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Screendesign)
 Einleitung: Orientierung an den Prinzipien von Material Design - Clara
 Einleitung (Brainstorming & Reflektion User Tests aus Projekt I) - Clara
+--> Schreiben, dass die Ergebnisse aus dem Screendesign nicht genauso in das MVP übernommen werden konnten
 ### [Fokus](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Fokus) - Clara
 
 [Farben - Tugce](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Farben) | [Typografie - Clara](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Typografie) | [Layouts, Abstände - Marie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Layout-und-Raster) | [Komponenten (Formen, Buttons, Dropshadow ...) - Clara](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Komponenten) | [Illustrationen - Marie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Illustrationen)| [Storytelling - Clara](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Storytelling) | [Arbeit mit Figma (Komponenten, kollabrativ ...) - Tugce](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Arbeit-mit-Figma)
