@@ -36,4 +36,5 @@ Einleitung (Brainstorming & Reflektion User Tests aus Projekt I) - Clara
 - Herausforderungen - Marie
 - Learnings - Marie
 - Ausblick auf Projekt III
+ --> Bitte unterbringen: Das Weekly erwies sich als extrem hilfreiches Mittel, um Remote miteinander arbeiten zu können. Denn neben dem regelmäßigen Austausch und gegenseitigen Unterstützung hat es auch zum Teambuilding beigetragen.  
 
