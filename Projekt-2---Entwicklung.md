@@ -2,7 +2,7 @@ Einleitung - Clara
 * Begrüßung neuer Teammitglieder
 * Beachten der individuellen Skillsets für die Revision der Anforderungen und den Projektverlauf.
 
-## [Revision der Anforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Revision-der-Anforderungen) - Clara
+## [Revision der Anforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Revision-der-Anforderungen)
 
 ## [Planung & Vorgehen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Planung-und-Vorgehen) - Clara
 - Rollenverteilung --> Wer hat welche Skills
