@@ -14,11 +14,10 @@ Im Projekt II durften wir zunächst zwei neue Teammitglieder begrüßen. Daher h
 
 
 # [Screendesign](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Screendesign)
-Einleitung: Orientierung an den Prinzipien von Material Design - Clara
-Einleitung (Brainstorming & Reflektion User Tests aus Projekt I) - Clara
---> Schreiben, dass die Ergebnisse aus dem Screendesign nicht genauso in das MVP übernommen werden konnten
---> Nutzung einiger designgrundlagen von material design (link) und den google fonts (link) --> Kostenfreie nutzung
---> Schreiben, dass die genauen Specs mit dem Inspector in Figma nachgeschaut werden können und daher hier nicht explizit beschrieben werden müssen
+Mithilfe des Screendesigns haben wir uns das Ziel gesetzt unsere Werte zu vermitteln und einige der Ergebnisse aus den User Tests, in Bezug auf das UI, zu integrieren. Dabei haben uns teilweise bei den Design-Grundlagen von [Material Design](https://material.io/design) und freien Ressourcen von [Google](https://fonts.google.com/) bedient. Anzumerken ist, dass die Screens, die in Figma entwickelt wurde, aufgrund zeitlicher Differenzen und Know-How in Android Studio nicht zu 100% in das MVP integriert werden konnten.
+
+> Die genauen Specs können mit dem Inspector in der [Figma-Datei](https://www.figma.com/file/XfrtIwf8iVdzKad9FjJV2Y/Grow-Up?node-id=0%3A1) nachgeschaut werden.
+
 ### [Abwägung des Design-Fokus und erste Schritte](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Abw%C3%A4gung-des-Design-Fokus-und-erste-Schritte)
 
 [Farben](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Farben) | [Typografie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Typografie) | [Layouts, Abstände - Marie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Layout-und-Raster) | [Ressourcen (Icons)](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ressourcen) | [Komponenten](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Komponenten) | [Illustrationen - Marie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Illustrationen)| [Storytelling](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Storytelling) | [Arbeit mit Figma](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Arbeit-mit-Figma)
