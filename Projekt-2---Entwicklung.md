@@ -16,7 +16,7 @@ Im Projekt II durften wir zunächst zwei neue Teammitglieder begrüßen. Daher h
 
 ## [Integrationstest](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Integrationstest)
 
-# [Ergebnis](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ergebnis)
+# Ergebnis
 ### [Aktueller Prototyp (Struktur) - Oli](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktueller-MVP)
 ### [Aktuelles UML und Content Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktualisiertes-UML-Diagramm-und-Content-Model)
 
