@@ -9,7 +9,8 @@ Im Projekt II durften wir zunächst zwei neue Teammitglieder begrüßen. Daher h
 
 [Datasets / API's](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Datasets---APIs)
 
-# [Architektur](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Architektur) - Till & Ali
+# Architektur
+### [API](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Architektur)
 ### [REST Kommunikation](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/REST-Kommunikation)
 ### [Datenbank](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Datenbank)
 
