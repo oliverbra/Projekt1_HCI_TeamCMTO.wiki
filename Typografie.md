@@ -12,4 +12,4 @@ Für Überschriften haben wir uns für die Schrift Comfortaa entschieden. Sie ha
 `Quelle: https://fonts.google.com/specimen/Nunito`
 Für Unterüberschriften und Textkörper nutzen wir die Schrift Nunito. Sie ist serifenlos und ausbalanciert und lässt sich daher gut für Textkörper, aber auch für Überschriften verwenden.
 
-[typospecs](typospecs.png)
+![typospecs](typospecs.png)
