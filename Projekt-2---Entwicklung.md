@@ -29,7 +29,7 @@ Mithilfe des Screendesigns haben wir uns das Ziel gesetzt unsere Werte zu vermit
 # [Ergebnis](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ergebnis)
 ### [Umsetzung der Screens in Android](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Umsetzung-der-Screens-in-Android)
 ### [Aktueller Prototyp (Struktur) - Oli](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktueller-MVP)
-### [Aktuelles UML und Content Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktualisiertes-UML-Diagramm)
+### [Aktuelles UML und Content Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktualisiertes-UML-Diagramm-und-Content-Model)
 
 # [Reflektion](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Reflektion)
 - Herausforderungen - Marie
