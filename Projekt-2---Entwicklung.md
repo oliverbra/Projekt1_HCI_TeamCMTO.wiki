@@ -4,7 +4,7 @@ Im Projekt II durften wir zunächst zwei neue Teammitglieder begrüßen. Daher h
 
 ### [Planung & Vorgehen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Planung-und-Vorgehen)
 
-## [Zusätzliche Recherche](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Zus%C3%A4tzliche-Recherche) - Oli
+## Zusätzliche Recherche - Oli
 - Level System
 
 [Datasets / API's](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Datasets---APIs)
