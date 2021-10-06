@@ -38,5 +38,7 @@
 
 [Revision der Anforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Revision-der-Anforderungen)
 
+[Planung & Vorgehen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Planung-und-Vorgehen)
+
 ***
 # [Projekt 3](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-3---Forschung,-Evaluation,-Assessment,-Verwertung)
