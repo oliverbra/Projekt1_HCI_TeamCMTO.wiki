@@ -12,7 +12,7 @@ Einleitung - Clara
 
 # [Architektur](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Architektur) - Till & Ali
 ### [REST Kommunikation](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/REST-Kommunikation)
-### [ER-Diagramm](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/ER-Diagramm) --> Umbenennen zu 'Datenbank'
+### [Datenbank](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Datenbank)
 
 
 # [Screendesign](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Screendesign)
