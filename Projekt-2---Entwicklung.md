@@ -11,7 +11,6 @@ Im Projekt II durften wir zunächst zwei neue Teammitglieder begrüßen. Daher h
 
 # Architektur
 ### [Abwägung der Architektur](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Abwägung)
-### [API](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Architektur)
 ### [REST Kommunikation](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/REST-Kommunikation)
 ### [Datenbank](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Datenbank)
 
