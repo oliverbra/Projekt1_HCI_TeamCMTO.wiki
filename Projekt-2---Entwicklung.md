@@ -13,8 +13,13 @@ Im Projekt II durften wir zunächst zwei neue Teammitglieder begrüßen. Daher h
 ### [REST Kommunikation](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/REST-Kommunikation)
 ### [Datenbank](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Datenbank)
 
+## [Integrationstest](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Integrationstest)
 
-# [Screendesign](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Screendesign)
+# [Ergebnis](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ergebnis)
+### [Aktueller Prototyp (Struktur) - Oli](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktueller-MVP)
+### [Aktuelles UML und Content Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktualisiertes-UML-Diagramm-und-Content-Model)
+
+## [Screendesign](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Screendesign)
 Mithilfe des Screendesigns haben wir uns das Ziel gesetzt unsere Werte zu vermitteln und einige der Ergebnisse aus den User Tests, in Bezug auf das UI, zu integrieren. Dabei haben uns teilweise bei den Design-Grundlagen von [Material Design](https://material.io/design) und freien Ressourcen von [Google](https://fonts.google.com/) bedient. Anzumerken ist, dass die Screens, die in Figma entwickelt wurde, aufgrund zeitlicher Differenzen und Know-How in Android Studio nicht zu 100% in das MVP integriert werden konnten.
 
 > Die genauen Specs können mit dem Inspector in der [Figma-Datei](https://www.figma.com/file/XfrtIwf8iVdzKad9FjJV2Y/Grow-Up?node-id=0%3A1) nachgeschaut werden.
@@ -23,13 +28,8 @@ Mithilfe des Screendesigns haben wir uns das Ziel gesetzt unsere Werte zu vermit
 
 [Farben](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Farben) | [Typografie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Typografie) | [Layouts, Abstände - Marie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Layout-und-Raster) | [Ressourcen (Icons)](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ressourcen) | [Komponenten](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Komponenten) | [Illustrationen - Marie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Illustrationen)| [Storytelling](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Storytelling) | [Arbeit mit Figma](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Arbeit-mit-Figma)
 ### [Screens - Marie](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Screens)
-### 
-
-# [Integrationstest](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Integrationstest)
-# [Ergebnis](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ergebnis)
 ### [Umsetzung der Screens in Android](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Umsetzung-der-Screens-in-Android)
-### [Aktueller Prototyp (Struktur) - Oli](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktueller-MVP)
-### [Aktuelles UML und Content Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktualisiertes-UML-Diagramm-und-Content-Model)
+
 
 # [Reflektion](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Reflektion)
 - Herausforderungen - Marie
