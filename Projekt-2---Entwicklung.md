@@ -10,7 +10,7 @@ Im Projekt II durften wir zunächst zwei neue Teammitglieder begrüßen. Daher h
 [Datasets / API's](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Datasets---APIs)
 
 # Architektur
-### [Abwägung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Abwägung)
+### [Abwägung der Architektur](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Abwägung)
 ### [API](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Architektur)
 ### [REST Kommunikation](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/REST-Kommunikation)
 ### [Datenbank](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Datenbank)
