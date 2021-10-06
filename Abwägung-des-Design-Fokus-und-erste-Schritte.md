@@ -2,27 +2,27 @@ In diesem Projekt ermöglicht uns eine Teamgröße von sechs Personen ein Auspro
 
 Dafür werden wir zunächst drei populäre Ansätze genauer betrachten und abwägen, welchen Fokus bei der Gestaltung für uns infrage kommt. Es ist anzumerken, dass die folgenden Ansätze nicht nur im User-Interface-Design, sondern auch im System-Design anzuwenden sind. Da das System-Design aber bereits im ersten Semester vollzogen wurde, ohne einen gezielten Ansatz zu wählen, haben wir uns dazu entschlossen nun bei der Konzeption des User-Interfaces einen Ansatz zu fokussieren um strukturierter an diesen Prozess ranzugehen. Die Abwägung der Design-Ansätze findet ihr [hier](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Fokus).
 
-### Welche Werte wollen wir vermitteln?
+## Welche Werte wollen wir vermitteln?
 
 Nachdem wir uns Gedanken zu einem Design-Ansatz gemacht haben, haben wir darüber reflektiert, welche Werte wir mit unserem System und dem Design vermitteln wollen. Dabei sind vor allem die Schlagworte Gemeinschaftlichkeit, insektenfreundliche / naturnahe Gestaltung und Respekt in den Fokus gerückt. Mithilfe unseres Systems soll ein Bewusstsein für die Umwelt und für die insektenfreundliche und naturnahe Gestaltung von GS ausgebildet werden. Dies anhand einer Community, die "gemeinsam an einem Strang zieht" und sich gegenseitig Hilfe anbietet. Doch neben Gemeinschaftlichkeit sind auch Aspekte wie Höflichkeit, Fairness und Respekt ausschlaggebende Punkte für eine funktionierende Community.
 
-Daraufhin haben wir uns noch einmal die Ergebnisse der User Tests (VERLINKEN) aus dem Projekt I betrachtet und die Werte identifiziert, die von den Testpersonen wahrgenommen wurden. Hierbei deckten sich die Aspekte der Hilfsbereitschaft und Gemeinschaftlichkeit, wodurch diese verstärkt wurden. Doch ein Aspekt, der in den User Test vermehrt genannt wurde, ist die Ästhetik der GS. Doch wir wollen mit unserem System nicht primär, dass bei dem Bewerten und Betrachten eines GS dessen Ästhetik, sondern vielmehr den Grad an insektenfreundlicher / naturnaher Gestaltung fokussiert wird. Daher müssen wir beachten, dass wir diesem wahrgenommenen Wert aus den User Tests entgegenwirken, um unsere Intention zu stützen.
+Daraufhin haben wir uns noch einmal die Ergebnisse der [User Tests](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Design-Sprint---Day-4) aus dem Projekt I betrachtet und die Werte identifiziert, die von den Testpersonen wahrgenommen wurden. Hierbei deckten sich die Aspekte der Hilfsbereitschaft und Gemeinschaftlichkeit, wodurch diese verstärkt wurden. Doch ein Aspekt, der in den User Test vermehrt genannt wurde, ist die Ästhetik der GS. Doch wir wollen mit unserem System nicht primär, dass bei dem Bewerten und Betrachten eines GS dessen Ästhetik, sondern vielmehr den Grad an insektenfreundlicher / naturnaher Gestaltung fokussiert wird. Daher müssen wir beachten, dass wir diesem wahrgenommenen Wert aus den User Tests entgegenwirken, um unsere Intention zu stützen.
 
-//Wie können wir diese Werte vermitteln?
+### Wie können wir diese Werte vermitteln?
 Da nun feststeht, auf welche Werte wir uns fokussieren sollten, stellt sich die Frage, wie diese durch das Screen- und Interaktionsdesign vermittelt werden können. Innerhalb eines Brainstormings ermittelten wir folgende Ideen:
 
-Storytelling
+`Storytelling`
 Eine besonders gute Möglichkeit, um den Usern spezifische Werte zu vermitteln, bietet das Storytelling. Dabei sollen gezielt Leitmotive und Metaphern weitergegeben werden, durch die die User in die 'Grow Up Welt', aber vor allem in unsere Idee gezogen werden. Dadurch können alle Werte vermittelt und zusätzlich Vertrauen aufgebaut werden. Des Weiteren wird durch das Storytelling alle Design-Aspekte zusammengehalten und ein einheitliches Konzept geschaffen.
 
-Illustrationen von Insekten und Pflanzen
+`Illustrationen von Insekten und Pflanzen`
 Illustrationen sind ein derzeitiger Trend im UX/UI-Design. Sie geben dem Design einen individuellen Touch und durch die Darstellung von Insekten und Pflanzen wird die Idee der insektenfreundlichen / naturnahen Gestaltung der GS durchweg unterstützt. Des Weiteren sind Illustrationen nicht nur schön anzusehen, sondern können auch ganz gezielt Prozesse und Informationen vermitteln. Generell ist uns bei der Diskussion über Illustrationen der Gedanke gekommen, dass diese nicht zu kindisch wirken dürfen, da unsere definierte Zielgruppe eher Jugendliche bis Erwachsene umfasst.
 
-Avatare
+`Avatare`
 Im direkten Zusammenhang mit den Illustrationen steht die Idee eines Avatars, welcher die User durch unsere App führt. Ein Avatar baut Vertrauen auf, bietet einen Anhaltspunkt und unterstützt die Aussagen des Storytellings.
 
-Runde Formen
+`Runde Formen`
 Bei den Formen haben wir uns gezielt für abgerundete und weiche Formen entschieden. Sie unterstützen das Gesamtbild und die Verbundenheit.
 
-Warme und natürliche Farben
+`Warme und natürliche Farben`
 Farben sind eines der wichtigsten Grundlagen bei einem Screendesign, da sie sehr viel zu den Gefühlen der User beitragen. Hierbei haben wir uns dazu entschlossen warme und natürliche Farben zu nutzen. Warme Farben unterstützen die Vermittlung des Wertes der Gemeinschaftlichkeit durch Vertrauen und Geborgenheit. Natürliche Farben helfen uns dabei, den Fokus auf das Umweltbewusstsein und die Naturnähe zu lenken.
 
