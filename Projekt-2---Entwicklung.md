@@ -1,10 +1,12 @@
-Im Projekt II durften wir zunächst zwei neue Teammitglieder begrüßen. Daher haben wir uns zu Beginn des Projekts erst einmal darauf fokussiert, dass jedes Teammitglied auf dem aktuellen Stand ist und zu festzustellen, welche individuellen Skillsets in unserem Team vertreten sind. Darauf aufbauend haben wir die Anforderungen an das MVP revidiert und ein Vorgehen festgelegt. Um einige Funktionen genauer zu spezifizieren, haben wir noch zusätzliche Recherche für das Level System und API's in Bezug auf die Pflanzeninformationen durchgeführt.
+Im Projekt II durften wir zunächst zwei neue Teammitglieder begrüßen. Daher haben wir uns zu Beginn des Projekts erst einmal darauf fokussiert, dass jedes Teammitglied auf dem aktuellen Stand ist und zu festzustellen, welche individuellen Skillsets in unserem Team vertreten sind. Darauf aufbauend haben wir die Anforderungen an das MVP revidiert und ein Vorgehen festgelegt. 
 
 ### [Revision der Anforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Revision-der-Anforderungen)
 
 ### [Planung & Vorgehen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Planung-und-Vorgehen)
 
 ## Zusätzliche Recherche - Oli
+Um einige Funktionen genauer zu spezifizieren, haben wir noch zusätzliche Recherche für das Level System und API's in Bezug auf die Pflanzeninformationen durchgeführt.
+
 - Level System
 
 [Datasets / API's](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Datasets---APIs)
