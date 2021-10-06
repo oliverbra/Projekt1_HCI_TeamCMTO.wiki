@@ -1,5 +1,15 @@
-...
+Zu Beginn des Projekts haben wir uns die Ergebnisse der Konzeption aus Projekt I noch einmal vor Augen geführt, insbesondere welche Anforderungen das System erfüllen soll. Da wir in diesem Semester zwei neue Teammitglieder begrüßen durften, sind wir dafür gemeinsam das User-Storyboard (VERLINKUNG) Schritt für Schritt durchgegangen. Dabei ist uns aufgefallen, dass alle in Projekt I erstellten Konzepte den Scope für die Umsetzung eines MVP (minimal viable product) überschreiten. Infolge dessen haben wir uns dazu entschieden den MVP auf das Wesentliche zu beschränken, sodass der Zeitrahmen von einem Semester nicht zu knapp wird. Dabei haben wir uns auf die Anforderungen fokussiert, die in Projekt I mit einer hohen Priorität gekennzeichnet wurden. Im Folgendem wird darauf eingegangen für welche Anforderungen wir uns entschieden haben und welche nicht realisiert wurden:
 
-Anforderungen an den MVP:
-- Grow Space‘ sollen erstellt und bearbeitet werden können. Grow Spaces sind die Gärten, Balkone oder eine Terassen unserer User, die sie in unserer App abbilden können.
-Um den Aspekt des gegenseitigen Unterstützen in unseren MVP zu integrieren soll es noch möglich sein Bewertungen zu schreiben und auch Bewertungen anderer User für sich selbst zu erhalten.
+//Hier können noch einmal alle Anforderungen eingesehen werden, die wir im Projekt I aufgestellt haben (VERLINKUNG)
+
+### Grow Space erstellen und bearbeiten
+Da der Grow Space (GS) und deren gegenseitiges Bewerten den Kern unseres Konzeptes ausmacht, sollen von diesem fast alle Anforderungen realisiert werden. Den Usern muss es möglich sein einen GS anzulegen und zu bearbeiten. Dabei sollen Angaben wie Name, Kategorie, Ziel, Standort, Größe und Problemstellen gemacht werden können. Zusätzlich soll die Möglichkeit bestehen, Pflanzenarten, die sich in dem GS befinden, und Bilder des GS hinzuzufügen. Weggefallen sind Attribute wie die Beschreibung, die Erdbeschaffenheit und die Umweltbedingungen, da dazu noch einiges an zusätzlicher Recherche nötig gewesen wäre und wir uns in diesem Semester auf die Umsetzung fokussieren wollten. Des Weiteren fällt das Hinzufügen von Insektenarten weg, da wir beschlossen haben, dass sich das MVP zunächst auf das Unterstützen beim naturnahen Gärtnern fokussieren soll.
+
+### GS löschen
+Für das MVP soll es zunächst nicht möglich sein einen GS zu löschen. Dies erschien uns dafür nicht nötig, da bereits festgelegt wurde, dass ein GS bearbeitet werden kann. Wollen die User also ihren GS komplett neu darstellen, kann dies zunächst über das Bearbeiten geschehen.
+
+### Bewerten
+Um den Aspekt des gegenseitigen Unterstützens in unser MVP zu integrieren, soll es möglich sein, Bewertungen zu schreiben und auch Bewertungen anderer User für den eigenen GS zu erhalten. Für das Bewerten soll immer ein zufälliger GS ausgewählt werden. All dessen Attribute können angesehen werden, so wie bei dem eigenen GS. Darauf aufbauend soll dieser GS anhand verschiedener Bewertungskriterien bewertet werden können. Die Bewertungen, die die User für ihre eigenen GS erhalten, sollen einsehbar sein.
+
+### Experte
+Ein wichtiger Aspekt, der in unserm MVP nicht realisiert wird, aber durchaus für die zukünftige Weiterentwicklung relevant ist, ist das Prinzip der Experten. Experten sind User, die einen höheren Wissensstand besitzen und dadurch besonders hilfreich und effektiv andere User unterstützen können. Dieses Konzept basiert auf den Personen, die sich innerhalb der Community befinden. Da sich Experten, aber auch ohne eine spezielle Hervorhebung oder Markierung als User in das MVP einbringen können, erschien uns diese Anforderungen im Rahmen des Studienprojekts nicht wichtig.
