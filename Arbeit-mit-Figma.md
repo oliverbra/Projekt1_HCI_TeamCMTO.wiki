@@ -2,4 +2,6 @@ Nachdem wir im Projekt I unseren Prototypen mit Adobe XD entwickelt haben und da
 
 Gearbeitet haben wir mit einer Library auf die jedes Teammitglied Zugriff hat. In dieser können einmalig Text-, Farb- und andere Styles angelegt werden, die dann flexibel genutzt und dynamisch angepasst werden können. Auch gesamte Komponenten wie Buttons oder Navigationsleisten können als Komponenten erstellt werden inklusive verschiedener Stadien.
 
+Für die Frontend-Entwicklung konnten die Abstände und Specs der einzelnen Elemente direkt mithilfe des Inspector-Modus ermittelt werden. Der einzige Nachteil war, dass der generierte XML-Code von Figma nicht so nützlich war, da in diesem alle Elemente in Vektoren umgewandelt wurde, so dass das Verhalten dieser verzerrt und nicht korrekt war.
+
 Rückblickend gesehen hat die Arbeit mit Figma sehr gut funktioniert und ist vor allem für Teams sehr gut gearbeitet. Hier und da werden muss erstmal gelernt werden mit den Funktionen, die zur Verfügung stehen, effizient zu arbeiten, aber da einige aus unserem Team hierbei bereits Erfahrung hatten, haben wir uns gegenseitig geholfen. Aufgrund der positiven Erfahrung werden wir auch in Zukunft auf Figma zurückgreifen.
