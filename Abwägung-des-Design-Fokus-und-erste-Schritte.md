@@ -26,3 +26,18 @@ Bei den Formen haben wir uns gezielt für abgerundete und weiche Formen entschie
 `Warme und natürliche Farben`
 Farben sind eines der wichtigsten Grundlagen bei einem Screendesign, da sie sehr viel zu den Gefühlen der User beitragen. Hierbei haben wir uns dazu entschlossen warme und natürliche Farben zu nutzen. Warme Farben unterstützen die Vermittlung des Wertes der Gemeinschaftlichkeit durch Vertrauen und Geborgenheit. Natürliche Farben helfen uns dabei, den Fokus auf das Umweltbewusstsein und die Naturnähe zu lenken.
 
+
+## Revision der User Tests
+Aus den User Tests haben wir bereits mitgenommen, dass wir unsere Werte mehr auf die insektenfreundliche / naturnahe Gestaltung der GS fokussieren müssen. Doch neben den Werten gab es auch noch andere Aspekte aus den User Tests, die wir in das Screendesign integrieren wollen:
+
+### Bewertung
+Im Prototyp aus dem Projekt I wurden die Bewertungen, die die User für ihren eigenen GS erhalten, in Form eines Karussells angezeigt. Dementsprechend war es möglich immer nur eine Bewertung und diese direkt im Detail anzusehen. Die Testpersonen haben angesprochen, dass sie sich eine übersichtlichere Anzeige wünschen würden.
+
+### Grow Space
+Auf dem GS Screen wurden mehrere Aspekte identifiziert. Ein besonders wichtiger Punkt ist die Angabe von Pflanzen-Informationen. Es sollen Informationen bereitgestellt werden, die den Usern ein Gefühl dafür geben, ob diese Pflanze wirklich für ihren Grow Space geeignet ist und was für Eigenschaften sie in Bezug zu den Insekten hat.
+
+Ein weiterer genannter Aspekt ist die Platzierung von Buttons wie der Bearbeitungsbutton und der Favorisierungsbutton. Beide waren nicht intuitiv zu erkennen und sollten deutlicher platziert sein.
+Des Weiteren haben die Testpersonen angemerkt, dass es zwar die Möglichkeit gibt einen GS zu favorisieren, diese Favoriten aber nicht wieder aufgerufen bzw. nachgesehen werden können.
+
+### Angaben zum Level
+Bei den User Tests wurde deutlich, dass wir in Bezug zu dem Level-System noch präziser werden müssen. Die Testpersonen wünschen sich, dass genau angegeben wird, wie viele Grow Points man aktuell besitzt und wie viele noch benötigt werden, um ein Level aufzusteigen. Des Weiteren soll es Informationen dazu geben, was in dem nächsten Level freigeschaltet werden kann.
