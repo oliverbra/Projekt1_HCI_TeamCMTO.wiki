@@ -1,1 +1,19 @@
-...
+In diesem Projekt ermöglicht uns eine Teamgröße von sechs Personen ein Ausprobieren und Anwenden verschiedener Disziplinen der System-Implementierung. Somit werden wir neben der Implementierung der System-Logik, auch eine bewusste Konzeption des User-Interface durchführen. Das User-Interface ist die direkte Schnittstelle, mit welcher die User interagieren werden. Daher ist besonders hierbei darauf zu achten, dass diese strukturiert und mit einer hohen Usability gestaltet wird.
+
+Dafür werden wir zunächst drei populäre Ansätze genauer betrachten und abwägen, welchen Fokus bei der Gestaltung für uns infrage kommt. Es ist anzumerken, dass die folgenden Ansätze nicht nur im User-Interface-Design, sondern auch im System-Design anzuwenden sind. Da das System-Design aber bereits im ersten Semester vollzogen wurde, ohne einen gezielten Ansatz zu wählen, haben wir uns dazu entschlossen nun bei der Konzeption des User-Interfaces einen Ansatz zu fokussieren um strukturierter an diesen Prozess ranzugehen.
+
+`Nutzer-zentrierte Gestaltung`
+Bei der Nutzer-zentrierten Gestaltung stehen die Aufgaben, Ziele und Eigenschaften der Nutzer im Mittelpunkt. Dabei wird ein umfangreiches Verständnis des Nutzungskontexts, dessen Rahmenbedingungen, Arbeitsabläufe und die Arbeitsumgebungen geschaffen. Um dieses gänzlich zu verstehen wird Kontakt zu den Nutzern aufgebaut und diese in den Gestaltungsprozess integriert. Eine besondere Schwierigkeit stellen die verschiedenen Verständnisse oder Bedürfnisse jedes Nutzers dar; bei vielen Anregungen und Wünschen wird es schwer sich auf das Wesentliche zu fokussieren.
+
+`Mensch-zentrierte Gestaltung`
+Der Mensch-zentrierte Ansatz überschneidet sich in vielen Aspekten mit dem Nutzer-zentrierten Ansatz. Hierbei werden aber nicht nur die direkten Nutzer, sondern auch andere Stakeholder in den Prozess integriert.
+
+`Werte-zentrierte Gestaltung`
+Der Fokus der Werte-zentrierten Gestaltung ist es durch gezieltes Design die Werte des Nutzers anzusprechen, die diesen antreiben, motivieren das System zu nutzen und das Bewusstsein ansprechen. Hierbei liegt die Schwierigkeit dabei, die Werte so zu vermitteln, dass sie von allen Nutzern trotz unterschiedlicher ethischer sowie moralischer Vorstellungen, gleichgültig wahrgenommen werden. Dies sollte weder zu offensichtlich oder aufdringlich noch zu versteckt realisiert werden.
+
+
+Ein Problem welches uns bereits in Projekt I begegnet ist, ist, dass die Werte, die wir durch das System vermitteln wollen, nur mäßig bei den Testpersonen der User Tests angekommen sind. Denn anstatt den Werten der Insektenfreundlichen Gestaltung eines Gartens und dem Aspekt, dass jeder durch etwas Gärtnern vor allem im urbanen Raum die Umwelt für sich und Tier verbessern kann, wurde mehr die ästhetische Gestaltung der Gärten fokussiert. Daher bietet der Werte-zentrierte Ansatz uns die Möglichkeit diese Aspekte noch einmal Revue passieren zu lassen und das User-Interface dementsprechend zu gestalten.
+
+Der Nutzer-zentrierte und der Mensch-zentrierte Ansatz stellen zunächst weniger eine Option dar, da diese, aufgrund der zeit- und arbeitsintensiven Zusammenarbeit mit Nutzern und anderen Stakeholdern durch Interviews oder User Tests den Scope des Projektes sprengen könnten. Unser Team ist zwar recht groß, aber dennoch sind wir an einen begrenzten Zeitrahmen und Arbeitsaufwand gebunden, um das Projekt II abzuschließen.
+
+Da wir aber im Projekt I bereits ein Experteninterview und User Tests mit zukünftigen Nutzern durchgeführt haben, wollen wir auch die gewonnenen Erkenntnisse aus dieser Phase berücksichtigen und integrieren. Wir werden zwar wahrscheinlich keine weiteren Tests oder Interviews durchführen können, aber trotzdem haben wir zu Beginn bereits Aspekte des Mensch-zentrierten Ansatzes berücksichtigt, welches wir in einem gewissen Grad auch weiterführen wollen. Daher werden wir uns bei der Gestaltung des User-Interface auf die zu vermittelnden Werte und die Bedürfnisse der Stakeholder fokussieren.
