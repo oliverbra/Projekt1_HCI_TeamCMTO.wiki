@@ -1,1 +1,7 @@
-...
+Wie in Revision der Anforderungen (VERLINKUNG) bereits erwähnt wurde, sind einige in Projekt I konzipierte Inhalte verworfen worden. Durch die Anpassung an einen, für Projekt II sinnvollen Scope, ergaben sich dementsprechend Änderungen am Content Model (VERLINKUNG) und UML-Klassendiagramm (VERLINKUNG). Auf den vorgenommenen Änderungen basierend wurden diese Artefakte von uns für Projekt II angepasst.
+
+## Aktualisiertes UML-Diagramm
+![uml](umlneu.jpg)
+
+## Aktualisiertes Content Model
+![content](contentneu.jpg)
