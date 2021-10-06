@@ -2,12 +2,9 @@ Einleitung - Clara
 * Begrüßung neuer Teammitglieder
 * Beachten der individuellen Skillsets für die Revision der Anforderungen und den Projektverlauf.
 
-## [Revision der Anforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Revision-der-Anforderungen)
+### [Revision der Anforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Revision-der-Anforderungen)
 
-## [Planung & Vorgehen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Planung-und-Vorgehen) - Clara
-- Rollenverteilung --> Wer hat welche Skills
-- Kanban Prinzip
-- Weekly
+### [Planung & Vorgehen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Planung-und-Vorgehen)
 
 ## [Zusätzliche Recherche](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Zus%C3%A4tzliche-Recherche) - Oli
 - Level System
