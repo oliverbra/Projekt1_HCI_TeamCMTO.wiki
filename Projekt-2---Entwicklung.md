@@ -1,4 +1,4 @@
-Einleitung - Clara
+Im Projekt II durften wir zunächst zwei neue Teammitglieder begrüßen. Daher haben wir uns zu Beginn des Projekts erst einmal darauf fokussiert, dass jedes Teammitglied auf dem aktuellen Stand ist und zu festzustellen, welche individuellen Skillsets in unserem Team vertreten sind. Darauf aufbauend haben wir die Anforderungen an das MVP revidiert und ein Vorgehen festgelegt.
 * Begrüßung neuer Teammitglieder
 * Beachten der individuellen Skillsets für die Revision der Anforderungen und den Projektverlauf.
 
