@@ -28,7 +28,7 @@ Einleitung (Brainstorming & Reflektion User Tests aus Projekt I) - Clara
 ### 
 
 # [Ergebnis](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ergebnis)
-### [Umsetzung der Screens in Android - Clara](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Umsetzung-der-Screens-in-Android)
+### [Umsetzung der Screens in Android](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Umsetzung-der-Screens-in-Android)
 ### [Aktueller Prototyp (Struktur) - Oli](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktueller-MVP)
 ### [UML](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktualisiertes-UML-Diagramm)
 
