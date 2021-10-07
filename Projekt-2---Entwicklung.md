@@ -18,7 +18,7 @@ Um einige Funktionen genauer zu spezifizieren, haben wir noch zusätzliche Reche
 
 # Ergebnis
 ### [Aktuelles UML und Content Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktualisiertes-UML-Diagramm-und-Content-Model)
-### [Aktueller Prototyp (Struktur) - Oli](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktuelles-MVP)
+### [Aktueller Prototyp (Struktur)](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktuelles-MVP)
 ### [Integrationstest](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Integrationstest)
 
 
