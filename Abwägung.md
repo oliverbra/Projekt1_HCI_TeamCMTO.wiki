@@ -6,4 +6,4 @@
 
 `Kommunikation:` Damit die unterschiedlichen Programmiersprachen und Systeme miteinander kommunizieren und interagieren können, verwenden wir eine REST Architektur, die dies ermöglicht.
 
-![architektur](architektur.png)
+![architektur](img/architektur.png)
