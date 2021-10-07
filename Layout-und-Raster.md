@@ -1,1 +1,3 @@
-Um ein einheitliches Layout Design zu gewährleisten, haben wir uns dafür entschieden, uns an einem bestimmten Raster zu orientieren. Diese Raster orientieren sich an bestimmten Werten wie unter anderen 64px, 32px oder auch 16px. Anhand dieser Pixelzahlen haben wir uns in Figma ein Raster am Beispiel der 16 Pixel erstellt, an welchem wir die Anordnung der Objekte orientiert haben. Wie am Beispiel der Abbildung 1 ![Grid](png)  zu sehen ist.
+Um ein einheitliches Layout Design zu gewährleisten, haben wir uns dafür entschieden, uns an einem bestimmten Raster zu orientieren. Diese Raster orientieren sich an bestimmten Werten wie unter anderen 64px, 32px oder auch 16px. Anhand dieser Pixelzahlen haben wir uns in Figma ein Raster am Beispiel der 16 Pixel erstellt, an welchem wir die Anordnung der Objekte orientiert haben. 
+
+![grid](img/Grid.png)
