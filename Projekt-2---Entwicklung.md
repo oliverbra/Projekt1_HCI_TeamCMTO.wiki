@@ -7,7 +7,7 @@ Im Projekt II durften wir zunächst zwei neue Teammitglieder begrüßen. Daher h
 ## Zusätzliche Recherche - Oli
 Um einige Funktionen genauer zu spezifizieren, haben wir noch zusätzliche Recherche für das Level System und API's in Bezug auf die Pflanzeninformationen durchgeführt.
 
-- Level System
+[Level System](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Level-System)
 
 [Datasets / API's](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Datasets---APIs)
 
