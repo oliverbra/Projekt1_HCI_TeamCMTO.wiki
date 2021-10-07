@@ -38,6 +38,3 @@ Mithilfe des Screendesigns haben wir uns das Ziel gesetzt unsere Werte zu vermit
 
 ### [Herausforderungen & Learnings](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Reflexion---Herausforderungen-&-Learnings)
 
-- Ausblick auf Projekt III
- --> Bitte unterbringen: Das Weekly erwies sich als extrem hilfreiches Mittel, um Remote miteinander arbeiten zu können. Denn neben dem regelmäßigen Austausch und gegenseitigen Unterstützung hat es auch zum Teambuilding beigetragen.  
-
