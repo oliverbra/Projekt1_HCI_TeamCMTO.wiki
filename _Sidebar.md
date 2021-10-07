@@ -40,9 +40,16 @@
 
 [Planung & Vorgehen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Planung-und-Vorgehen)
 
-[Recherche - Datasets](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Datasets---APIs)
+[Zusätzliche Recherche](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-2---Entwicklung#recherche)
+
+[Architektur](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-2---Entwicklung#architektur)
+
+[Ergebnis](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-2---Entwicklung#ergebnis)
 
 [Screendesign](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-2---Entwicklung#screendesign)
+
+[Reflexion](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-2---Entwicklung#reflexion)
+
 
 ***
 # [Projekt 3](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-3---Forschung,-Evaluation,-Assessment,-Verwertung)
