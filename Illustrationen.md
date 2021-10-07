@@ -6,7 +6,7 @@ In einer zweiten Recherche wurde explizit nach einem Löwenzahnblatt gesucht, um
 Im weiteren Schritt wurden die Knospe und der Blätterkranz angefertigt. Die Knospe wurde nach Vorlage folgender Abbildung angefertigt. Für den Blätterkranz wurde eine Ellipse genutzt. Einer der vier vorhandenen Ankerpunkte wurde zu einem Eckpunkt konvertiert.
 
 ![knospe_löwenzahn](img/knospe_loewenzahn@200x.png)
-[beispiel_1_illustratior](img/beispiel_1_illustratior.png)
+[beispiel_1_illustratior](img/beispiel_1_illustrator.png)
 
 Im nächsten Schritt wurde der blühende Löwenzahn erstellt. Auch hierzu wurde eine Vorlage genutzt, um die Blüte nachzuzeichnen. In einem weiteren Schritt wurden mit dem Pinsel-Werkzeug einzelne Blütenblätter ergänzt. Weiter wurden einzelne Konturen angepasst, indem sie verzogen und dadurch neu angeordnet wurden. In der folgenden Abbildung werden die einzelnen Ebenen und Elemente der Blüte deutlich. 
 
