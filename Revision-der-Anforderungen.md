@@ -14,4 +14,4 @@ Um den Aspekt des gegenseitigen Unterstützens in unser MVP zu integrieren, soll
 ### Experte
 Ein wichtiger Aspekt, der in unserm MVP nicht realisiert wird, aber durchaus für die zukünftige Weiterentwicklung relevant ist, ist das Prinzip der Experten. Experten sind User, die einen höheren Wissensstand besitzen und dadurch besonders hilfreich und effektiv andere User unterstützen können. Dieses Konzept basiert auf den Personen, die sich innerhalb der Community befinden. Da sich Experten, aber auch ohne eine spezielle Hervorhebung oder Markierung als User in das MVP einbringen können, erschien uns diese Anforderungen im Rahmen des Studienprojekts nicht wichtig.
 
-![Markiertes User Story Board](revision_userstoryboard.jpg)
+![Markiertes User Story Board](img/revision_userstoryboard.jpg)
