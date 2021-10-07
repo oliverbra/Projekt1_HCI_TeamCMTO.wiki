@@ -4,12 +4,12 @@ Im Projekt II durften wir zunächst zwei neue Teammitglieder begrüßen. Daher h
 
 ### [Planung & Vorgehen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Planung-und-Vorgehen)
 
-## Zusätzliche Recherche - Oli
+# Zusätzliche Recherche
 Um einige Funktionen genauer zu spezifizieren, haben wir noch zusätzliche Recherche für das Level System und API's in Bezug auf die Pflanzeninformationen durchgeführt.
 
-[Level System](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Level-System)
+### [Level System](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Level-System)
 
-[Datasets / API's](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Datasets---APIs)
+### [Datasets / API's](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Datasets---APIs)
 
 # Architektur
 ### [Abwägung der Architektur](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Abwägung)
@@ -18,7 +18,7 @@ Um einige Funktionen genauer zu spezifizieren, haben wir noch zusätzliche Reche
 
 # Ergebnis
 ### [Aktuelles UML und Content Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktualisiertes-UML-Diagramm-und-Content-Model)
-### [Aktueller Prototyp (Struktur) - Oli](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktuelles-MVP)
+### [Aktueller Prototyp (Struktur)](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktuelles-MVP)
 ### [Integrationstest](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Integrationstest)
 
 
