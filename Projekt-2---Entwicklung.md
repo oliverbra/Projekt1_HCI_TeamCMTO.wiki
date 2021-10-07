@@ -19,8 +19,8 @@ Um einige Funktionen genauer zu spezifizieren, haben wir noch zusätzliche Reche
 ## [Integrationstest](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Integrationstest)
 
 # Ergebnis
-### [Aktueller Prototyp (Struktur) - Oli](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktueller-MVP)
 ### [Aktuelles UML und Content Model](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktualisiertes-UML-Diagramm-und-Content-Model)
+### [Aktueller Prototyp (Struktur) - Oli](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Aktueller-MVP)
 
 ## Screendesign <a name="screendesign"></a> 
 Mithilfe des Screendesigns haben wir uns das Ziel gesetzt unsere Werte zu vermitteln und einige der Ergebnisse aus den User Tests, in Bezug auf das UI, zu integrieren. Dabei haben uns teilweise bei den Design-Grundlagen von [Material Design](https://material.io/design) und freien Ressourcen von [Google](https://fonts.google.com/) bedient. Anzumerken ist, dass die Screens, die in Figma entwickelt wurde, aufgrund zeitlicher Differenzen und Know-How in Android Studio nicht zu 100% in das MVP integriert werden konnten.
