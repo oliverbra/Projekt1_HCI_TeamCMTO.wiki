@@ -1,6 +1,6 @@
 Nachdem in Projekt I die Grundlage für das Levelsystem mit dem [Gamification Template](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Gamification-Framework) konzipiert wurde, wurde dieses System nun in Projekt II weiter ausgearbeitet. Weiterführende Recherche<sup>1</sup> ergab, dass der Level Up Prozess Nutzende durch das System begleiten soll, ohne diese zu langweilen oder zu frustrieren, damit sie sich in einem Flow-Zustand befinden. 
 
-![Flow](img/flow1.png) <a name="Flow"></a> 
+![Flow](img/flow.png) <a name="Flow"></a> 
 
 Der Autor argumentiert, dass durch die Homestasis, also die optimale Funktionsweise des Körpers, erreicht wird. Um diesen Flow-Zustand in unserem System umzusetzen, haben wir uns entschlossen ein Level in mehrere Teil-Level zu teilen, um den Abstand von Level zu Level zu verringern, wodurch Nutzende weder frustriert noch gelangweilt werden. Nach dem Flow-Prinzip soll ein Level Up immer dann stattfinden, wenn Nutzende drohen den Flow-Chanel zu verlassen. Somit ergab sich für uns eine Aufteilung in drei Teil-Level. Dem Einstieg in ein Level, der Vertiefung von Erfahrenen und Gelernten und der Meisterung, der in einem Level verfügbaren Inhalte. 
 
