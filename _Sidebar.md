@@ -42,7 +42,7 @@
 
 [Recherche - Datasets](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Datasets---APIs)
 
-[Screendesign - Design-Fokus](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Abw%C3%A4gung-des-Design-Fokus-und-erste-Schritte)
+[Screendesign](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-2---Entwicklung#screendesign)
 
 ***
 # [Projekt 3](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-3---Forschung,-Evaluation,-Assessment,-Verwertung)
