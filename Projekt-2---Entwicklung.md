@@ -34,9 +34,9 @@ Mithilfe des Screendesigns haben wir uns das Ziel gesetzt unsere Werte zu vermit
 ### [Umsetzung der Screens in Android](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Umsetzung-der-Screens-in-Android)
 
 
-# [Reflektion](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Reflektion)
-- Herausforderungen - Marie
-- Learnings - Marie
+# Reflexion
+###[Herausforderungen & Learnings](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Reflexion---Herausforderungen-&-Learnings)
+
 - Ausblick auf Projekt III
  --> Bitte unterbringen: Das Weekly erwies sich als extrem hilfreiches Mittel, um Remote miteinander arbeiten zu können. Denn neben dem regelmäßigen Austausch und gegenseitigen Unterstützung hat es auch zum Teambuilding beigetragen.  
 
