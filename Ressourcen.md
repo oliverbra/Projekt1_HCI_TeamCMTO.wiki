@@ -6,4 +6,4 @@ Für die Icons haben wir zwei Varianten definiert:
 * 32px: Für Interaktionen und Navigationsbar
 * 16px, @white: Für Icon-Buttons
 
-![iconspecs](iconspecs.png)
+![iconspecs](img/iconspecs.png)
