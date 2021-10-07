@@ -3,3 +3,5 @@ Um ein einheitliches Layout Design zu gewährleisten, haben wir uns dafür entsc
 ![grid](img/Grid.png)
 
 Die Anordnung der Komponenten erfolgte über dieses Raster und definierte Abstände. Die Abstände verfolgen dabei einem exponentiellem Zahlensystem: 2, 4, 8, 16, 32 etc. .
+
+<sup>2</sup> Vgl. medium.com: Space in Design, 2016, URL: https://medium.com/eightshapes-llc/space-in-design-systems-188bcbae0d62 [Letzter Aufruf: 30.09.21]
