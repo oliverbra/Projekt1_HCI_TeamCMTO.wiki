@@ -1,3 +1,5 @@
+> Hier gehts zum [Projektplan](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%202/Projektplan/Projektplan%20P2.pdf)
+
 Um strukturiert in das Projekt II starten zu können, haben wir nach der Revision der Anforderungen einen Projektplan erstellt. Dieser unterteilt sich in fünf Abschnitte:
 
 `Revision & Recherche`
