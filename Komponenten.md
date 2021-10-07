@@ -7,6 +7,12 @@ Die genauen Specs und die Dropshadows können in der Figma-Datei im Inspektor Mo
 
 ## Input field
 ![inputfield](img/inputfieldspecs.png)
-![navbar](img/navbarspecs.png)
-![topbar](img/topbarspecs.png)
+
+## Text field (no input)
 ![textfield](img/textfieldspecs.png)
+
+## Navigation bar
+![navbar](img/navbarspecs.png)
+
+## Header bar
+![topbar](img/topbarspecs.png)
