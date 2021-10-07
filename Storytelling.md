@@ -2,4 +2,7 @@ Um unsere Hauptwerte Respekt, insektenfreundliche / naturnahe Gestaltung und Gem
 
 Für das Storytelling nutzen wir unseren Avatar, die Florfliege, als Leitfigur. Sie leitet die User durch das On-Boarding und verdeutlicht neben den Funktionen auch die Mehrwerte für die Insekten und die Natur, die die insektenfreundliche Gestaltung der GS bewirkt.
 
-!Screenshots vom On-Boarding
+![onboarding1](img/onboarding1.jpeg)
+![onboarding2](img/onboarding2.jpeg)
+![onboarding3](img/onboarding3.jpeg)
+![onboarding4](img/onboarding4.jpeg)
