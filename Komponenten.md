@@ -2,8 +2,11 @@ In Figma haben wir Komponenten entwickelt, die in mehrere Screens vorkommen. Die
 
 Die genauen Specs und die Dropshadows können in der Figma-Datei im Inspektor Mode betrachtet werden.
 
-![buttonspecs](buttonspecs.png)
-![inputfield](inputfieldspecs.png)
-![navbar](navbarspecs.png)
-![topbar](topbarspecs.png)
-![textfield](textfieldspecs.png)
+### Buttons
+![buttonspecs](img/buttonspecs.png)
+
+### Input field
+![inputfield](img/inputfieldspecs.png)
+![navbar](img/navbarspecs.png)
+![topbar](img/topbarspecs.png)
+![textfield](img/textfieldspecs.png)
