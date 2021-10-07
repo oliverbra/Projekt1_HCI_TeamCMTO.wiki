@@ -22,4 +22,4 @@ Dafür haben wir zunächst ein Moodboard erstellt und auf dessen Basis verschied
 
 `@white` Primäre Hintergrundfarbe und Textfarbe für farbige Elemente.
 
-![color](colorspecs.png)
+![color](img/colorspecs.png)
