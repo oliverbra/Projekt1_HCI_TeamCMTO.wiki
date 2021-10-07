@@ -1,4 +1,4 @@
-Im Projekt II durften wir zunächst zwei neue Teammitglieder begrüßen. Daher haben wir uns zu Beginn des Projekts erst einmal darauf fokussiert, dass jedes Teammitglied auf dem aktuellen Stand ist und zu festzustellen, welche individuellen Skillsets in unserem Team vertreten sind. Darauf aufbauend haben wir die Anforderungen an das MVP revidiert und ein Vorgehen festgelegt. 
+Im Projekt II durften wir zunächst zwei neue Teammitglieder begrüßen. Daher haben wir uns zu Beginn des Projekts erst einmal darauf fokussiert, dass jedes Teammitglied auf dem aktuellen Stand ist und festzustellen, welche individuellen Skillsets in unserem Team vertreten sind. Darauf aufbauend haben wir die Anforderungen an das MVP revidiert und ein Vorgehen festgelegt. 
 
 ### [Revision der Anforderungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Revision-der-Anforderungen)
 

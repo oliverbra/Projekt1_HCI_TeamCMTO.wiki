@@ -10,7 +10,7 @@ Dieser Meilenstein umfasst das Aufsetzen der Datenbank, des Servers und den IDE'
 In diesem Meilenstein wird die Implementation der Funktionen sowie die Ausarbeitung des Screendesigns fokussiert.
 
 `Meilenstein 3 - Feinschliff`
-Im letzten Meilenstein soll der Code im Frontend mit den Ergebnissen des Screendesigns verbunden werden und Fehler behoben werden.
+Im letzten Meilenstein soll der Code im Frontend mit den Ergebnissen des Screendesigns verbunden und Fehler behoben werden.
 
 `Dokumentation`
 Als Letztes wird die abschließende Präsentation und die Dokumentation aufbereitet. Zur Dokumentation ist anzumerken, dass durch die kollaborative Arbeit auf einem Miro-Board ausschlaggebende Entscheidungen während Besprechungen dokumentiert wurden.
