@@ -21,4 +21,4 @@
 
 5. Die VP anhand der Ergebnisse neu bewerten und definieren. 
 * [Anpassungen auf Basis der User Research Ergebnissen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anpassungen-auf-Basis-der-User-Research-Ergebnissen)
-* Jeden Schritt nochmal durchgehen
+* Dafür die Schritte 1 - 4 nochmal durchgehen
