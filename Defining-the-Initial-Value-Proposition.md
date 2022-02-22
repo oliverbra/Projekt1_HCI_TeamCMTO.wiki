@@ -13,6 +13,9 @@
 * User Research mit Personen, die in die Persona fitten, um die VP neu zu definieren
     * Hier Schwierigkeiten, weil im Buch empfohlen wird raus zu gehen und die Leute anzusprechen. Das ist in der 4. Welle aber aktuell etwas schwieriger
         * Vorgehen: Orte überlegt, wo wir die Personen finden
+* [Vorgehen User Research](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Vorgehen-bei-der-User-Research)
+* [Umfrage](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Umfrage---Fragebogendesign-und-Ergebnisse)
+* [Interviews](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Interviews)
 
 5. Die VP anhand der Ergebnisse neu bewerten und definieren. 
 * Jeden Schritt nochmal durchgehen
