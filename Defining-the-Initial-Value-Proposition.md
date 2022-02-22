@@ -8,6 +8,7 @@
 * Problem Statement verfasst (Hier auf den Unterschied zu Projekt I eingehen)
 
 3. Erstellen von Persona basierend auf den vorherigen Annahmen.
+* [Persona](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Persona)
 
 4. Kundenbefragung durchführen, um die Annahmen und das größte Problem zu bestätigen oder widerlegen.
 * User Research mit Personen, die in die Persona fitten, um die VP neu zu definieren
@@ -16,6 +17,8 @@
 * [Vorgehen User Research](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Vorgehen-bei-der-User-Research)
 * [Umfrage](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Umfrage---Fragebogendesign-und-Ergebnisse)
 * [Interviews](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Interviews)
+* [Auswertung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Auswertung---Umfrage-und-Interviews)
 
 5. Die VP anhand der Ergebnisse neu bewerten und definieren. 
+* [Anpassungen auf Basis der User Research Ergebnissen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anpassungen-auf-Basis-der-User-Research-Ergebnissen)
 * Jeden Schritt nochmal durchgehen
