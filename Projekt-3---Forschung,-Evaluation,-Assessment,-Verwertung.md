@@ -15,17 +15,6 @@ Unsere ersten Vorhaben und Leitfragen:
 * Was hat sich geöndert seit Projekt 1?
 * Wie nehmen Nutzenden die Value Proposition der Anwendung wahr?
 
-1. Primären Kundensegmente definieren.
-
-2. Das größte Problem dieser Kundensegmente identifizieren.
-
-3. Erstellen von Persona basierend auf den vorherigen Annahmen.
-
-4. Kundenbefragung durchführen, um die Annahmen und das größte Problem zu bestätigen oder widerlegen.
-
-5. Die VP anhand der Ergebnisse neu bewerten und definieren. 
-* Jeden Schritt nochmal durchgehen
-
 ## Schritt 2: [Analyzing the competition (Nicht so stark eingehen, da dieser Aspekt bereits im Workshop vorkommt)](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Analyzing-the-competition)
 * Erweiterte Marktrecherche zur VP
 * Abgrenzung zur Konkurrenz
