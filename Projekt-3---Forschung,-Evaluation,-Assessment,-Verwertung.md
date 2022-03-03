@@ -1,14 +1,39 @@
-Da wir uns im Workshop auf die Finanzierung fokussieren, möchten wir im Projekt die Validieren unserer Value Proposition (VP) durchführen. Im Verlauf des Projektes haben sich Unsicherheiten zu unserer initialen VP aus Projekt 1 ergeben.
+Für die Evaluation im Projekt III wurde uns die Literatur _UX Strategy_ von Jamie Levy (QUELLE) an die Hand gegeben. UX Strategy kombiniert Prinzipien des User Experience Designs (UX Design) und der Business Strategy, mit dem Ziel innovative und begehrenswerte Produkte zu entwickeln. Für die Unterstützung dieses Vorgehens wird in dem Buch ein lockeres Framework vorgestellt und ein Toolkit zur Verfügung gestellt. 
 
-Deswegen werden wir die VP ersteinmal anhand des Vorgehens im Buch (Persona, Customer Interviews) neu definieren und anhand erweiterten Marktrecherche die, sich neu ergebene, Value Innovation überprüfen. Die neu entstandenen Artefakte stellen wir den alten gegenüber. Anschließend validieren wir unsere neue VP anhand des MVP’s mit potenziellen Nutzenden und führen einen Smoke Test durch, um Bedarf an der VP zu testen.
+Das Framework basiert auf vier Grundsätzen: (ÜBERARBEITEN)
+* _Business Strategy_: Entwicklung und Planung von unternehmerischen Zielen.
+* _Value Innovation_: Erzeugen neuer mentaler Modelle und das Ablösen alter mentaler Modelle. 
+* _Validated User Research_: Durch empirische Forschungen, die Chancen auf ein erfolgreiches Produkt erhöhen.
+* _Frictionless UX_: Erzeugen von Kundenloyalität.
 
-**Einleitung zum Vorgehen**
-* Vorgehen nach UX Strategy von Jamie Levy (Quelle angeben)
-* Kombination von UX Design und Business Strategy
-* Fokus auf die Validierung unserer Value-Proposition (VP)
+Als ersten Schritt empfiehlt Jamie Levy das Definieren der initialen Value Proposition (VP). Die VP ist ein Begriff aus der Business Strategy und soll aussagen, welche einzigartigen Vorteile und Nutzen Kund*innen von dem Produkt oder der Dienstleistung erwarten können. Dabei ist es wichtig, dass die VP eine Lösung impliziert, welche reale Probleme von Personen angeht und dadurch einen wirklichen Mehrwert bietet. Erst dadurch kann sichergestellt werden, dass das Produkt von den Menschen gebraucht wird und ein Erfolg am Markt wird. 
+
+In dem Projekt I haben wir keine explizite VP formuliert, sondern eine sehr detaillierte Vision (LINK) und mehrere Ziele aus strategischer, taktischer und operativer Ebene (LINK). Da es, durch diese zahlreichen und auch sehr weitläufigen Formulierungen, schwierig (BESSERES WORT?) ist ein gemeinsames Verständnis im Team zu entwickeln und zudem Unsicherheiten zu der initialen Idee und dem innovativen Mehrwert entstanden sind, werden wir uns in Projekt III auf die Definition einer VP fokussieren und den Grundsatz _Value Innovation_ genauer betrachten.
+
+Dafür werden wir uns an den Schritten zur Definition einer VP aus dem Buch orientieren, eine erweiterte Marktrecherche durchführen und anhand der Ergebnisse die _Value Innovation_ in mehreren Storyboards darstellen. 
+
+
+# Konzeption der Evaluation
+
+**Weitere Notizen**
+* Neu enstandenen Artefakte den alten gegenüber stellen
+* Anschließend validieren wir unsere neue VP anhand des MVP’s mit potenziellen Nutzenden und führen einen Smoke Test durch, um Bedarf an der VP zu testen.
+
+//Dafür brauchen wir Texte
+1. Konzeption der Evaluation auf Basis der
+* Zielsetzung(en) des Projektes
+* gegebenen Rahmenbedingungen für das Projekt:
+* Prozessstatus (formativ/summativ)
+* Kontextgegebenheiten (in vitro/in vivo)
+* Forschungsparadigma (quantitativ/qualitativ)
+* epistemologischer Überlegungen (empirisch/analytisch)
+2. Diskussion und Festlegung der Methoden für die Daten-Erhebung und -Auswertung.
+3. Aufbereitung und Darstellung der Ergebnisse
+4. Interpretation der Ergebnisse in Bezug auf die Zielsetzung(en)
+5. Ableiten und Darstellen weiterer Massnahmen im bzw. für das Projekt.
+
 
 Unsere ersten Vorhaben und Leitfragen:
-
 
 ## Schritt 1: [Defining the Initial Value Proposition (Chapter 3)](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Defining-the-Initial-Value-Proposition)
 * Neudefinition der VP bezogen auf den MVP; dennoch gleichbleibende Idee und Konzept.
@@ -33,3 +58,8 @@ Unsere ersten Vorhaben und Leitfragen:
 * Reduzierung des bestehenden MVPs auf das Wesentliche
 * Nutzertests (Aufstellen von Hypothesen zur VP)
 * Smoke Test (Besteht Bedarf an der Idee?)
+
+
+***
+
+Quellen
