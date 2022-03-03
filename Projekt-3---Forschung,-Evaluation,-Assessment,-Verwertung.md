@@ -12,24 +12,24 @@ In dem Projekt I haben wir keine explizite VP formuliert, sondern eine sehr deta
 
 Dafür werden wir uns an den Schritten zur Definition einer VP aus dem Buch orientieren, eine erweiterte Marktrecherche durchführen und anhand der Ergebnisse die _Value Innovation_ in mehreren Storyboards darstellen. 
 
-
-# Konzeption der Evaluation
-
 **Weitere Notizen**
 * Neu enstandenen Artefakte den alten gegenüber stellen
 * Anschließend validieren wir unsere neue VP anhand des MVP’s mit potenziellen Nutzenden und führen einen Smoke Test durch, um Bedarf an der VP zu testen.
 
-//Dafür brauchen wir Texte
-1. Konzeption der Evaluation auf Basis der
+### Konzeption der Evaluation (TODO)
+auf Basis der:
 * Zielsetzung(en) des Projektes
 * gegebenen Rahmenbedingungen für das Projekt:
 * Prozessstatus (formativ/summativ)
 * Kontextgegebenheiten (in vitro/in vivo)
 * Forschungsparadigma (quantitativ/qualitativ)
 * epistemologischer Überlegungen (empirisch/analytisch)
-2. Diskussion und Festlegung der Methoden für die Daten-Erhebung und -Auswertung.
-3. Aufbereitung und Darstellung der Ergebnisse
-4. Interpretation der Ergebnisse in Bezug auf die Zielsetzung(en)
+
+
+//Dafür brauchen wir Texte
+2. Diskussion und Festlegung der Methoden für die Daten-Erhebung und -Auswertung. (IN SCHRITT 1)
+3. Aufbereitung und Darstellung der Ergebnisse (IN SCHRITT 1)
+4. Interpretation der Ergebnisse in Bezug auf die Zielsetzung(en) 
 5. Ableiten und Darstellen weiterer Massnahmen im bzw. für das Projekt.
 
 
