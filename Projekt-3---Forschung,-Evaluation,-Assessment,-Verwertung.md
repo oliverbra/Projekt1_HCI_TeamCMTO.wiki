@@ -10,15 +10,12 @@ Als ersten Schritt empfiehlt Jamie Levy das Definieren der initialen Value Propo
 
 In dem Projekt I haben wir keine explizite VP formuliert, sondern eine sehr detaillierte Vision (LINK) und mehrere Ziele aus strategischer, taktischer und operativer Ebene (LINK). Da es, durch diese zahlreichen und auch sehr weitläufigen Formulierungen, schwierig (BESSERES WORT?) ist ein gemeinsames Verständnis im Team zu entwickeln und zudem Unsicherheiten zu der initialen Idee und dem innovativen Mehrwert entstanden sind, werden wir uns in Projekt III auf die Definition einer VP fokussieren und den Grundsatz _Value Innovation_ genauer betrachten.
 
-Dafür werden wir uns an den Schritten zur Definition einer VP aus dem Buch orientieren, eine erweiterte Marktrecherche durchführen und anhand der Ergebnisse die _Value Innovation_ in mehreren Storyboards darstellen. 
+Dafür werden wir uns an den Schritten zur Definition einer VP aus dem Buch orientieren, eine erweiterte Marktrecherche durchführen und anhand der Ergebnisse die _Value Innovation_ in mehreren Storyboards darstellen. Bei der Evaluation werden wir uns auf den Umfang des aktuellen MVP's aus Projekt II und nicht auf das Gesamtkonzept aus Projekt I fokussieren. Hierbei ist wichtig noch einmal zu reflektieren, was sich konzeptuell seit Projekt I geändert hat und welchen Teil der MVP vom Gesamtkonzept schlussendlich abbildet. Im folgenden Teil wird auf die Rahmenbedingungen für das Projekt und den Prozessstatus eingegangen:    
 
-**Weitere Notizen**
-* Neu enstandenen Artefakte den alten gegenüber stellen
-* Anschließend validieren wir unsere neue VP anhand des MVP’s mit potenziellen Nutzenden und führen einen Smoke Test durch, um Bedarf an der VP zu testen.
-
-### Konzeption der Evaluation (TODO)
+### [Reflexion Projekt II](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Reflektion-Projekt-II)
+Konzeption der Evaluation (TODO)
 auf Basis der:
-* Zielsetzung(en) des Projektes
+* Zielsetzung(en) des Projektes: Evaluation des MVP's
 * gegebenen Rahmenbedingungen für das Projekt:
 * Prozessstatus (formativ/summativ)
 * Kontextgegebenheiten (in vitro/in vivo)
@@ -36,9 +33,9 @@ auf Basis der:
 Unsere ersten Vorhaben und Leitfragen:
 
 ## Schritt 1: [Defining the Initial Value Proposition (Chapter 3)](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Defining-the-Initial-Value-Proposition)
-* Neudefinition der VP bezogen auf den MVP; dennoch gleichbleibende Idee und Konzept.
+Nach der Entwicklung eines Evaluation-Konzeptes auf Basis der Literatur, haben wir mit dem Definieren der VP begonnen.
 * Was hat sich geöndert seit Projekt 1?
-* Wie nehmen Nutzenden die Value Proposition der Anwendung wahr?
+* Wie nehmen Nutzenden die Value Proposition der Anwendung wahr? Ist der MVP so gewählt, dass die Ziele erreicht und Werte vermittelt werden? 
 
 ## Schritt 2: [Analyzing the competition (Nicht so stark eingehen, da dieser Aspekt bereits im Workshop vorkommt)](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Analyzing-the-competition)
 * Erweiterte Marktrecherche zur VP
