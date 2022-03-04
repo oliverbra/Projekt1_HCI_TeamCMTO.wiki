@@ -24,9 +24,13 @@ auf Basis der:
 
 
 //Dafür brauchen wir Texte
+
 2. Diskussion und Festlegung der Methoden für die Daten-Erhebung und -Auswertung. (IN SCHRITT 1)
+
 3. Aufbereitung und Darstellung der Ergebnisse (IN SCHRITT 1)
+
 4. Interpretation der Ergebnisse in Bezug auf die Zielsetzung(en) 
+
 5. Ableiten und Darstellen weiterer Massnahmen im bzw. für das Projekt.
 
 
