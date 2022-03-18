@@ -53,11 +53,6 @@ Nach der Entwicklung eines Evaluation-Konzeptes auf Basis der Literatur, haben w
 * Persona integrieren: Worauf wird mehr Wert gelegt?
 * Wie sieht das Storyboard für unterschiedliche Persona aus?
 
-## Schritt 4: [Validieren der VP mit dem MVP](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Validieren-der-VP-mit-dem-MVP)
-* VP Beginn und jetzt abgleichen
-* Reduzierung des bestehenden MVPs auf das Wesentliche
-* Nutzertests (Aufstellen von Hypothesen zur VP)
-* Smoke Test (Besteht Bedarf an der Idee?)
 
 ### [Schlussfolgerungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Schlussfolgerungen)
 
