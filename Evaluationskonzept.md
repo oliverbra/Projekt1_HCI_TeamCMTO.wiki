@@ -11,15 +11,22 @@ In diesem Projekt wird der MVP nun summativ evaluiert. Demnach soll geprüft wer
 * Decken die Funktionen des MVP die grundsätzlichen Anforderungen an ein wertiges Produkt?
 * Durch welche Maßnahmen kann der MVP dem Werteversprechen näher gebracht werden? 
 
-Um dies beurteilen zu können, muss zunächst eine VP definiert werden. Hierbei wählen wir das empfohlene Vorgehen gemäß der UX Strategy [Quelle].
+Um dies beurteilen zu können, muss zunächst eine VP definiert werden. Hierbei wählen wir das empfohlene Vorgehen gemäß der UX Strategy [**Quelle**].
 
 
-Kontextgegebenheiten
+
+### Kontextgegebenheiten
+
+Levy empfiehlt für dieses Vorgehen, mit der Zielgruppe in direkten Kontakt zu treten und sich intensiv mit dieser auseinander zu setzen. Demnach werden wir keine Untersuchungen in einem Labor durchführen, sondern die Zielgruppe in ihrem Kontext befragen. Dies würde entsprechen: Private Gärten, Schrebergärten, Fachhandel, Gärtnereien. 
 
 
-Forschungsparadigma
+### Forschungsparadigma
+    - Recherche von Marie und Till ergänzen
 
+Da dies aufgrund der aktuellen Infektionslage und der Jahreszeit (Winter) nur begrenzt möglich ist, haben wir uns für einen Mixed Methods Ansatz entschieden. Bei diesen werden quantitative und qualitative Forschungsverfahren kombiniert.<sup>2</sup> Für uns interessant ist das eingebettete Design. Hierbei dominiert entweder der quantitative oder qualitative Ansatz und die jeweilige andere Methode wird untergeordnet (ebd.). Aufgrund der intensiven Auseinandersetzungen mit dem Nutzungskontext in Projekt I besteht bereits ein Grundwissen zu diesem. Dies erlaubt uns bereits spezifischere Annahmen aufstellen zu können. Daher wird als dominierende Methode ein quantitatives Forschungsverfahren in Form einer Online-Umfrage gewählt. Ergänzt werden die erhobenen Daten durch Interviews als qualitatives Forschungsverfahren. Mithilfe dieser können wir neue Aspekte aufdecken und entstandene Unklarheiten klären. Durch das direkte Gespräch, können tiefgehendere Erkenntnisse erlangt werden, welche die quantitativen Daten anreichern können.
 
 Epistemologische Überlegungen
 
-<sup>1</sup>Stangl, W.: Summative Evaluation, Online Lexikon für Psychologie und Pädagogik. 2022. URL: https://lexikon.stangl.eu/12982/summative-evaluation. [Letzter Aufruf: 18.03.22]
+<sup>1</sup> vgl. Stangl, W.: Summative Evaluation, Online Lexikon für Psychologie und Pädagogik. 2022. URL: https://lexikon.stangl.eu/12982/summative-evaluation. [Letzter Aufruf: 18.03.22]
+
+<sup>2</sup> vgl. URL: https://www.scribbr.de/methodik/mixed-methods/. [Letzter Aufruf: 18.03.22]
