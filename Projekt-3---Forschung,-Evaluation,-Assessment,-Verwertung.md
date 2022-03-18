@@ -10,7 +10,9 @@ Als ersten Schritt empfiehlt Jamie Levy das Definieren der initialen Value Propo
 
 In dem Projekt I haben wir keine explizite VP formuliert, sondern eine sehr detaillierte Vision (LINK) und mehrere Ziele aus strategischer, taktischer und operativer Ebene (LINK). Da es, durch diese zahlreichen und auch sehr weitläufigen Formulierungen, schwierig (BESSERES WORT?) ist ein gemeinsames Verständnis im Team zu entwickeln und zudem Unsicherheiten zu der initialen Idee und dem innovativen Mehrwert entstanden sind, werden wir uns in Projekt III auf die Definition einer VP fokussieren und den Grundsatz _Value Innovation_ genauer betrachten.
 
-Dafür werden wir uns an den Schritten zur Definition einer VP aus dem Buch orientieren, eine erweiterte Marktrecherche durchführen und anhand der Ergebnisse die _Value Innovation_ in mehreren Storyboards darstellen. Bei der Evaluation werden wir uns auf den Umfang des aktuellen MVP's aus Projekt II und nicht auf das Gesamtkonzept aus Projekt I fokussieren. Hierbei ist wichtig noch einmal zu reflektieren, was sich konzeptuell seit Projekt I geändert hat und welchen Teil der MVP vom Gesamtkonzept schlussendlich abbildet. Im Folgenden wird das Evaluationskonzept auf Basis der Zielsetzung und den gegebenen Rahmenbedingungen des Projekts erläutert: 
+Dafür werden wir uns an den Schritten zur Definition einer VP aus dem Buch orientieren, eine erweiterte Marktrecherche durchführen und anhand der Ergebnisse die _Value Innovation_ in mehreren Storyboards darstellen. Bei der Evaluation werden wir uns auf den Umfang des aktuellen MVP's aus Projekt II und nicht auf das Gesamtkonzept aus Projekt I fokussieren. Hierbei ist wichtig noch einmal zu reflektieren, was sich konzeptuell seit Projekt I geändert hat und welchen Teil der MVP vom Gesamtkonzept schlussendlich abbildet. 
+
+Im Folgenden wird das Evaluationskonzept auf Basis der Zielsetzung und den gegebenen Rahmenbedingungen des Projekts erläutert: 
 
 ### [Evaluationskonzept](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Evaluationskonzept)
 
