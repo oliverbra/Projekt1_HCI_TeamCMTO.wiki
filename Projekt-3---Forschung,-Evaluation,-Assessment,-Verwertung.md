@@ -53,6 +53,7 @@ Nach der Entwicklung eines Evaluation-Konzeptes auf Basis der Literatur, haben w
 * Persona integrieren: Worauf wird mehr Wert gelegt?
 * Wie sieht das Storyboard für unterschiedliche Persona aus?
 
+# Ergebnis der Evaluation
 
 ### [Schlussfolgerungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Schlussfolgerungen)
 
