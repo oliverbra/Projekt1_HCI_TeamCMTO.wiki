@@ -27,6 +27,8 @@ Da der direkte Kontakt zu Hobbygärtner*innen aufgrund der aktuellen Infektionsl
 
 Epistemologische Überlegungen
 
+***
+
 <sup>1</sup> vgl. Stangl, W.: Summative Evaluation, Online Lexikon für Psychologie und Pädagogik. 2022. URL: https://lexikon.stangl.eu/12982/summative-evaluation. [Letzter Aufruf: 18.03.22]
 
 <sup>2</sup> vgl. URL: https://www.scribbr.de/methodik/mixed-methods/. [Letzter Aufruf: 18.03.22]
