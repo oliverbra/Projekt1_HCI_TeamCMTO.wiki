@@ -59,9 +59,11 @@ Nach der Entwicklung eines Evaluation-Konzeptes auf Basis der Literatur, haben w
 * Nutzertests (Aufstellen von Hypothesen zur VP)
 * Smoke Test (Besteht Bedarf an der Idee?)
 
-## [Schlussfolgerungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Schlussfolgerungen)
+### [Schlussfolgerungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Schlussfolgerungen)
 
 ### [Ausblick](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ausblick)
+
+### Reflexion ToDo
 ***
 
 Quellen
