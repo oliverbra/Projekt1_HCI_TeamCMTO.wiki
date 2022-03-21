@@ -33,7 +33,7 @@ Die folgenden Seiten behandeln die Planung, Durchführung und Auswertung der Kun
 * [Vorgehen User Research](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Vorgehen-bei-der-User-Research)
 * [Umfrage](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Umfrage---Fragebogendesign-und-Ergebnisse)
 * [Interviews](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Interviews)
-* [Auswertung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Auswertung---Umfrage-und-Interviews)
+* [Auswertung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Auswertung---Umfrage-und-Interviews) - besteht aus Auswertung zu Umfrage und Interviews
 
 5. Die VP anhand der Ergebnisse neu bewerten und definieren
 > Die Erkenntnisse der User Research müssen nun auf unsere initialen Annahmen zu den Kundensegmenten, deren Problemen und den darauf basierten Personas angwandt werden. Daraus ergibt sich, dass diverse neue Erkenntnisse in die bestehenden Segmente und Personas eingearbeitet wurden, aber auch bisherige Annahmen entfernt wurden, da sie nicht bestätigt werden konnten. Andere Annahmen konnten wiederum bestätigt werden und zeigen, dass die initiallen Überlegungen zu dem Konzept und den MVP korrekt waren.
