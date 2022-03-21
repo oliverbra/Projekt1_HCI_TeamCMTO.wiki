@@ -1,16 +1,31 @@
 *  Unsere VP aus dem Projekt I definiert
+Während wir in Projekt I die [Value Proposition](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Gesch%C3%A4ftsmodell) bereits grob formuliert haben, wurde uns durch die Auseinandersetzung mit der Literatur von Jamie Levy klar, dass die bisherige Definition nicht ausreichend war. Dementsprechend haben wir als Einstieg in Projekt 3 eine Redefinition unserer Value Proposition vorgenommen. 
 
-1. Primäre Kundensegmente definieren.
-*  Customer segment speziell für den MVP definiert und darauf aufbauend Persona gestaltet
-    * Notiz zu den Personen mit Wissen: Es gibt zwar den Experten als extra in der App so nicht, dennoch sind diese Personen von Relevanz damit das Konzept funktioniert
+Zu Beginn der Redefinition haben wir unsere primären Kundensegmente definiert. Für jedes dieser Segmente wurden anschließend deren größte Probleme identifiziert. Anhand dieser Erkenntnisse haben wir Personas erstellt, mit denen wir die Bedürfnisse unserer Nutzenden abbilden konnten. Durch Befragungen mit Nutzenden, die zu den erstellten Personas passen, haben wir die Annahmen zu den größten Problemen unserer Kundensegmente bestätigt oder widerlegt. Zum Abschluss wurde die initiale Value Proposition durch die gewonnenen Erkenntnisse neu bewertet und verfeinert.
 
-2. Das größte Problem dieser Kundensegmente identifizieren.
-* Problem Statement verfasst (Hier auf den Unterschied zu Projekt I eingehen)
+1. Primäre Kundensegmente definieren
+Die von uns definierten Customer Segements basieren speziell auf den MVP aus Projekt II. Insgesamt ergaben sich dadurch drei verschiedene Segmente. Das sind:
+> Einzelpersonen mit Interesse und / oder Platz für Pflanzen und / oder Interesse an Umwelt
+>> Sie sind zwischen 20 und 70 Jahren alt, leben in der Stadt, der Vorstadt oder auf dem Land, besitzen einen Garten, Balkon oder Terrasse, auf der sie Pflanzen anbauen und haben ein generelles Interesse am Gärtnern. Ihr Fähigkeiten in dem Bereich reichen von Anfänger bis Fortgeschrittene. Ihr Bedürfnisse sind, dass sie nur Pflanzen anpflanzen, die zu ihren GS passen um diese gesund zu halten und ihre nahe Umwelt zu fördern.  Zudem möchten sie sich im Umgang und mit der Pflege ihrerer Pflanzen weiterbilden und sich mit anderen über diese Ausstauschen. Diese Bedürfnisse entstehen vorallem daraus, das dem Kundensegment allgemein nötiges Wissen zum Umgang mit ihren Pflanzen fehlt. Je nach ihrer Situation haben sie nicht die Möglichkeit sich auszutauschen oder Inspiration für ihren GS zu sammeln. Zudem bietet die Betrachtung anderer Gärten und Balkonen nur eine oberflächliche Inspiration, die nicht einfach angewandt werden kann, da wichtige Informationen, wie Art der Pflanzen und deren Bedürfnisse oft unbekannt sind.
 
-3. Erstellen von Persona basierend auf den vorherigen Annahmen.
+> Communitys / Gruppen mit Interesse und Platz für Pflanzen und /oder Umweltfreundlichkeit
+>> Hierbei handelt es sich um Gruppen von Personen, die zwischen 20 und 70 Jahren alt sind, in der Stadt, Vorstadt oder auf dem Land leben, einen Garten, Balkon oder Terrasse besitzen, auf der sie Pflanzen anbauen und ein generelles Interesse am Gärtnern besitzen. Ihre Fähigkeiten reichen ebenfalls von Anfänger bis Fortgeschritten. Im Gegensatz zu den Einzelpersonen, haben Communities und Gruppen andere Bedürfnisse und Pain Points. Ihnen geht es vorallem um den Austausch untereinander und darum neue Mitglieder in ihrer Gruppe begrüßen zu können. Dabei fehlt ihnen aber ein Medium zum Austausch und der Zugang zu potentiellen Mitgliedern. Neben dem Austausch ist ihnen aber auch die Gesundheit ihrer Pflanzen und Wissen dazu wichtig.
+
+>Einzelpersonen mit Wissen über Pflanzen und naturnahes Gärtnern
+>> Wie die Einzelpersonen mit Interesse sind Einzelpersonen mit Wissen zwischen 20 und 70 Jahren alt, leben in der Stadt, der Vorstadt oder auf dem Land, besitzen einen Garten, Balkon oder Terrasse, auf der sie Pflanzen anbauen. Dafür sind sie Hobbygärtner mit reicher Erfahrung oder Experten auf dem Gebiet der Pflanzen und des naturnahen Gärtnerns. Neben den Gärtnern ist ihnen aber auch die Förderung der Umwelt und deren Schutz wichtig. Ihre Bedürfnisse sind es mit anderen in Austausch treten zu können um ihnen ihr Wissen mitzuteilen oder Hilfe anzubieten. Dafür benötigen sie Zugang zu Personen, die Unterstützung benötigen. Zudem möchten sie wissen, ob ihre Tipps angewandt und korrekt umgesetzt werden. 
+
+Bei all den Kundensegmenten ist zu beachten, dass deren Demografie bewusst grob gehalten wurde, da sich potenziell jede Altersgruppe für das System interessieren kann. Zudem wurden Funktionen, die das Segment der Einzelpersonen mit Wissen über Pflanzen und naturnahes Gärtnern betreffen, im MVP vorerst nicht behandelt. Dennoch sind diese Personen von Relevanz, damit das Konzept funktioniert
+
+2. Das größte Problem dieser Kundensegmente identifizieren
+> Nachdem wir unsere Kundensegmente festgelegt hatten, haben wir aus ihren Needs & Pain Points die größten Probleme herausgefiltert. Dazu haben wir zunächst die Probleme mit den meisten Schnittmengen zwischen den Nutzergruppen ausgewählt und anschließend diese in eine einzelne prägnante Problemstellung umzuformulieren: die größten Probleme dieser Segmente sind die begrenzte Informationsmenge, die sie zu anderen, realen GS erhalten können, dass die Inspiration von GS, die auf Social Medie geteilt werden, oft nicht verwertet werden kann, da diese gestellt und künstlich wirken und, dass ein allgemeines Unwissen zu der umweltgerechten Bepflanzung besteht. Zudem sind im Bereich des Gärtnerns Erfolge nur langsam sichtbar, dafür Rückschläge umso schneller. Anhand dieser Probleme formulierten wir folgendes Problem Statement: 
+>> "Personen, die sich für Pflanzen interessieren oder mit Pflanzen die Umwelt fördern möchten, haben nur einen begrenzten Zugang zu GS von anderen Hobbygärtner*innen, um sich in ihrem Wissen weiterzubilden, auszutauschen oder Inspiration für den eigenen, heimischen GS  zu sammeln und individuelle Probleme in diesem zu lösen. Zudem können Wissenslücken zu einer umweltgerechten Begrünung mehr Schaden anrichten als Nutzen, indem lokale Beschaffenheiten von Flora und Faune unwissend missachtet werden und die Bepflanzung der Umwelt eher zulasten fällt, als diese zu fördern.. Hinzu kommt, der begrenzte Zugang zu Experten:innen und anderen Hobbygärtner:innen, welche eine Wissenserweiterung, Austausch und Inspiration durch das Darstellen ihrer Gärten bieten. Dadurch kann die Motivation fehlen, ein Bepflanzungsprojekt zu beginnen, oder weiterzuführen, falls Fehlschläge durch gemachte Fehler den erzielten Fortschritt zunichtemachen."
+
+Im Gegensatz zu dem [Nutzungsproblem](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-1---Vision-&-Konzept#nutzungsproblem-) aus Projekt I bezieht sich dieses Problem Statement viel mehr auf Nutzende, die in ihren GS Hobbies nachgehen oder arbeiten. In Projekt I stand der Fokus mehr auf der Umwelt. Im Rahmen der UX Strategy ist es aber wichtig den Fokus auf die Nutzenden zu richten um ein System zu entwicklen, dass ihren Bedürfnissen gerecht wird und so zu einem Erfolg werden kann.
+
+3. Erstellen von Persona basierend auf den vorherigen Annahmen
 * [Persona](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Persona)
 
-4. Kundenbefragung durchführen, um die Annahmen und das größte Problem zu bestätigen oder widerlegen.
+4. Kundenbefragung durchführen, um die Annahmen und das größte Problem zu bestätigen oder widerlegen
 * User Research mit Personen, die in die Persona fitten, um die VP neu zu definieren
     * Hier Schwierigkeiten, weil im Buch empfohlen wird raus zu gehen und die Leute anzusprechen. Das ist in der 4. Welle aber aktuell etwas schwieriger
         * Vorgehen: Orte überlegt, wo wir die Personen finden
@@ -19,6 +34,6 @@
 * [Interviews](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Interviews)
 * [Auswertung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Auswertung---Umfrage-und-Interviews)
 
-5. Die VP anhand der Ergebnisse neu bewerten und definieren. 
+5. Die VP anhand der Ergebnisse neu bewerten und definieren
 * [Anpassungen auf Basis der User Research Ergebnissen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anpassungen-auf-Basis-der-User-Research-Ergebnissen)
 * Dafür die Schritte 1 - 3 nochmal durchgehen
