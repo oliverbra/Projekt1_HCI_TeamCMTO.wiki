@@ -186,5 +186,5 @@ Insgesamt sind 14 Personen überzeugt davon, dass das Konzept der App durch die 
 
 
 
-### Weiteres Auswertungsverfahren
+## Weiteres Auswertungsverfahren
 Um einen tieferen Einblick in die Kundensegmente zu erlangen, haben wir die in Antworten in einzelnen Altersgruppen betrachtet. Diese Ergebnisse werden in der Überarbeitung der Kundensegmente mit eingebracht.
