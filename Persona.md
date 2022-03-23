@@ -31,5 +31,9 @@ Martin ist ein 34-jähriger Physiker. Mit Frau und Kind wohnt er in einer Wohnun
 
 [BILD]
 
-### 
+## Personen, denen die Umwelt besonders am Herzen liegen
+### Junge Person, die die Umwelt im urbanen Raum fördern möchte
+Friede ist 24 Jahre alt, ernährt sich seit langem vegan und engagiert sich für Menschen, die auf der Straße leben müssen. Aufgrund ihres Engagements ist sie viel draußen unterwegs und hat erkannt, wie grau die Straßen von Köln sein können. Deswegen zieht sie nachts mit Freunden um die Straßen und bepflanzt leer stehende Beete mit robusten Pflanzen. In ihrer Jackentasche hat sie immer eine Mischung lokaler Pflanzensamen dabei, die sie heimlich ausstreut. Sie sieht sich als Guerilla Gardener mit dem Motto: "Samenbomben, statt Molotows". Um die Stadt grüner zu machen, möchte sie wissen, wo leere Beete zu finden sind. Außerdem ist sie immer für Pflanzen- und Samenspenden offen.
+
+[BILD]
 
