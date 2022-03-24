@@ -53,3 +53,21 @@
 
 ***
 # [Projekt 3](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-3---Forschung,-Evaluation,-Assessment,-Verwertung)
+
+[Evaluationskonzept](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Evaluationskonzept)
+
+[Definition der Value Proposition](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Defining-the-Initial-Value-Proposition)
+
+[Personas](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Persona)
+
+[User Research](...)
+
+[Wettbewerbsanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Analyzing-the-competition)
+
+[Storyboards](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Storyboarding-Value-Innovation)
+
+[Schlussfolgerungen & Priorisierung der Maßnahmen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Schlussfolgerungen)
+
+[Ausblick](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ausblick)
+
+[Reflektion](...)
