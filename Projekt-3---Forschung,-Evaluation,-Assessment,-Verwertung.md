@@ -55,7 +55,7 @@ Nach der Entwicklung eines Evaluation-Konzeptes auf Basis der Literatur, haben w
 
 # Ergebnis der Evaluation
 
-### [Schlussfolgerungen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Schlussfolgerungen)
+### [Schlussfolgerungen und Priorisierung der Maßnahmen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Schlussfolgerungen)
 
 ### [Ausblick](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ausblick)
 
