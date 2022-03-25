@@ -41,3 +41,6 @@ Die folgenden Seiten behandeln die Planung, Durchführung und Auswertung der Kun
 Alle Anpassungen in den Schritten 1 bis 3, die auf Basis der User Research vorgenommen wurden, können [hier](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anpassungen-auf-Basis-der-User-Research-Ergebnissen) gefunden werden. Aus dieser Überarbeitung ergibt sich unsere finale Value Proposition, an der sich der weitere Verlauf und eine mögliche Fortführung des Projekts orientiert.
 
 ## Value Proposition
+Die schlussendliche Value Proposition bezieht sich auf Probleme, die alle Cusomer Segments betreffen; mangelnde Inspiration zur Gestaltung des eigenen individuellen GS, fehlendes Wissen bei der Anplfanzung und Pflege von Pflanzen und die fehlende Möglichkeit das eigene Wissen weiterzugeben, um somit einen Beitrag zur Förderung der Umwelt zuleisten. Durch die vorgenommen Forschung und Befragung potentieller Nutzenden konnten diese Probleme als valide identifziert werden und die Erkenntniss erlangt werden, dass deren Lösung der Zielgruppe Freude und Erleichterung bringt. Mit dem Fokus auf diese Probleme kann GrowUp zu einem erfolgreichen System werden. 
+
+> GrowUp hilft Hobbygärtner*innen bei der Suche von Inspiration und Problemlösungen für den eigenen, individuellen Grow Space durch das Zusammenbringen von Grow Spaces innerhalb einer Community.
