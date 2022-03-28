@@ -74,13 +74,19 @@ Alle Personen, die die Umfrage geöffnet und begonnen haben, konnten die Anforde
 
 Der Großteil der Befragten besitzen einen Garten (53,85%) und / oder gärtnern in einem Schrebergarten (51,28%). Lediglich drei Personen haben angegeben, Pflanzen auf dem Balkon zu haben und nur zwei Personen auf einer Terasse. Zwei Personen haben angegeben auch Beete in der Stadt zu bepflanzen und betreiben somit Urban Gardening.
 
+![Frage 1.1](img/frage_1_1.png)
+
 _**1.2 Worauf achten Sie bei der Gestaltung ihres Gartens, Balkons oder ihrer Terrasse etc. ? (Mehrfachauswahl + eigene Angabe)**_
 
 Bei der Gestaltung der Garten, Balkone und Terrassen achten alle Befragten auf Insektenfreundlichkeit. 35 Personen (89,7%) achten ebenfalls darauf, dass ihr Grow Space möglichst naturnah gestaltet ist. Dabei spielen für 17 Personen (43,59%) auch Ästhetik und Dekoration eine relevante Rolle. Sieben Personen gestalten ihren Grow Space so, dass der Ernteertrag möglichst hoch ist.
 
+![Frage 1.2](img/frage_1_2.png)
+
 _**1.3 Wie lange gärtnern Sie schon oder interessieren sich für Pflanzen? (Einfachauswahl)**_
 
 Keiner der Befragten Personen gab an weniger, als ein Jahr zu gärtnern. Der Großteil der Personen (48,7%) gärtnert bereits seit 10 Jahren oder mehr. Daher können wir davon ausgehen, dass es sich bei den Befragten um eher erfahrenere Hobbygärtner*innen handeln, die bereits ein Grundverständnis für die Tätigkeiten aufweisen können. Dies spiegelt sich auch in dem Abschnitt _Wissen & Kenntnisse_ wider (Verweis).
+
+![Frage 1.3](img/frage_1_3.png)
 
 _**1.4 Beschäftigen Sie sich beruflich mit Pflanzen? (Einfachauswahl)**_
 
@@ -92,16 +98,22 @@ _**2.1 Welche Aktivitäten unternehmen Sie beim Gärtnern? (Mehrfachauswahl + ei
 
 Um in diesem Abschnitt auf die Probleme einzuleiten, wurde gefragt welche Aktivitäten beim Gärtnern bzw. im Grow Space unternommen werden. Eigentlich alle Befragten führen im Grow Space vor allem klassische Aktivitäten wie Gärtnern, Jäten, Anpflanzen etc. durch. Doch auch das Fotografieren von bspw. Pflanzen wird von 22 Personen (56,4%) gemacht. Dies ist für den User Case der App relevant, weil der Grow Space und Probleme vor allem durch Fotografien realistisch dargestellt werden sollen. Unter der Kategorie Sonstiges (35,9%) befinden sich Aktivitäten wie Mulchen oder das Vermehren von Pflanzen. Interessant ist, dass lediglich 11 Personen (28,2%) gezielt Schädlinge an Pflanzen bekämpfen bzw. entfernen. 
 
+![Frage 2.1](img/frage_2_1.png)
+
 _**2.2 Welche Probleme treten dabei für Sie auf? (Freitextantwort)**_
 
 Neben den Schädlingen (23,1%), stellen vor allem mangelndes Wissen über Pflanzen (15,4%) und mangelnde Inspiration, Unkraut und das Wetter, mit jeweils fünf Nennungen (12,8%), Probleme dar. Ein vom Wissensstand unabhängiges Problem sind Regeln in den Vereinen und Gruppen; Grund dafür sind wahrscheinlich die hohe Anzahl an Schrebergärtenbesitzern in der Umfrage. Dieses Problem liegt jedoch außerhalb unseres Scopes, da es nicht direkt mit der Pflanzenpflege zu tun hat. Mangelndes Pflanzenwissen ist mit 15,4% das zweithöchste Problem. Dies stärkt den Use Case von Grow Up, da Wissen durchaus benötigt wird. Probleme wie Unkraut oder Krankheiten sind ebenfalls relevant und lassen sich durch unseren Use Case besser lösen, wir treffen damit die Probleme der Zielgruppe. 
 In Frage 2.1 war Schädlingsbekämpfung die am wenigstens ausgeführte Aktivität. Dabei stellen Schädlinge, mit neun Nennungen, eines der größten Probleme beim Gärtnern dar. An diesem Punkt stellt sich die Frage, warum einige der Befragten Schädlinge als größtes Problem an sehen, aber nichts dagegen tun. Auf dieses Thema wird in dem Interview mit Renate (*Verlinkung*) genauer eingegangen.
+
+![Frage 2.1](img/frage_2_2.png)
 
 _**2.3 Wo finden Sie Lösungen für auftretende Probleme? (Mehrfachauswahl + eigene Angabe)**_
 
 Es zeigt sich, dass die Recherche im Internet, mit 38 Nennungen, ein beliebtes Werkzeug darstellt, um Lösungen zu Problemen zu finden. Ebenso der Austausch mit Bekannten & Freunden mit 31 Nennungen (79,5%). 
 
 Die Anzahl von 8 Personen, die den Fachhandel aufsuchen ist ebenfalls interessant und zeigt, dass eigene Recherchen und Nachfragen bei Bekannten vertrauenswürdiger für die Befragten sein könnten als der Fachhandel. Dies könnte auf ein Misstrauen der Befragten gegenüber dem Fachhandel hindeuten. In Bezug auf diesen Aspekt lieferten die Interview tiefere Erkenntnisse (*Verlinkung*). Der Community Aspekt von Grow Up könnte gerade hier die Stärke entfalten, indem eine Plattform geschaffen wird, auf der Experten zu finden sind. Apps werden von nur einer Person genutzt; es lässt sich jedoch nicht ausmachen, warum Apps nicht genutzt werden. Durch Frage 8.2 (*Verweis*) lässt sich aber die Hypothese aufstellen, dass ein Teil der Befragten, Apps generell für unnötig erachten, während andere grundsätzlich offen für die Nutzung wären. 
+
+![Frage 2.1](img/frage_2_3.png)
 
 
 ### Kenntnisse & Wissensstand: 
@@ -111,14 +123,19 @@ _**3.1 Wie ausgereift würden Sie Ihr Wissen über Pflanzen einschätzen? (Skala
 
 Bei den Kenntnissen zu Pflanzen schätzen die Gärtner*innen mit bis zu sechs Jahren Erfahrung ihren Wissensstand im Durchschnitt mit 4,7 ein. Gärtner*innen, die mehr als sechs Jahren Erfahrung haben, mit 6,9. Insgesamt beträgt der Durchschnitt zum Pflanzenwissen 5,8. 
 
+![Frage 3.1](img/frage_3_1.png)
+
 _**3.2 Wie ausgereift würden Sie Ihr Wissen über das Gärtnern einschätzen? (Skala 1 - 10)**_
 
 Bei den Kenntnissen zur Gartenarbeit schätzen die Gärtner*innen mit bis zu sechs Jahren Erfahrung ihren Wissensstand im Durchschnitt als 4,8 ein. Gärtner*innen mit mehr als sechs Jahren Erfahrung als 7,3. Insgesamt beträgt der Durchschnitt zu Kenntnissen im Bereich der Gartenarbeit 6,0. Hierbei kann bereits erkannt werden, dass die Kenntnisse zur allgemeinen Arbeit im Garten höher sind als die Kenntnisse zu verschiedenen Pflanzen. 
+
+![Frage 3.2](img/frage_3_2.png)
 
 _**3.3 Wie ausgereift würden Sie Ihr Wissen über die naturnahe Gestaltung von Gärten, Balkonen, Terrassen etc. einschätzen? (Skala 1 - 10)**_
 
 Bei den Kenntnissen zur naturnahen Gestaltung, dem Fokus unseres Systems, schätzen die Gärtner*innen mit bis zu sechs Jahren Erfahrung ihren Wissensstand im Durchschnitt als 5,4 ein. Gärtner*innen mit mehr als sechs Jahren Erfahrung als 7,3. Insgesamt beträgt der durchschnittliche Wissensstand zu Kenntnissen der naturnahen Gestaltung 6,3. Der geringere Unterschied im Wissensstand zwischen weniger erfahrerenen und erfahreneren Gärterner*innen zeigt uns, dass die Kenntnisse zur naturnahen Gartengestaltung einfacher und schneller erlernbar sind, als Kenntnisse zu Pflanzen und zum richtigen Umgang mit Grünflächen. Dies deckt sich mit der Aussage des NABU-Vorstands aus Projekt I (*Verweis*), dass bereits kleine Maßnahmen eine große Wirkung erzielen können. Durch die unterschiedlichen Wissenstände erfüllt sich auch die Annahme, dass erfahrene Mitglieder der Community den unerfahrerenen Mitgliedern neues Wissen beibringen können.
 
+![Frage 3.3](img/frage_3_3.png)
 
 ### Naturnahe Gestaltung:
 
@@ -127,12 +144,17 @@ _**4.1 Was macht naturnahe Gestaltung für Sie aus? (Freitextantwort)**_
 31 Personen (79%) verbinden naturnahe Gestaltung vor allem mit Insekten- und Tieffreundlichkeit. Das ist ein relevanter Aspekt für das Konzept von Grow Up, da sich unsere Vision auf Tier- und Insektenschutz fokussiert und der initiale Grundgedanke der App ist. Insekten- und Tierfreundlichkeit wird durch Vielfalt (28%) , Natürlichkeit (28%) und Nistmöglichkeiten (18%) präzisiert. Dabei stehen Vielfalt und Natürlichkeit im engen Zusammenhang zueinander. Insgesamt 16 Personen (41%) ist bewusst, dass Naturnähe im Garten durch einheimische Pflanzen erreicht wird. Mit jeweils 3 Nennungen wurden Aspekte wie Totholz (8%) und wilde Ecken (8%) genannt. Aus dieser Frage konnte ein schönes Zitat identifiziert werden, welches das Grundverständnis naturnaher Gestaltung auf den Punkt bringt: 
 „’Mit der Natur gärtnern’ statt gegen sie.“
 
+![Frage 4.1](img/frage_4_1.png)
+
 Da Frage 4.3 ergänzend zu der Frage 4.1 wirkt, wurden diese in der Auswertung zusammengefasst. Daraus haben sich weitere Erkenntnisse gebildet:  87-92% der Befragten verbinden naturnahe Gestaltung mit Lebensraum für Tiere, einheimischen Pflanzen, Totholz und Kompost. Ihnen ist bewusst, dass auch eher unansehnliche Elemente wie Totholz oder Kompost wichtig sind, um den Tieren Schutz zu geben und den Garten natürlicher zu gestalten. Aus den Antworten kann man schließen, dass ein Grundverständnis für die Bedeutung von naturnaher Gestaltung bei den Befragten gegegeben ist. Dennoch ist aus den offenen Antworten aus Frage 4.1 zu erkennen, dass diese "unschönen" Ecken erstmal weniger im Fokus stehen, als der Begriff Insekten und Tierfreundlichkeit. Allerdings ist anzumerken, dass Insekten- und Tierfreundlichkeit alle Punkte integriert und quasi als übergeordneter Aspekt anzusehen ist.
 
 _**4.2 Wie sehr achten Sie auf naturnahe Gestaltung? (Skala 1 - 10)**_
 
 Wie bereits aus den Antworten der vorherigen Frage zu erkennen, wird auch hier deutlich, dass den Befragten naturnahe Gestaltung ein Begriff ist und dass sie beim Gärtnern darauf achten. 87% der befragten Personen achten mäßig bis sehr stark auf naturnahe Gestaltung. Bei einer Skala von 0 bis 10 liegen die meisten Einschätzungen im oberen Bereich zwischen den Werten 7 und 10. 
 Da bereits der Wissenstand zur naturnahen Gestaltung bekannt ist, ist es Interessant zu sehen inwiefern sich dieser mit der Einschätzung der Wichtigkeit der naturnahen Gestaltung für die Gärtner*innen deckt. Diese Wichtigkeit schätzen die Gärtner*innen mit bis zu sechs Jahren Erfahrung im Durchschnitt als 7,4 ein. Gärtner*innen mit mehr als sechs Jahren Erfahrung als 8,50. Insgesamt beträgt der Durchschnitt 7,9. Dadurch wird bereits ersichtlich, dass sowohl die weniger erfahrenen, als auch die erfahrenen Gärtner*innen die Wichtigkeit der naturnahen Gestaltung höher Einschätzen als ihren Wissensstand. Das zeigt uns, das ein Bedarf bei der Weiterbildung in diesem Bereich besteht.
+
+![Frage 4.2](img/frage_4_2.png)
+
 
 _**4.3 Welche Begriffe bringen Sie in Verbindung mit naturnaher Gestaltung? (Mehrfachauswahl + eigene Angabe)**_
 
@@ -148,13 +170,19 @@ _**5.2 Wo tauschen Sie sich mit diesen Leuten aus? (Mehrfachauswahl + eigene Ang
 
 Die meisten Personen (69,2%) tauschen sich am liebsten persönlich mit Freunden & Familie aus. Darauf folgt der Austausch über soziale Medien mit 23 Nennungen (59%) und der Austausch im Verein mit 20 Nennungen (31,3%). Das lässt darauf schließen, dass der persönliche Austausch einen großen Mehrwert zugesprochen wird.
 
+![Frage 5.2](img/frage_5_2.png)
+
 _**5.3 Worüber tauschen Sie sich aus? (Mehrfachauswahl + eigene Angabe)**_
 
 Die drei am meisten besprochenen Themen zum Austausch sind die Pflanzenpflege (84,6%), Pflanzenarten (79,5%), Umwelt (69,2%) und Ernte (61,5%) sowie Pflanzenzucht (61,5%). Weniger, aber dennoch häufig werden Themen, wie Düngemittel (30,8%), das Wetter  (38,5%)und verschiedenen Gartenutensilien (46,2%) besprochen. 
 
+![Frage 5.3](img/frage_5_3.png)
+
 _**5.4 Wie wichtig ist Ihnen der Austausch über Pflanzen und ihre Pflege mit anderen Hobbygärtner*innen? (Skala 1 - 10)**_
 
 Auf einer Skala von 1 (Weniger wichtig) bis 10 (Sehr wichtig), liegt die Relevanz des Austausches für zwei Personen bei einer 10 und für acht Personen bei einer 9. Die 1 wurde von niemanden angegeben. Mit einem Gesamtdurchschnitt von 6,4 liegt die Relevanz des Austausches im oberen Bereich.  
+
+![Frage 5.4](img/frage_5_4.png)
 
 
 ### Inspiration:
@@ -166,6 +194,8 @@ Um Inspiration zu sammeln, gaben 38 Personen an, auch mal in andere Grow Spaces 
 _**6.2 Suchen Sie ab und an nach Inspiration für Ihren Garten, Balkon etc.? Wenn ja, wo finden Sie diese? (Mehrfachauswahl + eigene Angabe)**_
 
 Des Weiteren finden die befragten Personen Inspiration vor allem über die sozialen Medien (74,4%). Drauf folgt die Internetrecherche (71,8%) und der Austausch mit Freunden & Bekannten (69,3%). Auch das Suchen von Inspiration in verschiedener Literatur (69,2%) ist begehrt. 
+
+![Frage 6.2](img/frage_6_2.png)
 
 
 `Vereine:` (Streichen)
@@ -180,10 +210,13 @@ _**8.2 Stellen Sie sich eine App vor, mit der Sie sich mit anderen Personen übe
 
 Die Idee von Grow up findet bei 13 Personen Zuspruch (33,3%). Diese sind jedoch unter anderem auch der Meinung, ein analoger Austausch wäre interessanter. Es wird zudem erwähnt, dass Facebook an Relevanz verliert, da die jüngere Generation in diesem sozialen Netzwerk vertreten ist. Demnach lässt sich auf das Bedürfnis nach einer Plattform schließen, die alle Generationen vereint. Sechs Personen sind nicht an dem Konzept von Grow Up interessiert (15,3%) und 11 Personen haben eine negative Meinung dazu geäußert (28,2%). Darunter waren Aussagen, wie ein Austausch könne über soziale Medien erfolgen und würde hierfür nicht eine extra App benötigen. Die meisten Beteiligten der Umfrage ziehen einen persönlichen Austausch vor. Die Meinungen sind also gespalten.
 
+![Frage 8.2](img/frage_8_2.png)
+
 _**8.3 Stellen Sie sich jetzt vor, der Fokus der App liegt dabei auf der naturnahen Gestaltung. Würde sich Ihre Meinung zu der App ändern? (Freitextantwort)**_
 
 Insgesamt sind 14 Personen überzeugt davon, dass das Konzept der App durch die Verbundenheit mit der naturnahen Gestaltung gestärkt werden würde. Es würde unserer Verantwortung gegenüber der Umwelt steigern. Durch diesen Aspekt interessieren sich nun 11 Personen für die App; dabei sind sieben Personen, die vorher negativ gegenüber dem Konzept gestellt waren.
 
+![Frage 8.3](img/frage_8_3.png)
 
 
 ## Weiteres Auswertungsverfahren
