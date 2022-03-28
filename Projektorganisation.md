@@ -4,4 +4,7 @@ Wie in den Semestern zuvor haben wir uns dafür auf einem Miro-Board organisiert
 
 Neben dem Weekly zu dem Projekt III haben wir uns dazu entschieden zwei Weekly's durchzuführen, um die Arbeit am Projekt und am Vertiefungsworkshop "Entrepreneurship" zu differenzieren.
 
+![Kanban Board](img/kanban.png)
+
+
 
