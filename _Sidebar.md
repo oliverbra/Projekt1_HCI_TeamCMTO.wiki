@@ -60,7 +60,7 @@
 
 [Personas](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Persona)
 
-[User Research](...)
+[User Research](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/User-Research)
 
 [Wettbewerbsanalyse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Analyzing-the-competition)
 
