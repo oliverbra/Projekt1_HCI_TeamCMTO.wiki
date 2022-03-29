@@ -15,9 +15,8 @@ Dafür werden wir uns an den Schritten zur Definition einer VP aus dem Buch orie
 Im Folgenden wird das Evaluationskonzept auf Basis der Zielsetzung und den gegebenen Rahmenbedingungen des Projekts erläutert: 
 
 ### [Evaluationskonzept](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Evaluationskonzept)
+In dem Evaluationskonzept werden unsere Gedanken und Motivationen zu der Zielsetzung und dem Vorgehen erläutert. Zudem wird der aktuelle Prozessstatus des Projektes und somit unser Startpunkt dargestellt. Des Weiteren werden die Forschungsparadigmen und epistemologische Überlegungen diskutiert.
 
-ToDo:
-* epistemologische Überlegungen (empirisch/analytisch)
 
 
 //Dafür brauchen wir Texte
@@ -34,10 +33,12 @@ ToDo:
 Unsere ersten Vorhaben und Leitfragen:
 
 ## Schritt 1: [Defining the Initial Value Proposition (Chapter 3)](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Defining-the-Initial-Value-Proposition)
-Nach der Entwicklung eines Evaluation-Konzeptes auf Basis der Literatur, haben wir mit dem Definieren der VP begonnen.
-* Was hat sich geöndert seit Projekt 1?
-* Wie nehmen Nutzenden die Value Proposition der Anwendung wahr? Ist der MVP so gewählt, dass die Ziele erreicht und Werte vermittelt werden? 
+Nach der Entwicklung eines Evaluationkonzeptes auf Basis der Literatur haben wir mit dem Definieren der VP begonnen. Dabei haben wir uns an dem Vorgehen aus der UX Strategy orientiert. Ergeben haben sich folgende Artefakte: 
+[Personas](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Persona)
 
+[User Research](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/User-Research)
+
+[Definition der Value Proposition - Anpassungen auf Basis der User Research](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anpassungen-auf-Basis-der-User-Research-Ergebnissen)
 Ändern zu nur User reserach
 [Umfrage - Fragebogendesign und Ergebnisse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Umfrage---Fragebogendesign-und-Ergebnisse)
 
