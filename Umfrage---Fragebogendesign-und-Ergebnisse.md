@@ -221,4 +221,4 @@ Insgesamt sind 14 Personen überzeugt davon, dass das Konzept der App durch die 
 
 
 ## Weiteres Auswertungsverfahren
-Um einen tieferen Einblick in die Kundensegmente zu erlangen, haben wir die in Antworten in einzelnen Altersgruppen betrachtet. Diese Ergebnisse werden in der Überarbeitung der Kundensegmente mit eingebracht.
+Um einen tieferen Einblick in die Kundensegmente zu erlangen, haben wir die in Antworten in einzelnen Altersgruppen betrachtet. Diese Ergebnisse werden in der [Überarbeitung der Kundensegmente](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anpassungen-auf-Basis-der-User-Research-Ergebnissen) mit eingebracht.
