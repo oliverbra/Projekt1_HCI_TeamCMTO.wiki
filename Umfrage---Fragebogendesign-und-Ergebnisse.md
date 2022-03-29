@@ -197,8 +197,9 @@ Des Weiteren finden die befragten Personen Inspiration vor allem über die sozia
 
 ![Frage 6.2](img/frage_6_2.png)
 
+### Vereine
 
-`Vereine:` (Streichen)
+Im Verlaufe des Projektes haben wir gemerkt, dass dieser Abschnitt weniger relevant für den MVP ist. Daher wird hier nicht weiter darauf eingegangen. Die Ergebnisse können in dem Dokument zur Auswertung eingesehen werden.
 
 ### Digitale Unterstützung:
 
