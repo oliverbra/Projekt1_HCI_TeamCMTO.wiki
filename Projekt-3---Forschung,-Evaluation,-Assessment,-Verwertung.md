@@ -1,4 +1,4 @@
-Für die Evaluation im Projekt III wurde uns die Literatur _UX Strategy_ von Jamie Levy (QUELLE) an die Hand gegeben. UX Strategy kombiniert Prinzipien des User Experience Designs (UX Design) und der Business Strategy, mit dem Ziel innovative und begehrenswerte Produkte zu entwickeln. Für die Unterstützung dieses Vorgehens wird in dem Buch ein lockeres Framework vorgestellt und ein Toolkit zur Verfügung gestellt. 
+Für die Evaluation im Projekt III wurde uns die Literatur _UX Strategy_ von Jamie Levy [Lev21] an die Hand gegeben. UX Strategy kombiniert Prinzipien des User Experience Designs (UX Design) und der Business Strategy, mit dem Ziel innovative und begehrenswerte Produkte zu entwickeln. Für die Unterstützung dieses Vorgehens wird in dem Buch ein lockeres Framework vorgestellt und ein Toolkit zur Verfügung gestellt. 
 
 Das Framework basiert auf vier Grundsätzen: (ÜBERARBEITEN)
 * _Business Strategy_: Entwicklung und Planung von unternehmerischen Zielen.
@@ -64,4 +64,4 @@ Nach der Entwicklung eines Evaluation-Konzeptes auf Basis der Literatur, haben w
 ### [Projektorganisation](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projektorganisation)
 ***
 
-Quellen
+[Lev21] Jamie Levy: UX Strategy, 2nd ed., O'Reilly Media, 2021.
