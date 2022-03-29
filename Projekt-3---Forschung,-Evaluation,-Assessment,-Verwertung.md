@@ -29,8 +29,6 @@ Nach der Entwicklung eines Evaluationskonzeptes auf Basis der Literatur haben wi
 
 [Definition der Value Proposition - Anpassungen auf Basis der User Research](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anpassungen-auf-Basis-der-User-Research-Ergebnissen) 
 
-[Definition der Value Proposition - Anpassungen auf Basis der User Research](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anpassungen-auf-Basis-der-User-Research-Ergebnissen) 
-
 [Value Proposition](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Defining-the-Initial-Value-Proposition#vp)
 
 ## Schritt 2: [Analyzing the competition](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Analyzing-the-competition)
