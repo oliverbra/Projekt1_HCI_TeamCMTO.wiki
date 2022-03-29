@@ -33,24 +33,17 @@ Nach der Entwicklung eines Evaluationskonzeptes auf Basis der Literatur haben wi
 
 [Value Proposition](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Defining-the-Initial-Value-Proposition#vp)
 
-## Schritt 2: [Analyzing the competition (Nicht so stark eingehen, da dieser Aspekt bereits im Workshop vorkommt)](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Analyzing-the-competition)
-* Erweiterte Marktrecherche zur VP
-* Abgrenzung zur Konkurrenz
-* Aufzeigen des USP
-* Fokus auf aktuelle VP -> Von Insekten zu Pflanzen
+## Schritt 2: [Analyzing the competition](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Analyzing-the-competition)
+Nach der Definition der VP, haben wir uns dem zweiten Schritt zugewandt: Die Konkurrenzanalyse. Da wir im Rahmen des Vertiefungsworkshops bereits eine Marktrecherche durchgeführt haben, haben wir diesen Schritt weniger fokussiert. Im Unterschied zum Vertiefungsworkshop haben wir im Rahmen der UX Strategy die User Experiences der Konkurrenzprodukten _Gardenize_ und _Garden Tags_ in Form von Customer Journey Maps analysiert.
 
 ## Schritt 3: [Storyboarding Value Innovation](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Storyboarding-Value-Innovation)
-* Vergleich Storyboard Beginn Projekt und Storyboard aktuell
-* Was hat sich verändert?
-* Worauf liegt der Fokus?
-* Persona integrieren: Worauf wird mehr Wert gelegt?
-* Wie sieht das Storyboard für unterschiedliche Persona aus?
+In Storyboard sollen die Ergebnisse aus Schritt 1 und Schritt 2 visualisiert werden. Dabei werden die User Journeys verschiedener Persona betrachtet und der Mehrwert ausgearbeitet.
 
 # Ergebnis der Evaluation
 
-### [Schlussfolgerungen und Priorisierung der Maßnahmen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Schlussfolgerungen)
+Auf Basis der drei zuvor durchgeführten Schritte, wurden Maßnahmen für die Steigerung des Mehrwerts des MVP's identifiziert und priorisiert. Daraufhin wurde ein Fazit zu dem Projekt III geschlossen. Des Weiteren reflektieren wir unseren Prozessverlauf, um festzuhalten, was gut und was nicht so gut lief. Abschließend wird ein Einblick in unsere Projektorganisation gegeben. 
 
-### [Ausblick](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ausblick)
+### [Schlussfolgerungen und Priorisierung der Maßnahmen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Schlussfolgerungen)
 
 ### [Fazit](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Fazit)
 
