@@ -9,7 +9,7 @@ Storybord erstellen für eine Werteinnovation (s151)
 * Schritt 3 : Storyboard anlegen
     * Nummerierte Beschriftungen für jede Tafel, Kleinbuchstaben, Linkszentriert,
 
-Die Nutzung von Storyboards kommt aus dem Filmbereich und dient dazu, Szenen-Abläufe visuell und verständlich für alle Team-Mitglieder darzustellen. Diese Methodik wurde im Bereich der User Experience adaptiert. Die Idee und der Ablauf, den die identifizierten Benutzer:innen erfahren, soll deutlich werden und somit den Kontext und die Vorteile des Produkts darstellen (vgl s 149). Insbesondere durch die Visualisierung ist es möglich gezielt Merkmale darzustellen, welche das Produkt für eine Zielgruppe besonders attraktiv machen (vgl s 150). Zudem vereinfacht das Storyboarding Zusammenhänge im Konzept darzustellen und Schlüsselmerkmale deutlich auszuarbeiten (vgl S 151).
+Die Nutzung von Storyboards kommt aus dem Filmbereich und dient dazu, Szenen-Abläufe visuell und verständlich für alle Team-Mitglieder darzustellen. Diese Methodik wurde im Bereich der User Experience adaptiert. Die Idee und der Ablauf, den die identifizierten Benutzer:innen erfahren, soll deutlich werden und somit den Kontext und die Vorteile des Produkts darstellen. Insbesondere durch die Visualisierung ist es möglich gezielt Merkmale darzustellen, welche das Produkt für eine Zielgruppe besonders attraktiv machen. Zudem vereinfacht das Storyboarding Zusammenhänge im Konzept darzustellen und Schlüsselmerkmale deutlich auszuarbeiten. [Lev21]
 Um ein breites Spektrum an User Flows abzubilden, wurden auf Basis der vorherigen Ergebnisse sieben Storyboards erstellt. Diese werden  im Folgenden kurz dargelegt werden.
 
 ### Suche nach Inspiration
