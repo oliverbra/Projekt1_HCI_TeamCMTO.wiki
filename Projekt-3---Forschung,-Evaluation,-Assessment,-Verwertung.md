@@ -1,3 +1,5 @@
+<a name="test"></a>
+
 Für die Evaluation im Projekt III wurde uns die Literatur _UX Strategy_ von Jamie Levy [Lev21] an die Hand gegeben. UX Strategy kombiniert Prinzipien des User Experience Designs (UX Design) und der Business Strategy, mit dem Ziel innovative und begehrenswerte Produkte zu entwickeln. Für die Unterstützung dieses Vorgehens wird in dem Buch ein lockeres Framework vorgestellt und ein Toolkit zur Verfügung gestellt. 
 
 Das Framework basiert auf vier Grundsätzen: (ÜBERARBEITEN)
