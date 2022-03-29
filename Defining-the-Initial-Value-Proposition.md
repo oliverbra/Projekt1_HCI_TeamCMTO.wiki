@@ -30,10 +30,10 @@ Detaillierte Informationen zu den erstellten Personas können [hier](https://git
 > Um die Annahmen zu unseren Kundensegmenten zu bestätigen oder zu widerlegen, ist es notwendig reale potenzielle Nutzende zu unserem Konzept zu Befragen. Nur so können wir auf deren reale Probleme und Bedürfnisse aufmerksam werden. Durch die Befragung können wir ebenso auf neue Sachverhalte aufmerksam werden und die Generierung von Ideen gefördert werden. Für die Kundenbefragung ist es essentiell Personen zu finden, die zu den erstellten Personas passen. Hierbei hat sich für uns die Frage gestellt, wo wir diese Personen finden und wie wir sie ansprechen können. Zum Zeitpunkt der Kundenbefragung war es uns aber aufgrund der damaligen Infektionslage nicht möglich aktiv auf Personen zuzugehen und diese anzusprechen. Deswegen haben wir uns für die Durchführung einer quantitativen Online-Umfrage und von qualitativen Online-Interviews entschieden.
 
 Die folgenden Seiten behandeln die Planung, Durchführung und Auswertung der Kundenbefragung:
-* [Vorgehen User Research](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Vorgehen-bei-der-User-Research)
-* [Umfrage](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Umfrage---Fragebogendesign-und-Ergebnisse)
-* [Interviews](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Interviews)
-* [Auswertung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Auswertung---Umfrage-und-Interviews) - besteht aus Auswertung zu Umfrage und Interviews
+### [Vorgehen User Research](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/User-Research#vorgehen)
+### [Umfrage](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Umfrage---Fragebogendesign-und-Ergebnisse)
+### [Interviews](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Interviews)
+### [Umfassende Auswertung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/User-Research#umfassendeauswertung)
 
 5. Die VP anhand der Ergebnisse neu bewerten und definieren
 > Die Erkenntnisse der User Research müssen nun auf unsere initialen Annahmen zu den Kundensegmenten, deren Problemen und den darauf basierten Personas angwandt werden. Daraus ergibt sich, dass diverse neue Erkenntnisse in die bestehenden Segmente und Personas eingearbeitet wurden, aber auch bisherige Annahmen entfernt wurden, da sie nicht bestätigt werden konnten. Andere Annahmen konnten wiederum bestätigt werden und zeigen, dass die initiallen Überlegungen zu dem Konzept und den MVP korrekt waren.
