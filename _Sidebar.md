@@ -68,8 +68,6 @@
 
 [Schlussfolgerungen & Priorisierung der Maßnahmen](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Schlussfolgerungen)
 
-[Ausblick](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Ausblick)
-
 [Fazit](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Fazit)
 
-[Reflexion](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Reflexion---Projekt-III)
+[Reflexion und Ausblick](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Reflexion---Projekt-III)
