@@ -1,3 +1,5 @@
+[test](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Projekt-3---Forschung,-Evaluation,-Assessment,-Verwertung#test)
+
 In diesem Projekt haben wir zum einen die Value Proposition für unseren MVP definiert und zum anderen eine Wettbewerbsanalyse durchgeführt. Auf Basis der erlangten Erkenntnisse haben wir dann die Funktionalitäten und das Werteversprechen in verschiedenen Storyboard visualisiert, um das gemeinsame Verständnis festzuhalten. Das Ziel, was wir uns dafür gesetzt haben, war eine summative Evaluation des MVP’s. Dafür hatten wir folgende Leitfragen formuliert:
 * Decken die Funktionen des MVP die grundsätzlichen Anforderungen an ein wertiges Produkt?
 * Durch welche Maßnahmen kann der MVP dem Werteversprechen näher gebracht werden?
