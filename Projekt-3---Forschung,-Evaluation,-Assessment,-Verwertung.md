@@ -38,7 +38,14 @@ Nach der Entwicklung eines Evaluation-Konzeptes auf Basis der Literatur, haben w
 * Was hat sich geöndert seit Projekt 1?
 * Wie nehmen Nutzenden die Value Proposition der Anwendung wahr? Ist der MVP so gewählt, dass die Ziele erreicht und Werte vermittelt werden? 
 
+Ändern zu nur User reserach
 [Umfrage - Fragebogendesign und Ergebnisse](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Umfrage---Fragebogendesign-und-Ergebnisse)
+
+[Definition der Value Proposition - Anpassungen auf Basis der User Research](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anpassungen-auf-Basis-der-User-Research-Ergebnissen)
+
+[Personas](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Persona)
+
+Value Proposition
 
 ## Schritt 2: [Analyzing the competition (Nicht so stark eingehen, da dieser Aspekt bereits im Workshop vorkommt)](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Analyzing-the-competition)
 * Erweiterte Marktrecherche zur VP
