@@ -1,5 +1,5 @@
 
-# Fragebogendesign
+## Fragebogendesign
 Mit der Umfrage verfolgen wir das Ziel, die Annahmen zu überprüfen, welche wir in Form von Personas aufgestellt haben (LINK). Dafür soll ein Einblick in das Hobby „Gärtnern“ erlangt werden. Es wird untersucht, welche Probleme auftreten und wie sich die Zielgruppe in Bezug auf gegenseitigen Austausch und Inspiration verhalten. Des Weiteren werden Meinungen zu der konzeptuellen Idee von Grow Up eingeholt, um das Verlangen nach dieser messen zu können. 
 
 ### Untersuchungsdesign
