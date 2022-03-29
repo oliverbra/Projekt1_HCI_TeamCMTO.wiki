@@ -72,4 +72,4 @@
 
 [Fazit](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Fazit)
 
-[Reflexion](...)
+[Reflexion](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Reflexion---Projekt-III)
