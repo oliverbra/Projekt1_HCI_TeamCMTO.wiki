@@ -6,7 +6,8 @@ Um Daten zu dem Verhalten der Zielgruppe und deren Problemen zu erhalten, führe
 Die quantitativen Daten sollen durch qualitative Daten ergänzt werden. Dazu möchten wir spezifisch Insights zu unserem Projekt und zu den Motivationen zu den Themen Gardening und Umweltfreundlichkeit der Befragten erlangen. Der Fokus liegt hierbei auf den Begründungen zu einem Verhalten, beziehungsweise zu herrschenden Zuständen. Während die Umfrage keinen Platz für offene Fragen bietet, stellt ein Interview hierfür einen geeigneten Ort dar. Sie sollen uns dabei unterstützen, ein tiefes Verständnis über die Bedürfnisse und Pain Points der Befragten zu entwickeln.  Wie auch bei der Online-Umfrage sollen die Befragten mit den entwickelten Personas großteils übereinstimmen, um auf unser Projekt zutreffende Ergebnisse zu erhalten.
 
 
+### [Umfrage](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Umfrage---Fragebogendesign-und-Ergebnisse)
+### [Interviews](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Interviews)
 
-* [Umfrage](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Umfrage---Fragebogendesign-und-Ergebnisse)
-* [Interviews](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Interviews)
-* [Auswertung](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Auswertung---Umfrage-und-Interviews) - besteht aus Auswertung zu Umfrage und Interviews
+
+# Umfassende Auswertung
