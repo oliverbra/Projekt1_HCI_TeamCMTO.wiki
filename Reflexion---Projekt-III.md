@@ -1,5 +1,7 @@
 Um das Projekt III zu reflektieren, sind wir gemeinsam ein Miro-Template zur Reflektion durchgegangen und haben es befüllt.
 
+![Reflexion](img/relfexion.jpg)
+
 ### Continue - What helped us move forward?
 
 In diesem Semester gab es viele Aspekte, die positiv verliefen und unseren Prozess gestärkt haben.
