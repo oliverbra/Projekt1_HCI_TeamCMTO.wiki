@@ -1,13 +1,3 @@
-Storybord erstellen für eine Werteinnovation (s151)
-* Funktionen in einer Story zusammenfügen, um sie im Kontext zu sehen.
-* Storyboard erstellen Schritt 1: Überschriften erstellen
-    * Beinhaltet nicht nur digitale Interaktion, sondern auch Offline Erfahrungen
-* Schritt 2: sammeln und erstellen des Bildmaterials
-    * Das Verfahren mit dem das Storyboard erstellt wird, sollte für jedes Teammitglied möglich sein, damit das Storyboard schnell und einfach zusammengestellt werden kann
-    * Benötigt keinen Individuellen und tollen Details, Bilder von Google Images reichen da völlig aus
-    * Keine Benutzeroberfläche, sondern einzelnen Komponenten sollen hier im Mittelpunkt stehen
-* Schritt 3 : Storyboard anlegen
-    * Nummerierte Beschriftungen für jede Tafel, Kleinbuchstaben, Linkszentriert,
 
 Die Nutzung von Storyboards kommt aus dem Filmbereich und dient dazu, Szenen-Abläufe visuell und verständlich für alle Team-Mitglieder darzustellen. Diese Methodik wurde im Bereich der User Experience adaptiert. Die Idee und der Ablauf, den die identifizierten Benutzer:innen erfahren, soll deutlich werden und somit den Kontext und die Vorteile des Produkts darstellen. Insbesondere durch die Visualisierung ist es möglich gezielt Merkmale darzustellen, welche das Produkt für eine Zielgruppe besonders attraktiv machen. Zudem vereinfacht das Storyboarding Zusammenhänge im Konzept darzustellen und Schlüsselmerkmale deutlich auszuarbeiten. [Lev21]
 Um ein breites Spektrum an User Flows abzubilden, wurden auf Basis der vorherigen Ergebnisse sieben Storyboards erstellt. Diese werden  im Folgenden kurz dargelegt werden.
