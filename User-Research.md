@@ -11,3 +11,37 @@ Die quantitativen Daten sollen durch qualitative Daten ergänzt werden. Dazu mö
 
 
 ## Umfassende Auswertung <a name="umfassendeauswertung"></a>
+
+Im Folgenden werden die wichtigsten Ergebnisse aus Umfrage und Interviews zusammengefasst und erläutert.
+
+`Altersstruktur und Erfahrung`
+
+Der Großteil der Befragten unserer Umfrage waren über 40 und gaben an, bereits mehrere Jahre zu gärtnern und somit eine gute Kenntnis mitzubringen. Auffallen war hier, dass wir wenig bis gar keine Teilnehmer unter 30 hatten. Hier muss vor einer finalen Umsetzung des Projektes noch einmal recherchiert werden, ob dies wirklich der Fall ist oder ob sich dies auf eine unzureichende Recherche unsererseits zurückführen lässt.
+
+
+`Art der Grow Spaces`
+
+Bei der User Reserach haben wir uns auf den Großraum Köln beschränkt. In Bezug auf die Art der Grow Spaces, wurde  unsere Annahme bestätigt, dass viele einen eigenen Garten oder auch Schrebergarten wie auch Terrasse, weniger aber einen Balkon besitzen. Diese Annahmen wurden durch die beiden geführten Interviews ebenso bestätigt.
+
+
+`Gestaltung der Grow Spaces`
+
+Durch Umfrage und Interviews ist die Annahme gefestigt worden, dass naturnahes Gärtnern wie auch Insektenfreundlichkeit bereits ein etabliertes Thema ist; welches auch wir als Fokuspunkt von Grow Up sehen. Auch Aspekte wie Dekoration und Ästhetik sind für viele der Teilnehmer von Bedeutung gewesen. Daraus lässt sich schließen, dass beide Aspekte im Grow Space miteinander kombiniert werden und als wichtig erachtet werden.
+
+
+`Grow Spaces mit individuellen Gegebenheiten`
+
+Ein Faktor, der vor allem durch die Interviews deutlich wurde, war, dass verschiedene Grow Spaces unterschiedliche Ansprüche haben, abhängig von Umweltbedingungen wie Bodenbeschaffenheit und Lichtverhältnisse.
+
+
+`Diverse Fachbereiche`
+
+Neben den Grow Spaces, sind auch die verschiedenen Fachbereiche in den Bereichen Garten und Pflanzen sehr breit und divers aufgestellt. Jeder Experte bringt somit unterschiedliche Expertisen mit, womit zwar ein Teilbereich von Fragen, aber nicht alle Fragen zu den Bereichen, abgedeckt werden können.
+
+
+`Persönlicher Austausch`
+
+Des Weiteren wurde durch die Umfrage und Interviews deutlich, dass die meisten Personen den persönlichen Austausch bevorzugen und sich mit Freunden und Bekannten über ihre Probleme in den Grow Spaces austauschen. Vor allem das Fachsimpeln, welches online in Forum oft zu verfolgen ist, könnte ein Aspekt sein, weshalb Foren gemieden werden, wie das Interview mit Renate deutlich machte.
+
+
+Zusammenfassend ist zu sagen, dass die Umfrage wie auch die Interviews unsere Annahmen und Recherche in vielen Aspekten bestätigt hat. Neben den wurden weitere Faktoren deutlich, die im Rahmen unsere Recherche nicht aufgefallen sind oder nur am Rande angeschnitten wurden.
