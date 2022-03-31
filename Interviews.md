@@ -2,7 +2,7 @@
 
 Die Fragen für die Interviews orientieren sich an den Fragen der vorher durchgeführten Umfrage. Doch im Vergleich zur der Umfrage wurden sie für die Interviews offener formuliert. In Bezug auf die Struktur des Interviews haben wir uns für ein semistrukturiertes Interview entschieden. Demnach wurde der Leitfaden so aufbereitet, dass die Fragen keinen festen Ablauf vorgeben, sondern lediglich ein Rahmen, an denen sich der Interviewer orientieren konnte. Der Leitfaden unterteilte sich wie die Umfrage in die Bereiche: Allgemein, Aktivitäten beim Gärtnern, Kenntnisse & Wissenstand, naturnahe Gestaltung, Austausch, Inspiration, Vereine und digitale Unterstützung. Insgesamt umfasste der Leitfaden 33 Fragen; allerdings haben sich einige Frage ergänzt und mussten nicht explizit gestellt werden.
 
-DATEI LEITFADEN LINK
+> Dieser Link führt zum [Interviewleitfaden](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%203/Interviewleitfaden.pdf)
 
 ### Vorgehen
 Begonnen wurde mit einer Einführung in das Projekt und in welchem Rahmen dieses Interview stattfindet. Weiter wurden die personenbezogenen Daten wie Alter, Geschlecht und Wohnort erhoben. Vor dem eigentlichen Interview wurde mit einem Screener herausgefunden, ob die Person Teil unserer Zielgruppe ist oder nicht. Dieser Screener war so aufgebaut wie die Einstiegfragen der Umfrage. Die durchschnittliche Dauer eines Interview lag bei 45 Minuten.
@@ -10,6 +10,8 @@ Begonnen wurde mit einer Einführung in das Projekt und in welchem Rahmen dieses
 Im Folgenden werden die Ergebnisse der geführten Interviews zusammengefasst.
 
 ## Interview Bernd
+
+> Dieser Link führt zu den [Mitschriften für das Interview mit Bernd](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%203/Mitschriften%20Bernd.pdf)
 
 Einer von zwei Interviewee war Bernd Koch. Er ist 57 Jahre alt und wohnt in einer Wohnsiedlung in einer Vorstadt. Hier besitzt er einen Garten, sowie einen Vorgarten. Sein Interesse zum Gärtnern folgt aus seiner Ausbildung als Florist; er kann mittlerweile auf 50 Jahre Erfahrung im Bereich Gärtnern zurückblicken und lässt sich dadurch im Rahmen von Grow Up als Experte ansehen. Für ihn stellen insbesondere der Anbau und das Wachstum der Pflanzen eine große Motivation für sein Hobby dar. Sein Ziel ist es, dass seine Pflanzen möglichst viele Jahre blühen, um so eine Entwicklung und Fortschritt im Garten sehen zu können.
 
@@ -36,9 +38,10 @@ Bernd ist in keinem Verein tätig und hat auch kein Interesse dazu. Weiteres daz
 Im digitalen Bereich nutzt er vor allem die „ToomGarten“ App. Hiermit hat er bereits viel Erfahrung und erhält regelmäßig Tipps und Informationen zu neuen Pflanzenarten. An dem Konzept von Grow Up findet er besonders den Communityaspekt interessant und die Teilnahme von Experten, da er die Relevanz von Tipps und Tricks in den Bereichen Gärtnern und Pflanzen erkennt.
 
 
-MITSCHRIFTEN BERND LINK
-
 ## Interview Renate
+
+> Dieser Link führt zu dem [Transskript zu dem Interview mit Renate](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%203/Transkript%20Renate.pdf)
+
 Unsere zweite Interviewee war Renate. Sie ist 56 Jahre alt, wohnt im ländlichen Raum und besitzt einen großen Garten, einen Balkon und eine Terasse. Schon während der Schulzeit hat sie sich sehr für Pflanzen interessiert und aufgrunddessen auch eine Ausbildung als Zierpflanzengärtnerin begonnen. In Betracht dessen bringt sie bereits Interesse und Vorwissen im Bereich Garten und Pflanzen mit. Hierbei gilt es für sie, ebenso wie bei Bernd, zwischen den verschiedenen Fachbereichen des Gärtnerns, wie Obstbauer, Friedhofsgärtner, Gemüsegärtner und andere, zu unterscheiden.
 
 Ihr Interesse an Pflanzen besteht seit ihrer frühen Jugend. Bereits damals hatte sie ihr Zimmer mit vielen Pflanzen gestaltet und sich für ihr Wachstum interessiert. Weiter sagt sie, dass Pflanzen eine schöne Atmosphäre schaffen und beruhigend auf sie wirken.
