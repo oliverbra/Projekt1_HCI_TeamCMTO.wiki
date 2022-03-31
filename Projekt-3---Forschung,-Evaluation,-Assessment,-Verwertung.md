@@ -21,7 +21,7 @@ In dem Evaluationskonzept werden unsere Gedanken und Motivationen zu der Zielset
 
 ## Schritt 1: [Defining the Initial Value Proposition](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Defining-the-Initial-Value-Proposition)
 
-Nach der Entwicklung eines Evaluationskonzeptes auf Basis der Literatur haben wir mit dem Definieren der VP begonnen. Dabei haben wir uns an dem Vorgehen aus der UX Strategy orientiert. Ergeben haben sich folgende Artefakte: 
+Nach der Entwicklung eines Evaluationskonzeptes auf Basis der Literatur haben wir mit dem Definieren der VP begonnen. Dabei haben wir uns an dem Vorgehen aus der UX Strategy orientiert. Ergeben haben sich folgende Artefakte (Schnellzugriff): 
 
 [Personas](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Persona) 
 
