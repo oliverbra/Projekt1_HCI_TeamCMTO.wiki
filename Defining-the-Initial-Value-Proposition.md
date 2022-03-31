@@ -6,10 +6,10 @@ Zu Beginn der Redefinition haben wir unsere primären Kundensegmente definiert. 
 
 Die von uns definierten Customer Segments basieren speziell auf dem MVP aus Projekt II. Insgesamt ergaben sich dadurch drei verschiedene Segmente. Das sind:
 
-**Einzelpersonen mit Interesse und / oder Platz für Pflanzen und / oder Interesse an Umwelt**
+**Einzelpersonen mit Interesse und / oder Platz für Pflanzen und / oder Interesse an Umweltfreundlichkeit**
 > Sie sind zwischen 20 und 70 Jahren alt, leben in der Stadt, der Vorstadt oder auf dem Land, besitzen einen Garten, Balkon oder Terrasse, auf der sie Pflanzen anbauen und haben ein generelles Interesse am Gärtnern. Ihre Fähigkeiten in dem Bereich reichen von Novize bis Fortgeschrittene. Ihre Bedürfnisse sind, dass sie nur Pflanzen anpflanzen, die zu ihren GS passen, um diese gesund zu halten und ihre nahe Umwelt zu fördern.  Zudem möchten sie sich im Umgang und mit der Pflege ihrerer Pflanzen weiterbilden und sich mit anderen über diese ausstauschen. Diese Bedürfnisse entstehen vorallem daraus, das dem Kundensegment allgemein nötiges Wissen zum Umgang mit ihren Pflanzen fehlt. Je nach ihrer Situation haben sie nicht die Möglichkeit sich auszutauschen oder Inspiration für ihren GS zu sammeln. Zudem bietet die Betrachtung anderer Gärten und Balkonen nur eine oberflächliche Inspiration, die nicht einfach angewandt werden kann, da wichtige Informationen, wie Art der Pflanzen und deren Bedürfnisse oft unbekannt sind.
 
-**Communitys / Gruppen mit Interesse und Platz für Pflanzen und /oder Umweltfreundlichkeit**
+**Communitys / Gruppen mit Interesse und Platz für Pflanzen und /oder Interesse an Umweltfreundlichkeit**
 > Hierbei handelt es sich um Gruppen von Personen, die zwischen 20 und 70 Jahren alt sind, in der Stadt, Vorstadt oder auf dem Land leben, einen Garten, Balkon oder Terrasse besitzen, auf der sie Pflanzen anbauen und ein generelles Interesse am Gärtnern besitzen. Ihre Fähigkeiten reichen ebenfalls von Anfänger bis Fortgeschritten. Im Gegensatz zu den Einzelpersonen, haben Communities und Gruppen andere Bedürfnisse und Pain Points. Ihnen geht es vorallem um den Austausch untereinander und darum neue Mitglieder in ihrer Gruppe begrüßen zu können. Dabei fehlt ihnen aber ein Medium zum Austausch und der Zugang zu potentiellen Mitgliedern. Neben dem Austausch ist ihnen aber auch die Gesundheit ihrer Pflanzen und Wissen dazu wichtig.
 
 **Einzelpersonen mit Wissen über Pflanzen und naturnahes Gärtnern**
