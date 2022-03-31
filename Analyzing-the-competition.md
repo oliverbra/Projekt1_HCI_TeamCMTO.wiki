@@ -1,6 +1,6 @@
 Jamie Levy empfiehlt in UX Strategy eine Marktanalyse mit Fokus auf die UX, um die Stärken und Schwächen der Konkurrenzprodukte zu identifizieren. Dafür wird ein Excel-Template zur Verfügung gestellt. Bei dieser Marktanalyse konnten wir zwei Konkurrenzprodukte identifizieren: Gardenize und Gardentags. Beide Applikationen fokussieren inhaltlich Garten und Pflanzen und stellen dabei den Community-Aspekt in den Vordergrund. Um einen umfassenden Eindruck der Konkurrenzprodukte zu erlangen, haben wir uns dazu entschieden, die Costumer Journeys von Gardenize und Gardentags abzubilden. 
 
-Diese Links führen zu den Customer Journey Maps als PDF zum Download: [Gardenize](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%203/Customer%20Journey%20Gardennize.pdf) und [Gardentags](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%203/Customer%20Journey%20Gardentags.pdf)
+>Diese Links führen zu den Customer Journey Maps als PDF zum Download: [Gardenize](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%203/Customer%20Journey%20Gardennize.pdf) und [Gardentags](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%203/Customer%20Journey%20Gardentags.pdf)
 
 ## Gardenize
 
