@@ -46,6 +46,8 @@ In dem letzten Abschnitt werden demografische Daten, wie Alter und Geschlecht, a
 
 Zur Darstellung der Auswertungsdaten befassen wir uns zunächst mit den demographischen Daten. Dies umfasst den Abschnitt _Personenbezogene Angaben_, und weiteren Eigenschaften der Befragten, die relevant sind, um ein Gesamtbild dieser darzustellen.
 
+> Diese Links führen zu der Auswertungstabelle als [PDF](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%203/Umfrage%20%C3%BCber%20Hobbyg%C3%A4rtner_innen%20(Antworten).pdf) und [OpenDocument](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/blob/main/Projekt%203/Umfrage%20%C3%BCber%20Hobbyg%C3%A4rtner_innen%20(Antworten).ods) zum Download
+
 ## Ergebnisse
 
 ### Demographische Daten:
