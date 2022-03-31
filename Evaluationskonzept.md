@@ -13,7 +13,7 @@ Betrachtet auf das Gesamtkonzept aus Projekt I ist vor allem die Expertenrolle, 
 
 In diesem Projekt wird der MVP nun summativ evaluiert. Demnach soll geprüft werden, ob der MVP der Zielgruppe, in dieser Form, einen Mehrwert bietet und ein Werteversprechen bieten kann. Es sollen Aussagen über die Wirksamkeit und die Qualität des MVP’s getroffen werden.<sup>1</sup> 
 
-Um dies beurteilen zu können, muss zunächst eine VP definiert werden. Hierbei wählen wir das empfohlene Vorgehen gemäß der UX Strategy [**Quelle**].
+Um dies beurteilen zu können, muss zunächst eine VP definiert werden. Hierbei wählen wir das empfohlene Vorgehen gemäß der UX Strategy.
 
 
 
