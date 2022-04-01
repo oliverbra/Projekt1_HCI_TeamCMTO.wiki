@@ -13,7 +13,7 @@ Ein weiterer Nutzertyp sind Personen, die ein Grundwissen über Gärtnern und Pf
 
 Im Rahmen der User Research hat sich gezeigt, dass das Anpflanzen von Nutzpflanzen ein relevantes Thema für die Nutzer ist, daher wird in diesem Storyboard der Fokus auf Himbeeren gesetzt und wie GrowUp auch beim Anbau dieses Pflanzentyp-Wissen vermitteln kann. Gleichzeitig wird hier die zeitliche Komponente betrachtet, Nutzer erhalten zwar Tipps, der Erfolg dieser zeigt sich aber nicht direkt, sondern kann abhängig von der Pflanze auch erst einige Monate später eintreten. 
 
-![Storyboard 2](img/storyboard_2.jpg)
+![Storyboard 2](img/storyboard.jpg)
 
 
 ### Wissen weitergeben
