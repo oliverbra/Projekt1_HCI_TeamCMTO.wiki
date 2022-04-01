@@ -47,4 +47,4 @@ Des Weiteren wurde durch die Umfrage und Interviews deutlich, dass die meisten P
 Zusammenfassend ist zu sagen, dass die Umfrage wie auch die Interviews unsere Annahmen und Recherche in vielen Aspekten bestätigt hat. Neben den wurden weitere Faktoren deutlich, die im Rahmen unsere Recherche nicht aufgefallen sind oder nur am Rande angeschnitten wurden.
 
 ## Weiteres Auswertungsverfahren
-Um einen tieferen Einblick in die Kundensegmente zu erlangen, haben wir die in Antworten in einzelnen Altersgruppen betrachtet. Diese Ergebnisse werden in der **[Überarbeitung der Kundensegmente](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anpassungen-auf-Basis-der-User-Research-Ergebnissen)** mit eingebracht.
+Um einen tieferen Einblick in die Kundensegmente zu erlangen, haben wir die in Antworten in einzelnen Altersgruppen betrachtet. Mit Hilfe der Ergebnisse haben wir dann die Kundensegmente und die Persona angepasst. --> **[Überarbeitung anhand der User Research](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anpassungen-auf-Basis-der-User-Research-Ergebnissen)**
