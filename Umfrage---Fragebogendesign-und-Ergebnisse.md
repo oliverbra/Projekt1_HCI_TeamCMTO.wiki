@@ -220,7 +220,3 @@ _**8.3 Stellen Sie sich jetzt vor, der Fokus der App liegt dabei auf der naturna
 Insgesamt sind 14 Personen überzeugt davon, dass das Konzept der App durch die Verbundenheit mit der naturnahen Gestaltung gestärkt werden würde. Es würde unserer Verantwortung gegenüber der Umwelt steigern. Durch diesen Aspekt interessieren sich nun 11 Personen für die App; dabei sind sieben Personen, die vorher negativ gegenüber dem Konzept gestellt waren.
 
 ![Frage 8.3](img/frage_8_3.png)
-
-
-## Weiteres Auswertungsverfahren
-Um einen tieferen Einblick in die Kundensegmente zu erlangen, haben wir die in Antworten in einzelnen Altersgruppen betrachtet. Diese Ergebnisse werden in der [Überarbeitung der Kundensegmente](https://github.com/oliverbra/Projekt1_HCI_TeamCMTO/wiki/Anpassungen-auf-Basis-der-User-Research-Ergebnissen) mit eingebracht.
