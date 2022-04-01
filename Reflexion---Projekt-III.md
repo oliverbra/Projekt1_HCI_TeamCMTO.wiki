@@ -1,6 +1,6 @@
 Um das Projekt III zu reflektieren, sind wir gemeinsam ein Miro-Template zur Reflektion durchgegangen und haben es befüllt.
 
-![Reflexion](img/relfexion.jpg)
+![Reflexion](img/456.jpg)
 
 ### Continue - What helped us move forward?
 
