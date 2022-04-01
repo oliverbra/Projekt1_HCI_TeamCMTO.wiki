@@ -71,4 +71,3 @@ Auch wenn sie bei solchen Events Inspiration gefunden hat, ist sie kein Mitglied
 
 Die Idee unserer Anwendung würde sie vielleicht in Betracht ziehen, um sich Anregungen zu holen. Allerdings würde sie eine Anwendung, die ihr sagt, zu welcher Jahreszeit was angepflanzt werden soll und wann diese zum Beispiel beschnitten werden müssen, besser gefallen. Mehr zusagen würde ihr die Idee, wenn der Fokus auf naturnahe Gestaltung liegen würde, da dies ein gebündeltes Thema wäre. Vor allem Tipps und Informationen zur insektenfreundlichen Schädlingsbekämpfung würden sie freuen.
 
-MITSCHRIFTEN RENATE LINK
